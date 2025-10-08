@@ -1,0 +1,675 @@
+/* ==========================================
+   DATA WAKAF PAGE STYLES
+   ========================================== */
+
+/* HERO SECTION */
+.data-hero {
+    background: white;
+    color: #333;
+    padding: 4rem 0;
+    position: relative;
+    overflow: hidden;
+}
+
+
+.hero-content {
+    text-align: center;
+    position: relative;
+    z-index: 2;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+
+.hero-title {
+    font-size: 3rem;
+    font-weight: 800;
+    margin-bottom: 1rem;
+    color: #007652;
+}
+
+.hero-subtitle {
+    font-size: 1.25rem;
+    line-height: 1.6;
+    margin-bottom: 3rem;
+    opacity: 0.9;
+    max-width: 700px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.hero-stats {
+    display: flex;
+    justify-content: center;
+    gap: 3rem;
+    margin: 3rem 0;
+}
+
+.hero-stats .stat {
+    text-align: center;
+}
+
+.hero-stats .stat-number {
+    font-size: 2.5rem;
+    font-weight: 800;
+    margin-bottom: 0.5rem;
+    color: #007652;
+}
+
+.hero-stats .stat-label {
+    font-size: 1rem;
+    color: #666;
+}
+
+/* QUICK STATS SECTION */
+.quick-stats-section {
+    padding: 5rem 0;
+    background: #f8fafc;
+}
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+}
+
+.stat-card {
+    background: white;
+    border-radius: 20px;
+    padding: 2rem;
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+    border: 2px solid transparent;
+    transition: all 0.3s ease;
+}
+
+.stat-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+    border-color: #007652;
+}
+
+.stat-icon {
+    width: 70px;
+    height: 70px;
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.8rem;
+    color: white;
+    flex-shrink: 0;
+}
+
+.stat-card.tanah .stat-icon { background: linear-gradient(135deg, #10b981, #059669); }
+.stat-card.sertifikat .stat-icon { background: linear-gradient(135deg, #3b82f6, #1d4ed8); }
+.stat-card.luas .stat-icon { background: linear-gradient(135deg, #f59e0b, #d97706); }
+.stat-card.nazhir .stat-icon { background: linear-gradient(135deg, #8b5cf6, #7c3aed); }
+
+.stat-info {
+    flex: 1;
+}
+
+.stat-card .stat-number {
+    font-size: 2rem;
+    font-weight: 800;
+    color: #1f2937;
+    margin-bottom: 0.5rem;
+}
+
+.stat-card .stat-label {
+    font-size: 1rem;
+    color: #6b7280;
+    margin-bottom: 0.5rem;
+}
+
+.stat-change {
+    font-size: 0.875rem;
+    color: #10b981;
+    font-weight: 600;
+}
+
+/* REGIONAL DATA SECTION */
+.regional-data-section {
+    padding: 5rem 0;
+    background: white;
+}
+
+.regional-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 1.5rem;
+    margin-bottom: 3rem;
+}
+
+.region-card {
+    background: white;
+    border: 2px solid #e5e7eb;
+    border-radius: 16px;
+    padding: 2rem;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.region-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.1);
+    border-color: #007652;
+}
+
+.region-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1.5rem;
+}
+
+.region-header h4 {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: #1f2937;
+    margin: 0;
+}
+
+.region-rank {
+    background: linear-gradient(135deg, #007652, #10b981);
+    color: white;
+    padding: 0.25rem 0.75rem;
+    border-radius: 20px;
+    font-size: 0.875rem;
+    font-weight: 600;
+}
+
+.region-stats {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+}
+
+.region-stat {
+    text-align: center;
+    padding: 1rem;
+    background: #f8fafc;
+    border-radius: 12px;
+}
+
+.region-stat .stat-number {
+    display: block;
+    font-size: 1.5rem;
+    font-weight: 800;
+    color: #007652;
+    margin-bottom: 0.25rem;
+}
+
+.region-stat .stat-label {
+    font-size: 0.875rem;
+    color: #6b7280;
+}
+
+.view-all-regions {
+    text-align: center;
+}
+
+.btn-view-all {
+    background: linear-gradient(135deg, #007652, #10b981);
+    color: white;
+    border: none;
+    border-radius: 12px;
+    padding: 1rem 2rem;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.75rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-decoration: none;
+    font-size: 1rem;
+}
+
+.btn-view-all:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(0, 118, 82, 0.3);
+}
+
+/* WAKAF TYPES SECTION */
+.wakaf-types-section {
+    padding: 5rem 0;
+    background: #f8fafc;
+}
+
+.types-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+}
+
+.type-card {
+    background: white;
+    border-radius: 20px;
+    padding: 2rem;
+    text-align: center;
+    transition: all 0.3s ease;
+    border: 2px solid transparent;
+    cursor: pointer;
+}
+
+.type-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+    border-color: #007652;
+}
+
+.type-icon {
+    width: 60px;
+    height: 60px;
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 1.5rem;
+    font-size: 1.5rem;
+    color: white;
+}
+
+.type-card.masjid .type-icon { background: linear-gradient(135deg, #10b981, #059669); }
+.type-card.pendidikan .type-icon { background: linear-gradient(135deg, #3b82f6, #1d4ed8); }
+.type-card.sosial .type-icon { background: linear-gradient(135deg, #ef4444, #dc2626); }
+.type-card.ekonomi .type-icon { background: linear-gradient(135deg, #f59e0b, #d97706); }
+.type-card.lainnya .type-icon { background: linear-gradient(135deg, #8b5cf6, #7c3aed); }
+
+.type-card h4 {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: #1f2937;
+    margin-bottom: 1rem;
+}
+
+.type-stats {
+    margin-bottom: 1rem;
+}
+
+.percentage {
+    display: block;
+    font-size: 2rem;
+    font-weight: 800;
+    color: #007652;
+    margin-bottom: 0.25rem;
+}
+
+.count {
+    font-size: 0.875rem;
+    color: #6b7280;
+}
+
+.progress-bar {
+    width: 100%;
+    height: 8px;
+    background: #e5e7eb;
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+.progress-fill {
+    height: 100%;
+    background: linear-gradient(135deg, #007652, #10b981);
+    transition: width 1s ease;
+}
+
+/* TRENDS SECTION */
+.trends-section {
+    padding: 5rem 0;
+    background: white;
+}
+
+.trends-content {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 3rem;
+}
+
+.trend-chart h4 {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #1f2937;
+    margin-bottom: 2rem;
+    text-align: center;
+}
+
+.chart-container {
+    height: 300px;
+    display: flex;
+    align-items: end;
+    justify-content: center;
+    background: #f8fafc;
+    border-radius: 16px;
+    padding: 2rem;
+}
+
+.chart-bars {
+    display: flex;
+    align-items: end;
+    gap: 1.5rem;
+    height: 250px;
+}
+
+.chart-bar {
+    background: linear-gradient(135deg, #10b981, #007652);
+    width: 60px;
+    border-radius: 8px 8px 0 0;
+    position: relative;
+    transition: all 0.5s ease;
+    cursor: pointer;
+}
+
+.chart-bar.current {
+    background: linear-gradient(135deg, #f59e0b, #d97706);
+}
+
+.chart-bar:hover {
+    transform: scale(1.05);
+}
+
+.bar-value {
+    position: absolute;
+    top: -30px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: #374151;
+}
+
+.bar-label {
+    position: absolute;
+    bottom: -25px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 0.875rem;
+    color: #6b7280;
+}
+
+.trend-insights h4 {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #1f2937;
+    margin-bottom: 2rem;
+}
+
+.insight-list {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.insight-item {
+    display: flex;
+    align-items: start;
+    gap: 1rem;
+    padding: 1.5rem;
+    background: #f8fafc;
+    border-radius: 16px;
+}
+
+.insight-icon {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1rem;
+    color: white;
+    flex-shrink: 0;
+}
+
+.insight-icon.positive { background: #10b981; }
+.insight-icon.neutral { background: #6b7280; }
+
+.insight-content h5 {
+    font-size: 1rem;
+    font-weight: 600;
+    color: #1f2937;
+    margin: 0 0 0.5rem 0;
+}
+
+.insight-content p {
+    font-size: 0.875rem;
+    color: #6b7280;
+    margin: 0;
+    line-height: 1.5;
+}
+
+/* DATA ACCESS SECTION */
+.data-access-section {
+    padding: 5rem 0;
+    background: #f8fafc;
+}
+
+.access-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+}
+
+.access-card {
+    background: white;
+    border: 2px solid #e5e7eb;
+    border-radius: 20px;
+    padding: 2rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    position: relative;
+}
+
+.access-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+    border-color: #007652;
+}
+
+.access-card.primary {
+    border-color: #007652;
+    background: linear-gradient(135deg, #f0fdf4 0%, #ffffff 100%);
+}
+
+.access-icon {
+    background: #007652;
+    color: white;
+    width: 60px;
+    height: 60px;
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.access-card h4 {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: #1f2937;
+    margin-bottom: 0.5rem;
+}
+
+.access-url {
+    color: #007652;
+    font-weight: 600;
+    font-size: 0.9rem;
+    margin-bottom: 1rem;
+}
+
+.access-description {
+    color: #6b7280;
+    line-height: 1.5;
+    font-size: 0.9rem;
+    margin-bottom: 1.5rem;
+}
+
+.access-features {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+
+.feature-tag {
+    background: #e5e7eb;
+    color: #374151;
+    padding: 0.25rem 0.75rem;
+    border-radius: 20px;
+    font-size: 0.75rem;
+    font-weight: 500;
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 768px) {
+    .data-hero {
+        padding: 3rem 0;
+    }
+
+    .hero-title {
+        font-size: 2.25rem;
+    }
+
+    .hero-subtitle {
+        font-size: 1.1rem;
+        padding: 0 1rem;
+    }
+
+    .hero-stats {
+        flex-direction: column;
+        gap: 1.5rem;
+    }
+
+    .hero-stats .stat-number {
+        font-size: 2rem;
+    }
+
+    .stats-grid {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+
+    .stat-card {
+        padding: 1.5rem;
+    }
+
+    .regional-grid {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+    }
+
+    .region-card {
+        padding: 1.5rem;
+    }
+
+    .types-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1rem;
+    }
+
+    .type-card {
+        padding: 1.5rem;
+    }
+
+    .trends-content {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+
+    .chart-bars {
+        gap: 1rem;
+    }
+
+    .chart-bar {
+        width: 40px;
+    }
+
+    .access-grid {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+
+    .access-card {
+        padding: 1.5rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .data-hero {
+        padding: 2rem 0;
+    }
+
+
+    .hero-title {
+        font-size: 1.875rem;
+    }
+
+    .hero-subtitle {
+        font-size: 1rem;
+    }
+
+    .types-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .chart-container {
+        padding: 1rem;
+    }
+
+    .chart-bars {
+        gap: 0.5rem;
+    }
+
+    .chart-bar {
+        width: 35px;
+    }
+
+    .insight-item {
+        padding: 1rem;
+    }
+}
+
+/* ANIMATIONS */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.stat-card {
+    animation: fadeInUp 0.6s ease-out;
+}
+
+.stat-card:nth-child(1) { animation-delay: 0.1s; }
+.stat-card:nth-child(2) { animation-delay: 0.2s; }
+.stat-card:nth-child(3) { animation-delay: 0.3s; }
+.stat-card:nth-child(4) { animation-delay: 0.4s; }
+
+.region-card {
+    animation: fadeInUp 0.6s ease-out;
+}
+
+.region-card:nth-child(1) { animation-delay: 0.1s; }
+.region-card:nth-child(2) { animation-delay: 0.2s; }
+.region-card:nth-child(3) { animation-delay: 0.3s; }
+.region-card:nth-child(4) { animation-delay: 0.4s; }
+.region-card:nth-child(5) { animation-delay: 0.5s; }
+.region-card:nth-child(6) { animation-delay: 0.6s; }
+
+.type-card {
+    animation: fadeInUp 0.6s ease-out;
+}
+
+.type-card:nth-child(1) { animation-delay: 0.1s; }
+.type-card:nth-child(2) { animation-delay: 0.2s; }
+.type-card:nth-child(3) { animation-delay: 0.3s; }
+.type-card:nth-child(4) { animation-delay: 0.4s; }
+.type-card:nth-child(5) { animation-delay: 0.5s; }

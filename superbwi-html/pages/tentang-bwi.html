@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Tentang BWI - Badan Wakaf Indonesia</title>
+    
+    <!-- Meta Tags -->
+    <meta name="description" content="Profil dan informasi lengkap tentang Badan Wakaf Indonesia (BWI) - Lembaga Negara yang mengelola dan mengembangkan wakaf di Indonesia">
+    <meta name="keywords" content="BWI, Badan Wakaf Indonesia, profil BWI, lembaga negara, wakaf Indonesia">
+    <meta name="author" content="Badan Wakaf Indonesia">
+    <meta name="theme-color" content="#007652">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="../assets/css/globals.css">
+    <link rel="stylesheet" href="../assets/css/styleguide.css">
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="../assets/css/main-styles.css">
+    <link rel="stylesheet" href="../assets/css/tentang-bwi.css">
+</head>
+<body>
+    <!-- Official BWI Header -->
+    <header class="bwi-header">
+        <div class="container">
+            <div class="header-top">
+                <div class="bwi-official">
+                    <img src="../assets/img/logo-badan-wakaf-indonesia.png" alt="Logo BWI" class="bwi-logo">
+                    <div class="bwi-info">
+                        <h1 class="bwi-title">BADAN WAKAF <br> INDONESIA</h1>                        
+                    </div>
+                </div>
+
+                <nav class="main-nav">
+                    <a href="../index.html#hero" class="nav-link">
+                        <span>Beranda</span>
+                    </a>
+                    <a href="../index.html#services" class="nav-link active">
+                        <span>Layanan</span>
+                    </a>
+                    <a href="../index.html#growth" class="nav-link">
+                        <span>Pertumbuhan Wakaf</span>
+                    </a>
+                </nav>
+
+                <div class="header-actions">
+                    <button class="btn-wakaf-primary" onclick="redirectToSatuWakafApp()">
+                        <i class="fas fa-hand-holding-heart"></i>
+                        <span>Wakaf Sekarang</span>
+                    </button>
+                    <!-- Mobile Menu Toggle -->
+                    <button class="mobile-menu-toggle" onclick="toggleMobileMenu()">
+                        <span class="hamburger-line"></span>
+                        <span class="hamburger-line"></span>
+                        <span class="hamburger-line"></span>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Navigation Overlay -->
+        <div class="mobile-nav-overlay" id="mobileNavOverlay">
+            <div class="mobile-nav-content">
+                <div class="mobile-nav-header">
+                    <div class="mobile-brand">
+                        <img src="../assets/img/logo-badan-wakaf-indonesia.png" alt="BWI" class="mobile-logo">
+                        <div>
+                            <div class="mobile-title">BADAN WAKAF INDONESIA</div>
+                            <div class="mobile-subtitle">Lembaga Negara Republik Indonesia</div>
+                        </div>
+                    </div>
+                    <button class="mobile-nav-close" onclick="toggleMobileMenu()">
+                        <i class="fas fa-times"></i>
+                    </button>
+                </div>
+
+                <nav class="mobile-nav-links">
+                    <a href="../index.html#hero" class="mobile-nav-link">
+                        <i class="fas fa-home"></i>
+                        <span>Beranda</span>
+                    </a>
+                    <a href="../index.html#services" class="mobile-nav-link active">
+                        <i class="fas fa-th-large"></i>
+                        <span>Layanan</span>
+                    </a>
+                    <a href="../index.html#growth" class="mobile-nav-link">
+                        <i class="fas fa-chart-line"></i>
+                        <span>Pertumbuhan Wakaf</span>
+                    </a>
+                </nav>
+
+                <div class="mobile-nav-actions">
+                    <button class="mobile-wakaf-btn" onclick="redirectToSatuWakafApp()">
+                        <i class="fas fa-hand-holding-heart"></i>
+                        <span>Mulai Wakaf Sekarang</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Breadcrumb -->
+        <section class="breadcrumb">
+            <div class="container">
+                <nav class="breadcrumb-nav">
+                    <a href="../index.html" class="breadcrumb-item">
+                        <i class="fas fa-home"></i>
+                        <span>Beranda</span>
+                    </a>
+                    <span class="breadcrumb-separator">/</span>
+                    <a href="../index.html#services" class="breadcrumb-item">
+                        <span>Layanan</span>
+                    </a>
+                    <span class="breadcrumb-separator">/</span>
+                    <span class="breadcrumb-item active">Tentang BWI</span>
+                </nav>
+            </div>
+        </section>
+
+        <!-- Hero Section -->
+        <!-- <section class="tentang-hero">
+            <div class="container">
+                <div class="hero-content">
+                    <h1 class="hero-title">Tentang Badan Wakaf Indonesia</h1>
+                    <p class="hero-subtitle">Lembaga Negara yang bertugas mengembangkan dan memajukan perwakafan di Indonesia sesuai Undang-Undang Nomor 41 Tahun 2004 tentang Wakaf</p>
+                    
+                    <div class="hero-stats">
+                        <div class="stat">
+                            <div class="stat-number">2004</div>
+                            <div class="stat-label">Tahun Didirikan</div>
+                        </div>
+                        <div class="stat">
+                            <div class="stat-number">34</div>
+                            <div class="stat-label">Provinsi Terjangkau</div>
+                        </div>
+                        <div class="stat">
+                            <div class="stat-number">1000+</div>
+                            <div class="stat-label">Nazhir Binaan</div>
+                        </div>
+                    </div>
+                    
+                    <div class="hero-cta">
+                        <button class="cta-btn primary" onclick="visitOfficialWebsite()">
+                            <i class="fas fa-external-link-alt"></i>
+                            <span>Kunjungi bwi.go.id</span>
+                        </button>
+                        <button class="cta-btn secondary" onclick="scrollToProfile()">
+                            <i class="fas fa-arrow-down"></i>
+                            <span>Pelajari Lebih Lanjut</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section> -->
+
+        <!-- Profile Section -->
+        <section class="profile-section" id="profile">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Profil BWI</h2>
+                    <p class="section-subtitle">Mengenal lebih dekat Badan Wakaf Indonesia sebagai lembaga negara</p>
+                </div>
+
+                <div class="profile-grid">
+                    <div class="profile-card main-profile">
+                        <div class="profile-header">
+                            <div class="profile-icon">
+                                <i class="fas fa-university"></i>
+                            </div>
+                            <h3>Lembaga Negara Independen</h3>
+                        </div>
+                        <div class="profile-content">
+                            <p>Badan Wakaf Indonesia (BWI) adalah lembaga negara independen yang dibentuk berdasarkan Undang-Undang Nomor 41 Tahun 2004 tentang Wakaf. BWI bertugas mengembangkan dan memajukan perwakafan di Indonesia dengan pendekatan yang produktif dan professional.</p>
+                            
+                            <div class="profile-details">
+                                <div class="detail-item">
+                                    <div class="detail-icon">
+                                        <i class="fas fa-calendar-alt"></i>
+                                    </div>
+                                    <div class="detail-info">
+                                        <h4>Masa Jabatan</h4>
+                                        <p>Anggota BWI menjabat selama 3 tahun dan dapat diperpanjang satu kali</p>
+                                    </div>
+                                </div>
+                                <div class="detail-item">
+                                    <div class="detail-icon">
+                                        <i class="fas fa-user-tie"></i>
+                                    </div>
+                                    <div class="detail-info">
+                                        <h4>Pengangkatan</h4>
+                                        <p>Anggota BWI diangkat dan diberhentikan oleh Presiden Republik Indonesia</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="profile-card leadership-card">
+                        <div class="profile-content">
+                            <div class="leadership-photo">
+                                <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=400&q=80" alt="Prof. Dr. Phil. H. Kamaruddin Amin, MA" class="leader-photo">
+                            </div>
+                            <div class="leadership-info">
+                                <h4>Ketua BWI</h4>
+                                <p class="leader-name">Prof. Dr. Phil. H. Kamaruddin Amin, MA</p>
+                                <p class="leader-period">Periode 2022-2025</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Vision Mission Section -->
+        <section class="vision-mission-section">
+            <div class="container">
+                <div class="vm-grid">
+                    <div class="vm-card vision">
+                        <div class="vm-icon">
+                            <i class="fas fa-eye"></i>
+                        </div>
+                        <h3>Visi BWI</h3>
+                        <p>Menjadi lembaga terpercaya dalam mengembangkan wakaf produktif untuk kesejahteraan umat dan bangsa Indonesia</p>
+                    </div>
+                    
+                    <div class="vm-card mission">
+                        <div class="vm-icon">
+                            <i class="fas fa-target"></i>
+                        </div>
+                        <h3>Misi BWI</h3>
+                        <div class="mission-list">
+                            <div class="mission-item">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Mengembangkan dan memajukan perwakafan di Indonesia</span>
+                            </div>
+                            <div class="mission-item">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Memberdayakan nazhir untuk mengelola wakaf secara produktif</span>
+                            </div>
+                            <div class="mission-item">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Meningkatkan pelayanan sosial dan pemberdayaan ekonomi umat</span>
+                            </div>
+                            <div class="mission-item">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Mengembangkan infrastruktur publik melalui wakaf</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+
+        <!-- Official Links Section -->
+        <section class="links-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Portal Resmi BWI</h2>
+                    <p class="section-subtitle">Akses langsung ke platform dan layanan resmi Badan Wakaf Indonesia</p>
+                </div>
+
+                <div class="links-grid">
+                    <div class="link-card primary" onclick="visitOfficialWebsite()">
+                        <div class="link-icon">
+                            <i class="fas fa-globe"></i>
+                        </div>
+                        <h4>Website Utama BWI</h4>
+                        <p class="link-url">www.bwi.go.id</p>
+                        <p class="link-description">Portal resmi dengan informasi lengkap tentang BWI, program, dan layanan</p>
+                        <div class="link-arrow">
+                            <i class="fas fa-external-link-alt"></i>
+                        </div>
+                    </div>
+
+                    <div class="link-card" onclick="visitSatuWakaf()">
+                        <div class="link-icon">
+                            <i class="fas fa-donate"></i>
+                        </div>
+                        <h4>Platform SatuWakaf</h4>
+                        <p class="link-url">satuwakaf.id</p>
+                        <p class="link-description">Platform donasi wakaf digital terpercaya dan terintegrasi</p>
+                        <div class="link-arrow">
+                            <i class="fas fa-external-link-alt"></i>
+                        </div>
+                    </div>
+
+                    <div class="link-card" onclick="visitSIWAK()">
+                        <div class="link-icon">
+                            <i class="fas fa-database"></i>
+                        </div>
+                        <h4>SIWAK BWI</h4>
+                        <p class="link-url">siwak.bwi.go.id</p>
+                        <p class="link-description">Sistem Informasi Wakaf untuk pengelolaan data wakaf nasional</p>
+                        <div class="link-arrow">
+                            <i class="fas fa-external-link-alt"></i>
+                        </div>
+                    </div>
+
+                    <div class="link-card" onclick="visitMarketplace()">
+                        <div class="link-icon">
+                            <i class="fas fa-store"></i>
+                        </div>
+                        <h4>Marketplace Wakaf</h4>
+                        <p class="link-url">marketplace.bwi.go.id</p>
+                        <p class="link-description">Platform proyek wakaf produktif dan investasi sosial</p>
+                        <div class="link-arrow">
+                            <i class="fas fa-external-link-alt"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <img src="../assets/img/logo-badan-wakaf-indonesia.png" alt="Logo BWI">
+                        <div class="footer-logo-text">
+                            <strong>Badan Wakaf Indonesia</strong>
+                            <span>Lembaga Negara Republik Indonesia</span>
+                        </div>
+                    </div>
+                    <p class="footer-description">
+                        BWI adalah lembaga negara independen yang bertugas mengembangkan dan memajukan perwakafan di Indonesia secara produktif dan profesional.
+                    </p>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Portal Resmi</h4>
+                    <ul class="footer-links">
+                        <li><a href="#" onclick="visitOfficialWebsite()">bwi.go.id</a></li>
+                        <li><a href="#" onclick="visitSatuWakaf()">satuwakaf.id</a></li>
+                        <li><a href="#" onclick="visitSIWAK()">siwak.bwi.go.id</a></li>
+                        <li><a href="#" onclick="visitMarketplace()">marketplace.bwi.go.id</a></li>
+                        <li><a href="https://www.bwi.go.id/category/berita/" target="_blank">Berita</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Kontak BWI</h4>
+                    <div class="contact-info">
+                        <p><i class="fas fa-envelope"></i> info@bwi.go.id</p>
+                        <p><i class="fas fa-phone"></i> (021) 3929-2230</p>
+                        <p><i class="fas fa-map-marker-alt"></i> Jakarta, Indonesia</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 Badan Wakaf Indonesia. Seluruh hak cipta dilindungi.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="../assets/js/bwi-app.js"></script>
+    <script src="../assets/js/main-app.js"></script>
+    <script src="../assets/js/tentang-bwi.js"></script>
+</body>
+</html>

@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta charset="utf-8" />
+    <title>Daftar - BWI SuperApps</title>
+    <link rel="stylesheet" href="globals.css" />
+    <link rel="stylesheet" href="styleguide.css" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="auth-container">
+        <div class="auth-wrapper">
+            <!-- Header -->
+            <div class="auth-header">
+                <img src="img/logo-badan-wakaf-indonesia.png" alt="BWI Logo" class="auth-logo">
+                <h1 class="heading-2 text-primary text-center">Bergabung dengan BWI</h1>
+                <p class="body-base text-secondary text-center">Mulai perjalanan wakaf Anda</p>
+            </div>
+
+            <!-- Register Form -->
+            <form class="auth-form" id="registerForm">
+                <div class="form-group">
+                    <label for="fullName" class="form-label">
+                        <i class="fas fa-user"></i> Nama Lengkap
+                    </label>
+                    <input type="text" id="fullName" name="fullName" class="form-input" 
+                           placeholder="Masukkan nama lengkap" required>
+                    <div class="form-error hidden" id="fullNameError">Nama lengkap harus diisi</div>
+                </div>
+
+                <div class="form-group">
+                    <label for="email" class="form-label">
+                        <i class="fas fa-envelope"></i> Email
+                    </label>
+                    <input type="email" id="email" name="email" class="form-input" 
+                           placeholder="Masukkan email Anda" required>
+                    <div class="form-error hidden" id="emailError">Email tidak valid</div>
+                </div>
+
+                <div class="form-group">
+                    <label for="phone" class="form-label">
+                        <i class="fas fa-phone"></i> Nomor Telepon
+                    </label>
+                    <input type="tel" id="phone" name="phone" class="form-input" 
+                           placeholder="08xxxxxxxxxx" required>
+                    <div class="form-error hidden" id="phoneError">Nomor telepon tidak valid</div>
+                </div>
+
+                <div class="form-group">
+                    <label for="password" class="form-label">
+                        <i class="fas fa-lock"></i> Kata Sandi
+                    </label>
+                    <div class="password-input-wrapper">
+                        <input type="password" id="password" name="password" class="form-input" 
+                               placeholder="Minimal 8 karakter" required>
+                        <button type="button" class="password-toggle" onclick="togglePassword('password')">
+                            <i class="fas fa-eye" id="passwordToggleIcon"></i>
+                        </button>
+                    </div>
+                    <div class="password-strength">
+                        <div class="strength-meter">
+                            <div class="strength-bar" id="strengthBar"></div>
+                        </div>
+                        <span class="strength-text" id="strengthText">Lemah</span>
+                    </div>
+                    <div class="form-error hidden" id="passwordError">Kata sandi minimal 8 karakter</div>
+                </div>
+
+                <div class="form-group">
+                    <label for="confirmPassword" class="form-label">
+                        <i class="fas fa-lock"></i> Konfirmasi Kata Sandi
+                    </label>
+                    <div class="password-input-wrapper">
+                        <input type="password" id="confirmPassword" name="confirmPassword" class="form-input" 
+                               placeholder="Ulangi kata sandi" required>
+                        <button type="button" class="password-toggle" onclick="togglePassword('confirmPassword')">
+                            <i class="fas fa-eye" id="confirmPasswordToggleIcon"></i>
+                        </button>
+                    </div>
+                    <div class="form-error hidden" id="confirmPasswordError">Kata sandi tidak sama</div>
+                </div>
+
+                <div class="form-group">
+                    <label for="userType" class="form-label">
+                        <i class="fas fa-users"></i> Jenis Pengguna
+                    </label>
+                    <select id="userType" name="userType" class="form-input" required>
+                        <option value="">Pilih jenis pengguna</option>
+                        <option value="individual">Individu</option>
+                        <option value="nazhir">Nazhir</option>
+                        <option value="organization">Organisasi/Yayasan</option>
+                    </select>
+                    <div class="form-error hidden" id="userTypeError">Silakan pilih jenis pengguna</div>
+                </div>
+
+                <!-- Terms and Conditions -->
+                <div class="form-group">
+                    <label class="checkbox-wrapper">
+                        <input type="checkbox" name="terms" id="terms" required>
+                        <span class="checkmark"></span>
+                        <span class="body-sm">
+                            Saya setuju dengan 
+                            <a href="#" class="text-primary">Syarat & Ketentuan</a> 
+                            dan 
+                            <a href="#" class="text-primary">Kebijakan Privasi</a>
+                        </span>
+                    </label>
+                    <div class="form-error hidden" id="termsError">Anda harus menyetujui syarat dan ketentuan</div>
+                </div>
+
+                <button type="submit" class="btn btn-primary w-full" id="registerBtn">
+                    <span>Daftar Sekarang</span>
+                    <i class="fas fa-spinner fa-spin hidden" id="registerSpinner"></i>
+                </button>
+
+                <!-- Social Register -->
+                <div class="social-divider">
+                    <span class="body-sm text-muted">atau daftar dengan</span>
+                </div>
+
+                <div class="social-buttons">
+                    <button type="button" class="btn btn-outline social-btn">
+                        <i class="fab fa-google"></i>
+                        Google
+                    </button>
+                    <button type="button" class="btn btn-outline social-btn">
+                        <i class="fab fa-apple"></i>
+                        Apple
+                    </button>
+                </div>
+
+                <!-- Login Link -->
+                <div class="auth-footer">
+                    <p class="body-sm text-secondary text-center">
+                        Sudah punya akun? 
+                        <a href="login.html" class="text-primary font-medium">Masuk di sini</a>
+                    </p>
+                </div>
+            </form>
+
+            <!-- Alert for messages -->
+            <div class="alert alert-success hidden" id="successAlert">
+                <i class="fas fa-check-circle"></i>
+                <span id="successMessage">Pendaftaran berhasil!</span>
+            </div>
+            
+            <div class="alert alert-error hidden" id="errorAlert">
+                <i class="fas fa-exclamation-triangle"></i>
+                <span id="errorMessage">Terjadi kesalahan</span>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Form validation and submission
+        document.getElementById('registerForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const formData = {
+                fullName: document.getElementById('fullName').value,
+                email: document.getElementById('email').value,
+                phone: document.getElementById('phone').value,
+                password: document.getElementById('password').value,
+                confirmPassword: document.getElementById('confirmPassword').value,
+                userType: document.getElementById('userType').value,
+                terms: document.getElementById('terms').checked
+            };
+            
+            // Validate all fields
+            if (!validateForm(formData)) {
+                return;
+            }
+            
+            // Show loading state
+            setLoadingState(true);
+            
+            // Simulate API call
+            setTimeout(() => {
+                setLoadingState(false);
+                showSuccessMessage('Pendaftaran berhasil! Silakan cek email untuk verifikasi.');
+                
+                // Redirect to login after success
+                setTimeout(() => {
+                    window.location.href = 'login.html';
+                }, 3000);
+            }, 2000);
+        });
+
+        function validateForm(data) {
+            let isValid = true;
+            
+            // Clear previous errors
+            document.querySelectorAll('.form-error').forEach(el => el.classList.add('hidden'));
+            
+            // Validate full name
+            if (data.fullName.length < 2) {
+                showError('fullNameError', 'Nama lengkap minimal 2 karakter');
+                isValid = false;
+            }
+            
+            // Validate email
+            if (!validateEmail(data.email)) {
+                showError('emailError', 'Format email tidak valid');
+                isValid = false;
+            }
+            
+            // Validate phone
+            if (!validatePhone(data.phone)) {
+                showError('phoneError', 'Format nomor telepon tidak valid');
+                isValid = false;
+            }
+            
+            // Validate password
+            if (data.password.length < 8) {
+                showError('passwordError', 'Kata sandi minimal 8 karakter');
+                isValid = false;
+            }
+            
+            // Validate password confirmation
+            if (data.password !== data.confirmPassword) {
+                showError('confirmPasswordError', 'Kata sandi tidak sama');
+                isValid = false;
+            }
+            
+            // Validate user type
+            if (!data.userType) {
+                showError('userTypeError', 'Silakan pilih jenis pengguna');
+                isValid = false;
+            }
+            
+            // Validate terms
+            if (!data.terms) {
+                showError('termsError', 'Anda harus menyetujui syarat dan ketentuan');
+                isValid = false;
+            }
+            
+            return isValid;
+        }
+
+        function validateEmail(email) {
+            const re = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+            return re.test(email);
+        }
+
+        function validatePhone(phone) {
+            const re = /^(\+62|62|0)8[1-9][0-9]{6,9}$/;
+            return re.test(phone);
+        }
+
+        function showError(elementId, message) {
+            const errorElement = document.getElementById(elementId);
+            errorElement.textContent = message;
+            errorElement.classList.remove('hidden');
+        }
+
+        function showSuccessMessage(message) {
+            const successAlert = document.getElementById('successAlert');
+            const successMessage = document.getElementById('successMessage');
+            successMessage.textContent = message;
+            successAlert.classList.remove('hidden');
+        }
+
+        function setLoadingState(loading) {
+            const btn = document.getElementById('registerBtn');
+            const spinner = document.getElementById('registerSpinner');
+            const btnText = btn.querySelector('span');
+            
+            if (loading) {
+                btn.disabled = true;
+                spinner.classList.remove('hidden');
+                btnText.textContent = 'Memproses...';
+            } else {
+                btn.disabled = false;
+                spinner.classList.add('hidden');
+                btnText.textContent = 'Daftar Sekarang';
+            }
+        }
+
+        function togglePassword(inputId) {
+            const passwordInput = document.getElementById(inputId);
+            const toggleIcon = document.getElementById(inputId + 'ToggleIcon');
+            
+            if (passwordInput.type === 'password') {
+                passwordInput.type = 'text';
+                toggleIcon.classList.remove('fa-eye');
+                toggleIcon.classList.add('fa-eye-slash');
+            } else {
+                passwordInput.type = 'password';
+                toggleIcon.classList.remove('fa-eye-slash');
+                toggleIcon.classList.add('fa-eye');
+            }
+        }
+
+        // Password strength checker
+        document.getElementById('password').addEventListener('input', function() {
+            const password = this.value;
+            const strengthBar = document.getElementById('strengthBar');
+            const strengthText = document.getElementById('strengthText');
+            
+            const strength = calculatePasswordStrength(password);
+            
+            strengthBar.className = 'strength-bar strength-' + strength.level;
+            strengthBar.style.width = strength.width + '%';
+            strengthText.textContent = strength.text;
+        });
+
+        function calculatePasswordStrength(password) {
+            let score = 0;
+            
+            if (password.length >= 8) score += 25;
+            if (password.length >= 12) score += 25;
+            if (/[a-z]/.test(password)) score += 12.5;
+            if (/[A-Z]/.test(password)) score += 12.5;
+            if (/[0-9]/.test(password)) score += 12.5;
+            if (/[^A-Za-z0-9]/.test(password)) score += 12.5;
+            
+            if (score < 30) return { level: 'weak', width: 25, text: 'Lemah' };
+            if (score < 60) return { level: 'fair', width: 50, text: 'Sedang' };
+            if (score < 90) return { level: 'good', width: 75, text: 'Baik' };
+            return { level: 'strong', width: 100, text: 'Kuat' };
+        }
+    </script>
+</body>
+</html>

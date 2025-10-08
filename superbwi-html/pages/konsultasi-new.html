@@ -1,0 +1,674 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Konsultasi BWI - Layanan Konsultasi Wakaf</title>
+    
+    <!-- Meta Tags -->
+    <meta name="description" content="Layanan konsultasi wakaf BWI - Dapatkan bantuan dari ahli wakaf berpengalaman melalui WhatsApp dan telepon">
+    <meta name="keywords" content="konsultasi wakaf, BWI, nazhir, hukum wakaf, manajemen wakaf">
+    <meta name="author" content="Badan Wakaf Indonesia">
+    <meta name="theme-color" content="#7c3aed">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="../assets/css/globals.css">
+    <link rel="stylesheet" href="../assets/css/styleguide.css">
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="../assets/css/main-styles.css">
+    <link rel="stylesheet" href="../assets/css/konsultasi.css">
+</head>
+<body class="modern-body">
+    <!-- Official BWI Header -->
+    <header class="bwi-header">
+        <div class="container">
+            <div class="header-top">
+                <div class="bwi-official">
+                    <img src="../assets/img/logo-badan-wakaf-indonesia.png" alt="Logo BWI" class="bwi-logo">
+                    <div class="bwi-info">
+                        <h1 class="bwi-title">BADAN WAKAF <br> INDONESIA</h1>                        
+                    </div>
+                </div>
+
+                <nav class="main-nav">
+                    <a href="../index.html#hero" class="nav-link">
+                        <span>Beranda</span>
+                    </a>
+                    <a href="../index.html#services" class="nav-link active">
+                        <span>Layanan</span>
+                    </a>
+                    <a href="../index.html#growth" class="nav-link">
+                        <span>Pertumbuhan Wakaf</span>
+                    </a>
+                </nav>
+
+                <div class="header-actions">
+                    <button class="btn-wakaf-primary" onclick="redirectToSatuWakafApp()">
+                        <i class="fas fa-hand-holding-heart"></i>
+                        <span>Wakaf Sekarang</span>
+                    </button>
+                    <!-- Mobile Menu Toggle -->
+                    <button class="mobile-menu-toggle" onclick="toggleMobileMenu()">
+                        <span class="hamburger-line"></span>
+                        <span class="hamburger-line"></span>
+                        <span class="hamburger-line"></span>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Navigation Overlay -->
+        <div class="mobile-nav-overlay" id="mobileNavOverlay">
+            <div class="mobile-nav-content">
+                <div class="mobile-nav-header">
+                    <div class="mobile-brand">
+                        <img src="../assets/img/logo-badan-wakaf-indonesia.png" alt="BWI" class="mobile-logo">
+                        <div>
+                            <div class="mobile-title">BADAN WAKAF INDONESIA</div>
+                            <div class="mobile-subtitle">Lembaga Negara Republik Indonesia</div>
+                        </div>
+                    </div>
+                    <button class="mobile-nav-close" onclick="toggleMobileMenu()">
+                        <i class="fas fa-times"></i>
+                    </button>
+                </div>
+
+                <nav class="mobile-nav-links">
+                    <a href="../index.html#hero" class="mobile-nav-link">
+                        <i class="fas fa-home"></i>
+                        <span>Beranda</span>
+                    </a>
+                    <a href="../index.html#services" class="mobile-nav-link active">
+                        <i class="fas fa-th-large"></i>
+                        <span>Layanan</span>
+                    </a>
+                    <a href="../index.html#growth" class="mobile-nav-link">
+                        <i class="fas fa-chart-line"></i>
+                        <span>Pertumbuhan Wakaf</span>
+                    </a>
+                </nav>
+
+                <div class="mobile-nav-actions">
+                    <button class="mobile-wakaf-btn" onclick="redirectToSatuWakafApp()">
+                        <i class="fas fa-hand-holding-heart"></i>
+                        <span>Mulai Wakaf Sekarang</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Breadcrumb -->
+        <section class="breadcrumb">
+            <div class="container">
+                <nav class="breadcrumb-nav">
+                    <a href="../index.html" class="breadcrumb-item">
+                        <i class="fas fa-home"></i>
+                        <span>Beranda</span>
+                    </a>
+                    <span class="breadcrumb-separator">/</span>
+                    <a href="../index.html#services" class="breadcrumb-item">
+                        <span>Layanan</span>
+                    </a>
+                    <span class="breadcrumb-separator">/</span>
+                    <span class="breadcrumb-item active">Konsultasi</span>
+                </nav>
+            </div>
+        </section>
+
+        <!-- Hero Section -->
+        <!-- <section class="konsultasi-hero">
+            <div class="container">
+                <div class="hero-content">
+                    <h1 class="hero-title">Konsultasi Wakaf BWI</h1>
+                    <p class="hero-subtitle">Dapatkan bimbingan dan solusi terpercaya dari para ahli wakaf berpengalaman. Kami siap membantu Anda dalam perjalanan wakaf yang bermakna.</p>
+                    
+                    <div class="hero-stats">
+                        <div class="stat">
+                            <div class="stat-number">5,000+</div>
+                            <div class="stat-label">Konsultasi Selesai</div>
+                        </div>
+                        <div class="stat">
+                            <div class="stat-number">15</div>
+                            <div class="stat-label">Pakar Berpengalaman</div>
+                        </div>
+                        <div class="stat">
+                            <div class="stat-number">24/7</div>
+                            <div class="stat-label">Layanan WhatsApp</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section> -->
+
+        <!-- Services Section -->
+        <section class="services-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Layanan Konsultasi BWI</h2>
+                    <p class="section-subtitle">Pilih layanan konsultasi sesuai kebutuhan Anda dengan para ahli yang berpengalaman</p>
+                </div>
+
+                <div class="services-grid">
+                    <!-- Konsultasi Hukum Wakaf -->
+                    <div class="service-card featured">
+                        <div class="service-icon">
+                            <i class="fas fa-balance-scale"></i>
+                        </div>
+                        <h3 class="service-title">Konsultasi Hukum Wakaf</h3>
+                        <p class="service-description">Dapatkan panduan hukum wakaf sesuai syariat Islam dan peraturan perundang-undangan Indonesia dari para ahli fiqh dan hukum wakaf.</p>
+                        <div class="service-features">
+                            <div class="feature-item">
+                                <div class="feature-icon">
+                                    <i class="fas fa-book"></i>
+                                </div>
+                                <span class="feature-text">Dasar hukum wakaf dalam Islam</span>
+                            </div>
+                            <div class="feature-item">
+                                <div class="feature-icon">
+                                    <i class="fas fa-gavel"></i>
+                                </div>
+                                <span class="feature-text">Regulasi wakaf di Indonesia</span>
+                            </div>
+                            <div class="feature-item">
+                                <div class="feature-icon">
+                                    <i class="fas fa-file-contract"></i>
+                                </div>
+                                <span class="feature-text">Akta ikrar wakaf (AIW)</span>
+                            </div>
+                        </div>
+                        <div class="service-cta">
+                            <button class="whatsapp-btn" onclick="openWhatsAppConsultation('legal')">
+                                <i class="fab fa-whatsapp"></i>
+                                <span>Konsultasi Hukum</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Manajemen Wakaf -->
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                        <h3 class="service-title">Manajemen Wakaf</h3>
+                        <p class="service-description">Pelajari strategi pengelolaan wakaf yang efektif, mulai dari perencanaan, pelaksanaan, hingga evaluasi program wakaf.</p>
+                        <div class="service-features">
+                            <div class="feature-item">
+                                <div class="feature-icon">
+                                    <i class="fas fa-clipboard-list"></i>
+                                </div>
+                                <span class="feature-text">Perencanaan program wakaf</span>
+                            </div>
+                            <div class="feature-item">
+                                <div class="feature-icon">
+                                    <i class="fas fa-users-cog"></i>
+                                </div>
+                                <span class="feature-text">Manajemen organisasi nazhir</span>
+                            </div>
+                            <div class="feature-item">
+                                <div class="feature-icon">
+                                    <i class="fas fa-chart-bar"></i>
+                                </div>
+                                <span class="feature-text">Monitoring dan evaluasi</span>
+                            </div>
+                        </div>
+                        <div class="service-cta">
+                            <button class="whatsapp-btn" onclick="openWhatsAppConsultation('management')">
+                                <i class="fab fa-whatsapp"></i>
+                                <span>Konsultasi Manajemen</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Sertifikasi Nazhir -->
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-certificate"></i>
+                        </div>
+                        <h3 class="service-title">Sertifikasi Nazhir</h3>
+                        <p class="service-description">Konsultasi seputar persyaratan, proses, dan persiapan untuk menjadi nazhir wakaf tersertifikasi sesuai standar BWI.</p>
+                        <div class="service-features">
+                            <div class="feature-item">
+                                <div class="feature-icon">
+                                    <i class="fas fa-user-check"></i>
+                                </div>
+                                <span class="feature-text">Persyaratan menjadi nazhir</span>
+                            </div>
+                            <div class="feature-item">
+                                <div class="feature-icon">
+                                    <i class="fas fa-graduation-cap"></i>
+                                </div>
+                                <span class="feature-text">Program pelatihan nazhir</span>
+                            </div>
+                            <div class="feature-item">
+                                <div class="feature-icon">
+                                    <i class="fas fa-award"></i>
+                                </div>
+                                <span class="feature-text">Proses sertifikasi</span>
+                            </div>
+                        </div>
+                        <div class="service-cta">
+                            <button class="whatsapp-btn" onclick="openWhatsAppConsultation('certification')">
+                                <i class="fab fa-whatsapp"></i>
+                                <span>Konsultasi Sertifikasi</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ Section -->
+        <section class="faq-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Pertanyaan yang Sering Diajukan</h2>
+                    <p class="section-subtitle">Temukan jawaban dari pertanyaan umum seputar wakaf dan layanan konsultasi BWI</p>
+                </div>
+
+                <div class="faq-container">
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            <span>Apa saja syarat untuk menjadi nazhir wakaf?</span>
+                            <div class="faq-icon">
+                                <i class="fas fa-chevron-down"></i>
+                            </div>
+                        </button>
+                        <div class="faq-answer">
+                            <div class="faq-answer-content">
+                                Untuk menjadi nazhir wakaf, seseorang harus memenuhi syarat: (1) Warga Negara Indonesia, (2) Beragama Islam, (3) Dewasa (minimal 21 tahun), (4) Amanah, jujur, dan bertanggung jawab, (5) Mampu secara jasmani dan rohani, (6) Tidak terhalang melakukan perbuatan hukum, dan (7) Memiliki kompetensi yang dibutuhkan sesuai jenis wakaf yang akan dikelola.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            <span>Bagaimana cara mendaftarkan tanah wakaf?</span>
+                            <div class="faq-icon">
+                                <i class="fas fa-chevron-down"></i>
+                            </div>
+                        </button>
+                        <div class="faq-answer">
+                            <div class="faq-answer-content">
+                                Pendaftaran tanah wakaf dilakukan dengan langkah: (1) Persiapan dokumen (sertifikat tanah, KTP wakif dan nazhir), (2) Pembuatan Akta Ikrar Wakaf (AIW) di KUA, (3) Pendaftaran ke Kantor Pertanahan untuk penerbitan sertifikat wakaf, (4) Pelaporan ke BWI melalui SIWAK (Sistem Informasi Wakaf). Proses ini memerlukan pendampingan yang tepat untuk memastikan kelengkapan administrasi.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            <span>Apakah layanan konsultasi BWI berbayar?</span>
+                            <div class="faq-icon">
+                                <i class="fas fa-chevron-down"></i>
+                            </div>
+                        </button>
+                        <div class="faq-answer">
+                            <div class="faq-answer-content">
+                                Layanan konsultasi dasar BWI GRATIS untuk seluruh masyarakat. Konsultasi dapat dilakukan melalui WhatsApp, telepon, atau email. Untuk konsultasi mendalam yang memerlukan kunjungan atau asesmen khusus, mungkin ada biaya administrasi yang akan diinformasikan sebelumnya. Kami berkomitmen memberikan akses informasi wakaf kepada semua lapisan masyarakat.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            <span>Bagaimana cara mengelola wakaf produktif?</span>
+                            <div class="faq-icon">
+                                <i class="fas fa-chevron-down"></i>
+                            </div>
+                        </button>
+                        <div class="faq-answer">
+                            <div class="faq-answer-content">
+                                Pengelolaan wakaf produktif memerlukan: (1) Studi kelayakan investasi, (2) Perencanaan bisnis yang matang, (3) Tim pengelola yang kompeten, (4) Sistem akuntansi dan pelaporan yang transparan, (5) Pengawasan berkala, (6) Reinvestasi hasil untuk keberlanjutan program. BWI menyediakan panduan lengkap dan pelatihan untuk nazhir dalam mengelola wakaf produktif secara optimal.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            <span>Berapa lama masa berlaku sertifikat nazhir?</span>
+                            <div class="faq-icon">
+                                <i class="fas fa-chevron-down"></i>
+                            </div>
+                        </button>
+                        <div class="faq-answer">
+                            <div class="faq-answer-content">
+                                Sertifikat nazhir memiliki masa berlaku yang bervariasi: (1) Nazhir Tingkat Dasar: 3 tahun, (2) Nazhir Tingkat Menengah: 4 tahun, (3) Nazhir Tingkat Ahli: 5 tahun. Setelah masa berlaku habis, nazhir dapat mengajukan perpanjangan (re-sertifikasi) dengan mengikuti program refresh dan ujian ulang sesuai tingkatan yang dimiliki.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <!-- <section class="cta-section">
+            <div class="container">
+                <div class="cta-content">
+                    <h2 class="cta-title">Butuh Konsultasi Sekarang?</h2>
+                    <p class="cta-subtitle">Tim ahli BWI siap membantu menjawab pertanyaan Anda seputar wakaf. Hubungi kami melalui WhatsApp atau telepon untuk konsultasi gratis.</p>
+                    <div class="cta-buttons">
+                        <button class="cta-whatsapp" onclick="openWhatsAppConsultation('general')">
+                            <i class="fab fa-whatsapp"></i>
+                            <span>Chat WhatsApp</span>
+                        </button>
+                        <button class="cta-phone" onclick="openPhoneConsultation()">
+                            <i class="fas fa-phone"></i>
+                            <span>Hubungi Telepon</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section> -->
+
+        <!-- Articles Section -->
+        <section class="articles-section" style="padding: 80px 0; background: #f8f9fa;">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Artikel Terkait</h2>
+                    <p class="section-subtitle">Pelajari lebih lanjut tentang wakaf melalui artikel dan panduan kami</p>
+                </div>
+
+                <div class="articles-grid" style="display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 30px; margin-top: 50px;">
+                    <!-- Article Card 1 -->
+                    <article class="article-card" style="background: white; border-radius: 12px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,0.08); transition: all 0.3s ease; cursor: pointer;">
+                        <div class="article-image" style="position: relative; height: 200px; overflow: hidden;">
+                            <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=400&h=250&fit=crop" alt="Panduan Wakaf Produktif" style="width: 100%; height: 100%; object-fit: cover;">
+                            <div class="article-category" style="position: absolute; top: 15px; left: 15px; background: #047857; color: white; padding: 5px 12px; border-radius: 20px; font-size: 12px; font-weight: 600;">Panduan</div>
+                        </div>
+                        <div class="article-content" style="padding: 20px;">
+                            <h3 class="article-title" style="font-size: 18px; font-weight: 600; margin-bottom: 10px; color: #1f2937; line-height: 1.4;">Panduan Lengkap Wakaf Produktif untuk Pemula</h3>
+                            <p class="article-excerpt" style="color: #6b7280; font-size: 14px; line-height: 1.6; margin-bottom: 15px;">Memahami konsep wakaf produktif dan bagaimana memulainya dengan langkah-langkah yang tepat sesuai syariah...</p>
+                            <div class="article-meta" style="display: flex; justify-content: space-between; align-items: center;">
+                                <span class="article-date" style="color: #9ca3af; font-size: 13px;">
+                                    <i class="fas fa-calendar-alt" style="margin-right: 5px;"></i>
+                                    15 Desember 2024
+                                </span>
+                                <a href="#" class="article-link" style="color: #047857; font-size: 14px; font-weight: 500; text-decoration: none; display: flex; align-items: center; gap: 5px;">
+                                    Baca Selengkapnya
+                                    <i class="fas fa-arrow-right"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Article Card 2 -->
+                    <article class="article-card" style="background: white; border-radius: 12px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,0.08); transition: all 0.3s ease; cursor: pointer;">
+                        <div class="article-image" style="position: relative; height: 200px; overflow: hidden;">
+                            <img src="https://images.unsplash.com/photo-1593113598332-cd288d649433?w=400&h=250&fit=crop" alt="Wakaf Uang" style="width: 100%; height: 100%; object-fit: cover;">
+                            <div class="article-category" style="position: absolute; top: 15px; left: 15px; background: #1e40af; color: white; padding: 5px 12px; border-radius: 20px; font-size: 12px; font-weight: 600;">Wakaf Uang</div>
+                        </div>
+                        <div class="article-content" style="padding: 20px;">
+                            <h3 class="article-title" style="font-size: 18px; font-weight: 600; margin-bottom: 10px; color: #1f2937; line-height: 1.4;">Wakaf Uang: Solusi Modern untuk Pahala Jariyah</h3>
+                            <p class="article-excerpt" style="color: #6b7280; font-size: 14px; line-height: 1.6; margin-bottom: 15px;">Mengenal wakaf uang sebagai instrumen wakaf modern yang fleksibel dan mudah diakses oleh semua kalangan...</p>
+                            <div class="article-meta" style="display: flex; justify-content: space-between; align-items: center;">
+                                <span class="article-date" style="color: #9ca3af; font-size: 13px;">
+                                    <i class="fas fa-calendar-alt" style="margin-right: 5px;"></i>
+                                    12 Desember 2024
+                                </span>
+                                <a href="#" class="article-link" style="color: #047857; font-size: 14px; font-weight: 500; text-decoration: none; display: flex; align-items: center; gap: 5px;">
+                                    Baca Selengkapnya
+                                    <i class="fas fa-arrow-right"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Article Card 3 -->
+                    <article class="article-card" style="background: white; border-radius: 12px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,0.08); transition: all 0.3s ease; cursor: pointer;">
+                        <div class="article-image" style="position: relative; height: 200px; overflow: hidden;">
+                            <img src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=400&h=250&fit=crop" alt="Hukum Wakaf" style="width: 100%; height: 100%; object-fit: cover;">
+                            <div class="article-category" style="position: absolute; top: 15px; left: 15px; background: #dc2626; color: white; padding: 5px 12px; border-radius: 20px; font-size: 12px; font-weight: 600;">Hukum</div>
+                        </div>
+                        <div class="article-content" style="padding: 20px;">
+                            <h3 class="article-title" style="font-size: 18px; font-weight: 600; margin-bottom: 10px; color: #1f2937; line-height: 1.4;">Aspek Hukum Wakaf di Indonesia yang Perlu Diketahui</h3>
+                            <p class="article-excerpt" style="color: #6b7280; font-size: 14px; line-height: 1.6; margin-bottom: 15px;">Tinjauan komprehensif tentang regulasi dan peraturan wakaf di Indonesia berdasarkan UU No. 41 Tahun 2004...</p>
+                            <div class="article-meta" style="display: flex; justify-content: space-between; align-items: center;">
+                                <span class="article-date" style="color: #9ca3af; font-size: 13px;">
+                                    <i class="fas fa-calendar-alt" style="margin-right: 5px;"></i>
+                                    10 Desember 2024
+                                </span>
+                                <a href="#" class="article-link" style="color: #047857; font-size: 14px; font-weight: 500; text-decoration: none; display: flex; align-items: center; gap: 5px;">
+                                    Baca Selengkapnya
+                                    <i class="fas fa-arrow-right"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Article Card 4 -->
+                    <article class="article-card" style="background: white; border-radius: 12px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,0.08); transition: all 0.3s ease; cursor: pointer;">
+                        <div class="article-image" style="position: relative; height: 200px; overflow: hidden;">
+                            <img src="https://images.unsplash.com/photo-1579621970563-ebec7560ff3e?w=400&h=250&fit=crop" alt="Manfaat Wakaf" style="width: 100%; height: 100%; object-fit: cover;">
+                            <div class="article-category" style="position: absolute; top: 15px; left: 15px; background: #7c3aed; color: white; padding: 5px 12px; border-radius: 20px; font-size: 12px; font-weight: 600;">Edukasi</div>
+                        </div>
+                        <div class="article-content" style="padding: 20px;">
+                            <h3 class="article-title" style="font-size: 18px; font-weight: 600; margin-bottom: 10px; color: #1f2937; line-height: 1.4;">7 Manfaat Wakaf untuk Kehidupan Dunia dan Akhirat</h3>
+                            <p class="article-excerpt" style="color: #6b7280; font-size: 14px; line-height: 1.6; margin-bottom: 15px;">Memahami manfaat wakaf tidak hanya sebagai ibadah, tetapi juga kontribusi nyata untuk kesejahteraan umat...</p>
+                            <div class="article-meta" style="display: flex; justify-content: space-between; align-items: center;">
+                                <span class="article-date" style="color: #9ca3af; font-size: 13px;">
+                                    <i class="fas fa-calendar-alt" style="margin-right: 5px;"></i>
+                                    8 Desember 2024
+                                </span>
+                                <a href="#" class="article-link" style="color: #047857; font-size: 14px; font-weight: 500; text-decoration: none; display: flex; align-items: center; gap: 5px;">
+                                    Baca Selengkapnya
+                                    <i class="fas fa-arrow-right"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="articles-footer" style="text-align: center; margin-top: 50px;">
+                    <a href="https://www.bwi.go.id/category/artikel/" class="btn-more-articles" target="_blank" style="display: inline-flex; align-items: center; gap: 10px; padding: 12px 30px; background: #047857; color: white; text-decoration: none; border-radius: 8px; font-weight: 500; transition: all 0.3s ease;">
+                        <span>Lihat Semua Artikel</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+
+            <style>
+                .article-card:hover {
+                    transform: translateY(-5px);
+                    box-shadow: 0 8px 20px rgba(0,0,0,0.12) !important;
+                }
+
+                .article-link:hover {
+                    gap: 10px !important;
+                }
+
+                .btn-more-articles:hover {
+                    background: #059669 !important;
+                    transform: translateY(-2px);
+                    box-shadow: 0 4px 12px rgba(4, 120, 87, 0.3);
+                }
+
+                @media (max-width: 768px) {
+                    .articles-grid {
+                        grid-template-columns: 1fr !important;
+                        gap: 20px !important;
+                    }
+                }
+            </style>
+        </section>
+
+        <!-- Contact Info Section -->
+        <!-- <section class="contact-info-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Informasi Kontak</h2>
+                    <p class="section-subtitle">Berbagai cara untuk menghubungi tim konsultasi BWI</p>
+                </div>
+
+                <div class="contact-grid">
+                    <div class="contact-card" onclick="openWhatsAppConsultation('general')">
+                        <div class="contact-icon">
+                            <i class="fab fa-whatsapp"></i>
+                        </div>
+                        <h4 class="contact-title">WhatsApp</h4>
+                        <div class="contact-details">
+                            <p>Chat langsung dengan tim kami</p>
+                            <p><strong>Layanan 24/7</strong></p>
+                            <p>Respons cepat & terpercaya</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-card" onclick="openPhoneConsultation()">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <h4 class="contact-title">Telepon</h4>
+                        <div class="contact-details">
+                            <p>(021) 3929-2230</p>
+                            <p><strong>Senin-Jumat:</strong> 08:00-17:00</p>
+                            <p><strong>Sabtu:</strong> 08:00-12:00</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-card" onclick="openEmailConsultation()">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <h4 class="contact-title">Email</h4>
+                        <div class="contact-details">
+                            <p>konsultasi@bwi.go.id</p>
+                            <p><strong>Respons:</strong> 1x24 jam</p>
+                            <p>Konsultasi tertulis lengkap</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section> -->
+    </main>
+
+    <!-- Floating WhatsApp Button -->
+    <button class="fab-chat" onclick="openWhatsAppConsultation('general')" title="Chat WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </button>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <img src="../assets/img/logo-badan-wakaf-indonesia.png" alt="Logo BWI">
+                        <div class="footer-logo-text">
+                            <strong>SuperApps BWI</strong>
+                            <span>Platform Konsultasi Wakaf Indonesia</span>
+                        </div>
+                    </div>
+                    <p class="footer-description">
+                        Badan Wakaf Indonesia (BWI) menyediakan layanan konsultasi wakaf profesional dan terpercaya untuk seluruh masyarakat Indonesia.
+                    </p>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Layanan Konsultasi</h4>
+                    <ul class="footer-links">
+                        <li><a href="#" onclick="openWhatsAppConsultation('legal')">Hukum Wakaf</a></li>
+                        <li><a href="#" onclick="openWhatsAppConsultation('management')">Manajemen Wakaf</a></li>
+                        <li><a href="#" onclick="openWhatsAppConsultation('certification')">Sertifikasi Nazhir</a></li>
+                        <li><a href="#" onclick="openWhatsAppConsultation('general')">Konsultasi Umum</a></li>
+                        <li><a href="https://www.bwi.go.id/category/berita/" target="_blank">Berita</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Kontak Konsultasi</h4>
+                    <div class="contact-info">
+                        <p><i class="fab fa-whatsapp"></i> WhatsApp (24/7)</p>
+                        <p><i class="fas fa-phone"></i> (021) 3929-2230</p>
+                        <p><i class="fas fa-envelope"></i> konsultasi@bwi.go.id</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 Badan Wakaf Indonesia. Seluruh hak cipta dilindungi.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="../assets/js/bwi-app.js"></script>
+    <script src="../assets/js/main-app.js"></script>
+    <script src="../assets/js/konsultasi.js"></script>
+
+    <style>
+        /* Floating WhatsApp Button */
+        .fab-chat {
+            position: fixed;
+            bottom: 100px;
+            right: 20px;
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, #25d366, #128c7e);
+            color: white;
+            border: none;
+            font-size: 24px;
+            cursor: pointer;
+            box-shadow: 0 4px 16px rgba(37, 211, 102, 0.4);
+            transition: all 0.3s ease;
+            z-index: 1000;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .fab-chat:hover {
+            transform: scale(1.1);
+            box-shadow: 0 8px 24px rgba(37, 211, 102, 0.6);
+            background: linear-gradient(135deg, #128c7e, #075e54);
+        }
+
+        .fab-chat:active {
+            transform: scale(0.95);
+        }
+
+        /* Toast Notifications */
+        .toast-notification {
+            position: fixed;
+            top: 80px;
+            left: 50%;
+            transform: translateX(-50%) translateY(-100%);
+            background: rgba(0, 0, 0, 0.9);
+            color: white;
+            padding: 12px 20px;
+            border-radius: 25px;
+            z-index: 9999;
+            font-size: 14px;
+            max-width: 90vw;
+            text-align: center;
+            opacity: 0;
+            transition: all 0.3s ease;
+        }
+
+        .toast-notification.show {
+            opacity: 1;
+            transform: translateX(-50%) translateY(0);
+        }
+
+        /* Mobile Responsive Adjustments */
+        @media (max-width: 480px) {
+            .fab-chat {
+                width: 56px;
+                height: 56px;
+                font-size: 22px;
+                bottom: 80px;
+                right: 16px;
+            }
+        }
+    </style>
+</body>
+</html>

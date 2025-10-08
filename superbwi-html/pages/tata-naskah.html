@@ -1,0 +1,616 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Tata Naskah BWI - Sistem Dokumen Wakaf</title>
+    
+    <!-- Meta Tags -->
+    <meta name="description" content="Tata naskah dan template dokumen resmi BWI untuk administrasi wakaf, nazhir, dan pengelolaan aset wakaf">
+    <meta name="keywords" content="tata naskah, dokumen BWI, template wakaf, administrasi, AIW, nazhir">
+    <meta name="author" content="Badan Wakaf Indonesia">
+    <meta name="theme-color" content="#6366f1">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="../assets/css/globals.css">
+    <link rel="stylesheet" href="../assets/css/styleguide.css">
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="../assets/css/main-styles.css">
+    <link rel="stylesheet" href="../assets/css/tata-naskah.css">
+</head>
+<body>
+    <!-- Official BWI Header -->
+    <header class="bwi-header">
+        <div class="container">
+            <div class="header-top">
+                <div class="bwi-official">
+                    <img src="../assets/img/logo-badan-wakaf-indonesia.png" alt="Logo BWI" class="bwi-logo">
+                    <div class="bwi-info">
+                        <h1 class="bwi-title">BADAN WAKAF <br> INDONESIA</h1>                        
+                    </div>
+                </div>
+
+                <nav class="main-nav">
+                    <a href="../index.html#hero" class="nav-link">
+                        <span>Beranda</span>
+                    </a>
+                    <a href="../index.html#services" class="nav-link active">
+                        <span>Layanan</span>
+                    </a>
+                    <a href="../index.html#growth" class="nav-link">
+                        <span>Pertumbuhan Wakaf</span>
+                    </a>
+                </nav>
+
+                <div class="header-actions">
+                    <button class="btn-wakaf-primary" onclick="redirectToSatuWakafApp()">
+                        <i class="fas fa-hand-holding-heart"></i>
+                        <span>Wakaf Sekarang</span>
+                    </button>
+                    <!-- Mobile Menu Toggle -->
+                    <button class="mobile-menu-toggle" onclick="toggleMobileMenu()">
+                        <span class="hamburger-line"></span>
+                        <span class="hamburger-line"></span>
+                        <span class="hamburger-line"></span>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Navigation Overlay -->
+        <div class="mobile-nav-overlay" id="mobileNavOverlay">
+            <div class="mobile-nav-content">
+                <div class="mobile-nav-header">
+                    <div class="mobile-brand">
+                        <img src="../assets/img/logo-badan-wakaf-indonesia.png" alt="BWI" class="mobile-logo">
+                        <div>
+                            <div class="mobile-title">BADAN WAKAF INDONESIA</div>
+                            <div class="mobile-subtitle">Lembaga Negara Republik Indonesia</div>
+                        </div>
+                    </div>
+                    <button class="mobile-nav-close" onclick="toggleMobileMenu()">
+                        <i class="fas fa-times"></i>
+                    </button>
+                </div>
+
+                <nav class="mobile-nav-links">
+                    <a href="../index.html#hero" class="mobile-nav-link">
+                        <i class="fas fa-home"></i>
+                        <span>Beranda</span>
+                    </a>
+                    <a href="../index.html#services" class="mobile-nav-link active">
+                        <i class="fas fa-th-large"></i>
+                        <span>Layanan</span>
+                    </a>
+                    <a href="../index.html#growth" class="mobile-nav-link">
+                        <i class="fas fa-chart-line"></i>
+                        <span>Pertumbuhan Wakaf</span>
+                    </a>
+                </nav>
+
+                <div class="mobile-nav-actions">
+                    <button class="mobile-wakaf-btn" onclick="redirectToSatuWakafApp()">
+                        <i class="fas fa-hand-holding-heart"></i>
+                        <span>Mulai Wakaf Sekarang</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Breadcrumb -->
+        <section class="breadcrumb">
+            <div class="container">
+                <nav class="breadcrumb-nav">
+                    <a href="../index.html" class="breadcrumb-item">
+                        <i class="fas fa-home"></i>
+                        <span>Beranda</span>
+                    </a>
+                    <span class="breadcrumb-separator">/</span>
+                    <a href="../index.html#services" class="breadcrumb-item">
+                        <span>Layanan</span>
+                    </a>
+                    <span class="breadcrumb-separator">/</span>
+                    <span class="breadcrumb-item active">Tata Naskah</span>
+                </nav>
+            </div>
+        </section>
+
+        <!-- Hero Section -->
+        <section class="tata-naskah-hero">
+            <div class="container">
+                <div class="hero-content">
+                    <h1 class="hero-title">Tata Naskah BWI</h1>
+                    <p class="hero-subtitle">Sistem manajemen dokumen dan template resmi untuk administrasi wakaf, nazhir, dan pengelolaan aset wakaf di Indonesia</p>
+                    
+                    <div class="hero-stats">
+                        <div class="stat">
+                            <div class="stat-number">50+</div>
+                            <div class="stat-label">Template Dokumen</div>
+                        </div>
+                        <div class="stat">
+                            <div class="stat-number">15</div>
+                            <div class="stat-label">Kategori Naskah</div>
+                        </div>
+                        <div class="stat">
+                            <div class="stat-number">24/7</div>
+                            <div class="stat-label">Akses Online</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Quick Access Section -->
+        <section class="quick-access-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Akses Cepat Dokumen</h2>
+                    <p class="section-subtitle">Dokumen dan template yang sering digunakan</p>
+                </div>
+
+                <div class="quick-access-grid">
+                    <div class="access-card aiw" onclick="openTemplate('aiw')">
+                        <div class="access-icon">
+                            <i class="fas fa-handshake"></i>
+                        </div>
+                        <h4>Akta Ikrar Wakaf (AIW)</h4>
+                        <p>Template dan panduan pembuatan Akta Ikrar Wakaf resmi</p>
+                        <div class="access-meta">
+                            <span class="doc-count">5 Template</span>
+                            <span class="doc-type">PDF & DOC</span>
+                        </div>
+                    </div>
+
+                    <div class="access-card nazhir" onclick="openTemplate('nazhir')">
+                        <div class="access-icon">
+                            <i class="fas fa-user-tie"></i>
+                        </div>
+                        <h4>Dokumen Nazhir</h4>
+                        <p>Template surat, laporan, dan administrasi nazhir wakaf</p>
+                        <div class="access-meta">
+                            <span class="doc-count">12 Template</span>
+                            <span class="doc-type">PDF & DOC</span>
+                        </div>
+                    </div>
+
+                    <div class="access-card laporan" onclick="openTemplate('laporan')">
+                        <div class="access-icon">
+                            <i class="fas fa-chart-bar"></i>
+                        </div>
+                        <h4>Laporan Pengelolaan</h4>
+                        <p>Format laporan keuangan dan kegiatan pengelolaan wakaf</p>
+                        <div class="access-meta">
+                            <span class="doc-count">8 Template</span>
+                            <span class="doc-type">Excel & PDF</span>
+                        </div>
+                    </div>
+
+                    <div class="access-card sertifikat" onclick="openTemplate('sertifikat')">
+                        <div class="access-icon">
+                            <i class="fas fa-certificate"></i>
+                        </div>
+                        <h4>Sertifikat & Ijin</h4>
+                        <p>Template sertifikat dan dokumen perizinan wakaf</p>
+                        <div class="access-meta">
+                            <span class="doc-count">7 Template</span>
+                            <span class="doc-type">PDF & DOC</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Document Categories Section -->
+        <section class="categories-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Kategori Dokumen</h2>
+                    <p class="section-subtitle">Jelajahi dokumen berdasarkan kategori kebutuhan</p>
+                </div>
+
+                <div class="categories-grid">
+                    <div class="category-card" onclick="showCategory('administrasi')">
+                        <div class="category-header">
+                            <div class="category-icon administrasi">
+                                <i class="fas fa-folder-open"></i>
+                            </div>
+                            <h4>Administrasi Umum</h4>
+                        </div>
+                        <div class="category-content">
+                            <p>Dokumen administratif umum untuk pengelolaan wakaf</p>
+                            <ul class="category-list">
+                                <li>Surat Permohonan</li>
+                                <li>Berita Acara</li>
+                                <li>Surat Keterangan</li>
+                                <li>Form Aplikasi</li>
+                            </ul>
+                        </div>
+                        <div class="category-footer">
+                            <span class="doc-count">15 Dokumen</span>
+                            <i class="fas fa-arrow-right"></i>
+                        </div>
+                    </div>
+
+                    <div class="category-card" onclick="showCategory('hukum')">
+                        <div class="category-header">
+                            <div class="category-icon hukum">
+                                <i class="fas fa-gavel"></i>
+                            </div>
+                            <h4>Dokumen Hukum</h4>
+                        </div>
+                        <div class="category-content">
+                            <p>Dokumen legal dan hukum terkait wakaf</p>
+                            <ul class="category-list">
+                                <li>Akta Ikrar Wakaf</li>
+                                <li>Surat Kuasa</li>
+                                <li>Perjanjian Kerjasama</li>
+                                <li>Kontrak Pengelolaan</li>
+                            </ul>
+                        </div>
+                        <div class="category-footer">
+                            <span class="doc-count">10 Dokumen</span>
+                            <i class="fas fa-arrow-right"></i>
+                        </div>
+                    </div>
+
+                    <div class="category-card" onclick="showCategory('keuangan')">
+                        <div class="category-header">
+                            <div class="category-icon keuangan">
+                                <i class="fas fa-calculator"></i>
+                            </div>
+                            <h4>Keuangan & Akuntansi</h4>
+                        </div>
+                        <div class="category-content">
+                            <p>Template laporan keuangan dan akuntansi wakaf</p>
+                            <ul class="category-list">
+                                <li>Laporan Keuangan</li>
+                                <li>Neraca Saldo</li>
+                                <li>Arus Kas</li>
+                                <li>Budget Planning</li>
+                            </ul>
+                        </div>
+                        <div class="category-footer">
+                            <span class="doc-count">12 Dokumen</span>
+                            <i class="fas fa-arrow-right"></i>
+                        </div>
+                    </div>
+
+                    <div class="category-card" onclick="showCategory('sertifikasi')">
+                        <div class="category-header">
+                            <div class="category-icon sertifikasi">
+                                <i class="fas fa-award"></i>
+                            </div>
+                            <h4>Sertifikasi & Pelatihan</h4>
+                        </div>
+                        <div class="category-content">
+                            <p>Dokumen untuk program sertifikasi dan pelatihan nazhir</p>
+                            <ul class="category-list">
+                                <li>Formulir Pendaftaran</li>
+                                <li>Sertifikat Kompetensi</li>
+                                <li>Evaluasi Training</li>
+                                <li>Portfolio Nazhir</li>
+                            </ul>
+                        </div>
+                        <div class="category-footer">
+                            <span class="doc-count">8 Dokumen</span>
+                            <i class="fas fa-arrow-right"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Document Templates Section -->
+        <section class="templates-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Template Populer</h2>
+                    <p class="section-subtitle">Dokumen template yang paling sering diunduh</p>
+                </div>
+
+                <div class="templates-list">
+                    <div class="template-item" onclick="downloadTemplate('aiw-template-2024')">
+                        <div class="template-info">
+                            <div class="template-icon">
+                                <i class="fas fa-file-pdf"></i>
+                            </div>
+                            <div class="template-details">
+                                <h4>Template AIW Standar 2024</h4>
+                                <p>Format Akta Ikrar Wakaf sesuai standar terbaru BWI</p>
+                                <div class="template-meta">
+                                    <span class="file-type">PDF</span>
+                                    <span class="file-size">2.3 MB</span>
+                                    <span class="download-count">1,247 unduhan</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="template-actions">
+                            <button class="btn-preview" onclick="previewTemplate(event, 'aiw-template-2024')">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                            <button class="btn-download">
+                                <i class="fas fa-download"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="template-item" onclick="downloadTemplate('laporan-nazhir-2024')">
+                        <div class="template-info">
+                            <div class="template-icon">
+                                <i class="fas fa-file-excel"></i>
+                            </div>
+                            <div class="template-details">
+                                <h4>Laporan Pengelolaan Nazhir</h4>
+                                <p>Template laporan bulanan dan tahunan pengelolaan wakaf</p>
+                                <div class="template-meta">
+                                    <span class="file-type">Excel</span>
+                                    <span class="file-size">890 KB</span>
+                                    <span class="download-count">892 unduhan</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="template-actions">
+                            <button class="btn-preview" onclick="previewTemplate(event, 'laporan-nazhir-2024')">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                            <button class="btn-download">
+                                <i class="fas fa-download"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="template-item" onclick="downloadTemplate('surat-kuasa-wakaf')">
+                        <div class="template-info">
+                            <div class="template-icon">
+                                <i class="fas fa-file-word"></i>
+                            </div>
+                            <div class="template-details">
+                                <h4>Surat Kuasa Pengelolaan Wakaf</h4>
+                                <p>Template surat kuasa untuk nazhir dan pengelola wakaf</p>
+                                <div class="template-meta">
+                                    <span class="file-type">Word</span>
+                                    <span class="file-size">156 KB</span>
+                                    <span class="download-count">654 unduhan</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="template-actions">
+                            <button class="btn-preview" onclick="previewTemplate(event, 'surat-kuasa-wakaf')">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                            <button class="btn-download">
+                                <i class="fas fa-download"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="template-item" onclick="downloadTemplate('form-pendaftaran-nazhir')">
+                        <div class="template-info">
+                            <div class="template-icon">
+                                <i class="fas fa-file-pdf"></i>
+                            </div>
+                            <div class="template-details">
+                                <h4>Form Pendaftaran Nazhir</h4>
+                                <p>Formulir pendaftaran dan sertifikasi nazhir wakaf BWI</p>
+                                <div class="template-meta">
+                                    <span class="file-type">PDF</span>
+                                    <span class="file-size">1.2 MB</span>
+                                    <span class="download-count">543 unduhan</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="template-actions">
+                            <button class="btn-preview" onclick="previewTemplate(event, 'form-pendaftaran-nazhir')">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                            <button class="btn-download">
+                                <i class="fas fa-download"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="template-item" onclick="downloadTemplate('kontrak-pengelolaan-wakaf')">
+                        <div class="template-info">
+                            <div class="template-icon">
+                                <i class="fas fa-file-contract"></i>
+                            </div>
+                            <div class="template-details">
+                                <h4>Kontrak Pengelolaan Wakaf Produktif</h4>
+                                <p>Template kontrak untuk pengelolaan wakaf produktif dan investasi</p>
+                                <div class="template-meta">
+                                    <span class="file-type">Word</span>
+                                    <span class="file-size">445 KB</span>
+                                    <span class="download-count">321 unduhan</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="template-actions">
+                            <button class="btn-preview" onclick="previewTemplate(event, 'kontrak-pengelolaan-wakaf')">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                            <button class="btn-download">
+                                <i class="fas fa-download"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="view-all-templates">
+                    <button class="btn-view-all" onclick="showAllTemplates()">
+                        <i class="fas fa-folder-open"></i>
+                        <span>Lihat Semua Template</span>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Guidelines Section -->
+        <section class="guidelines-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Panduan & Standar</h2>
+                    <p class="section-subtitle">Pedoman penggunaan dan standarisasi dokumen wakaf</p>
+                </div>
+
+                <div class="guidelines-grid">
+                    <div class="guideline-card" onclick="openGuideline('tata-cara-aiw')">
+                        <div class="guideline-icon">
+                            <i class="fas fa-book-open"></i>
+                        </div>
+                        <h4>Tata Cara Pembuatan AIW</h4>
+                        <p>Panduan lengkap proses pembuatan Akta Ikrar Wakaf dari awal hingga selesai</p>
+                        <div class="guideline-meta">
+                            <span class="doc-type">Panduan</span>
+                            <span class="pages">24 halaman</span>
+                        </div>
+                    </div>
+
+                    <div class="guideline-card" onclick="openGuideline('standar-laporan')">
+                        <div class="guideline-icon">
+                            <i class="fas fa-clipboard-check"></i>
+                        </div>
+                        <h4>Standar Pelaporan Nazhir</h4>
+                        <p>Standar dan format pelaporan yang harus dipenuhi oleh nazhir wakaf</p>
+                        <div class="guideline-meta">
+                            <span class="doc-type">Standar</span>
+                            <span class="pages">18 halaman</span>
+                        </div>
+                    </div>
+
+                    <div class="guideline-card" onclick="openGuideline('pedoman-dokumentasi')">
+                        <div class="guideline-icon">
+                            <i class="fas fa-archive"></i>
+                        </div>
+                        <h4>Pedoman Dokumentasi</h4>
+                        <p>Sistem pengarsipan dan dokumentasi yang baik untuk administrasi wakaf</p>
+                        <div class="guideline-meta">
+                            <span class="doc-type">Pedoman</span>
+                            <span class="pages">16 halaman</span>
+                        </div>
+                    </div>
+
+                    <div class="guideline-card" onclick="openGuideline('sop-administrasi')">
+                        <div class="guideline-icon">
+                            <i class="fas fa-tasks"></i>
+                        </div>
+                        <h4>SOP Administrasi Wakaf</h4>
+                        <p>Standard Operating Procedure untuk semua proses administrasi wakaf</p>
+                        <div class="guideline-meta">
+                            <span class="doc-type">SOP</span>
+                            <span class="pages">32 halaman</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Digital Services Section -->
+        <!-- <section class="digital-services-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Layanan Digital</h2>
+                    <p class="section-subtitle">Platform digital untuk kemudahan akses dan pengelolaan dokumen</p>
+                </div>
+
+                <div class="services-grid">
+                    <div class="service-card" onclick="openDigitalService('document-generator')">
+                        <div class="service-icon">
+                            <i class="fas fa-magic"></i>
+                        </div>
+                        <h4>Generator Dokumen</h4>
+                        <p>Buat dokumen wakaf secara otomatis dengan mengisi form online</p>
+                        <div class="service-features">
+                            <span class="feature-tag">Auto Fill</span>
+                            <span class="feature-tag">Template Smart</span>
+                        </div>
+                    </div>
+
+                    <div class="service-card" onclick="openDigitalService('document-validator')">
+                        <div class="service-icon">
+                            <i class="fas fa-check-circle"></i>
+                        </div>
+                        <h4>Validator Dokumen</h4>
+                        <p>Periksa kelengkapan dan kevalidan dokumen wakaf secara online</p>
+                        <div class="service-features">
+                            <span class="feature-tag">Real-time Check</span>
+                            <span class="feature-tag">Error Detection</span>
+                        </div>
+                    </div>
+
+                    <div class="service-card" onclick="openDigitalService('digital-signature')">
+                        <div class="service-icon">
+                            <i class="fas fa-signature"></i>
+                        </div>
+                        <h4>Tanda Tangan Digital</h4>
+                        <p>Sistem tanda tangan elektronik untuk dokumen wakaf resmi</p>
+                        <div class="service-features">
+                            <span class="feature-tag">Legally Binding</span>
+                            <span class="feature-tag">Secure</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section> -->
+    </main>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <img src="../assets/img/logo-badan-wakaf-indonesia.png" alt="Logo BWI">
+                        <div class="footer-logo-text">
+                            <strong>Tata Naskah BWI</strong>
+                            <span>Sistem Dokumen Wakaf Indonesia</span>
+                        </div>
+                    </div>
+                    <p class="footer-description">
+                        Platform manajemen dokumen resmi BWI untuk memudahkan administrasi dan pengelolaan wakaf di Indonesia.
+                    </p>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Kategori Dokumen</h4>
+                    <ul class="footer-links">
+                        <li><a href="#" onclick="showCategory('administrasi')">Administrasi</a></li>
+                        <li><a href="#" onclick="showCategory('hukum')">Hukum</a></li>
+                        <li><a href="#" onclick="showCategory('keuangan')">Keuangan</a></li>
+                        <li><a href="#" onclick="showCategory('sertifikasi')">Sertifikasi</a></li>
+                        <li><a href="https://www.bwi.go.id/category/berita/" target="_blank">Berita</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Bantuan & Dukungan</h4>
+                    <div class="contact-info">
+                        <p><i class="fas fa-question-circle"></i> FAQ Dokumen</p>
+                        <p><i class="fas fa-envelope"></i> dokumen@bwi.go.id</p>
+                        <p><i class="fas fa-phone"></i> (021) 3929-2230</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 Badan Wakaf Indonesia. Dokumen resmi dan terpercaya.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="../assets/js/bwi-app.js"></script>
+    <script src="../assets/js/main-app.js"></script>
+    <script src="../assets/js/tata-naskah.js"></script>
+</body>
+</html>

@@ -1,0 +1,683 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Data Wakaf Indonesia - BWI</title>
+    
+    <!-- Meta Tags -->
+    <meta name="description" content="Data dan statistik wakaf di Indonesia - akses informasi lengkap mengenai perkembangan wakaf nasional">
+    <meta name="keywords" content="data wakaf, statistik wakaf, BWI, wakaf Indonesia, nazhir, aset wakaf">
+    <meta name="author" content="Badan Wakaf Indonesia">
+    <meta name="theme-color" content="#007652">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="../assets/css/globals.css">
+    <link rel="stylesheet" href="../assets/css/styleguide.css">
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="../assets/css/main-styles.css">
+    <link rel="stylesheet" href="../assets/css/data-wakaf.css">
+</head>
+<body>
+    <!-- Official BWI Header -->
+    <header class="bwi-header">
+        <div class="container">
+            <div class="header-top">
+                <div class="bwi-official">
+                    <img src="../assets/img/logo-badan-wakaf-indonesia.png" alt="Logo BWI" class="bwi-logo">
+                    <div class="bwi-info">
+                        <h1 class="bwi-title">BADAN WAKAF <br> INDONESIA</h1>
+                        <p class="bwi-subtitle">Lembaga Negara Republik Indonesia</p>
+                    </div>
+                </div>
+
+                <nav class="main-nav">
+                    <a href="../index.html#hero" class="nav-link">
+                        <span>Beranda</span>
+                    </a>
+                    <a href="../index.html#services" class="nav-link active">
+                        <span>Layanan</span>
+                    </a>
+                    <a href="../index.html#growth" class="nav-link">
+                        <span>Pertumbuhan Wakaf</span>
+                    </a>
+                </nav>
+
+                <div class="header-actions">
+                    <button class="btn-wakaf-primary" onclick="redirectToSatuWakafApp()">
+                        <i class="fas fa-hand-holding-heart"></i>
+                        <span>Wakaf Sekarang</span>
+                    </button>
+                    <!-- Mobile Menu Toggle -->
+                    <button class="mobile-menu-toggle" onclick="toggleMobileMenu()">
+                        <span class="hamburger-line"></span>
+                        <span class="hamburger-line"></span>
+                        <span class="hamburger-line"></span>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Navigation Overlay -->
+        <div class="mobile-nav-overlay" id="mobileNavOverlay">
+            <div class="mobile-nav-content">
+                <div class="mobile-nav-header">
+                    <div class="mobile-brand">
+                        <img src="../assets/img/logo-badan-wakaf-indonesia.png" alt="BWI" class="mobile-logo">
+                        <div>
+                            <div class="mobile-title">BADAN WAKAF INDONESIA</div>
+                            <div class="mobile-subtitle">Lembaga Negara Republik Indonesia</div>
+                        </div>
+                    </div>
+                    <button class="mobile-nav-close" onclick="toggleMobileMenu()">
+                        <i class="fas fa-times"></i>
+                    </button>
+                </div>
+
+                <nav class="mobile-nav-links">
+                    <a href="../index.html#hero" class="mobile-nav-link">
+                        <i class="fas fa-home"></i>
+                        <span>Beranda</span>
+                    </a>
+                    <a href="../index.html#services" class="mobile-nav-link active">
+                        <i class="fas fa-th-large"></i>
+                        <span>Layanan</span>
+                    </a>
+                    <a href="../index.html#growth" class="mobile-nav-link">
+                        <i class="fas fa-chart-line"></i>
+                        <span>Pertumbuhan Wakaf</span>
+                    </a>
+                </nav>
+
+                <div class="mobile-nav-actions">
+                    <button class="mobile-wakaf-btn" onclick="redirectToSatuWakafApp()">
+                        <i class="fas fa-hand-holding-heart"></i>
+                        <span>Mulai Wakaf Sekarang</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Breadcrumb -->
+        <section class="breadcrumb">
+            <div class="container">
+                <nav class="breadcrumb-nav">
+                    <a href="../index.html" class="breadcrumb-item">
+                        <i class="fas fa-home"></i>
+                        <span>Beranda</span>
+                    </a>
+                    <span class="breadcrumb-separator">/</span>
+                    <a href="../index.html#services" class="breadcrumb-item">
+                        <span>Layanan</span>
+                    </a>
+                    <span class="breadcrumb-separator">/</span>
+                    <span class="breadcrumb-item active">Data Wakaf</span>
+                </nav>
+            </div>
+        </section>
+
+        <!-- Hero Section -->
+        <!-- <section class="data-hero">
+            <div class="container">
+                <div class="hero-content">
+                    <h1 class="hero-title">Data Wakaf Indonesia</h1>
+                    <p class="hero-subtitle">Statistik komprehensif perkembangan wakaf di Indonesia berdasarkan data resmi Badan Wakaf Indonesia (BWI)</p>
+                    
+                    <div class="hero-stats">
+                        <div class="stat">
+                            <div class="stat-number">435,768</div>
+                            <div class="stat-label">Total Lokasi Wakaf</div>
+                        </div>
+                        <div class="stat">
+                            <div class="stat-number">366,595</div>
+                            <div class="stat-label">Sertifikat Wakaf</div>
+                        </div>
+                        <div class="stat">
+                            <div class="stat-number">277,203</div>
+                            <div class="stat-label">Luas Tanah (Ha)</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section> -->
+
+        <!-- Quick Stats Overview -->
+        <section class="quick-stats-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Ringkasan Data Wakaf Nasional</h2>
+                    <p class="section-subtitle">Data terkini berdasarkan Sistem Informasi Wakaf (SIWAK) BWI</p>
+                </div>
+
+                <div class="stats-grid">
+                    <div class="stat-card tanah">
+                        <div class="stat-icon">
+                            <i class="fas fa-map"></i>
+                        </div>
+                        <div class="stat-info">
+                            <h3 class="stat-number">435,768</h3>
+                            <p class="stat-label">Lokasi Tanah Wakaf</p>
+                            <span class="stat-change">+2.5% dari tahun lalu</span>
+                        </div>
+                    </div>
+
+                    <div class="stat-card sertifikat">
+                        <div class="stat-icon">
+                            <i class="fas fa-certificate"></i>
+                        </div>
+                        <div class="stat-info">
+                            <h3 class="stat-number">366,595</h3>
+                            <p class="stat-label">Sertifikat Tanah Wakaf</p>
+                            <span class="stat-change">+1.8% dari tahun lalu</span>
+                        </div>
+                    </div>
+
+                    <div class="stat-card luas">
+                        <div class="stat-icon">
+                            <i class="fas fa-ruler-combined"></i>
+                        </div>
+                        <div class="stat-info">
+                            <h3 class="stat-number">277,203</h3>
+                            <p class="stat-label">Luas Tanah (Hektar)</p>
+                            <span class="stat-change">+3.2% dari tahun lalu</span>
+                        </div>
+                    </div>
+
+                    <div class="stat-card nazhir">
+                        <div class="stat-icon">
+                            <i class="fas fa-users-cog"></i>
+                        </div>
+                        <div class="stat-info">
+                            <h3 class="stat-number">2,847</h3>
+                            <p class="stat-label">Nazhir Tersertifikasi</p>
+                            <span class="stat-change">+15.7% dari tahun lalu</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Regional Data Section -->
+        <section class="regional-data-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Data Wakaf Per Provinsi</h2>
+                    <p class="section-subtitle">Sebaran wakaf di seluruh Indonesia</p>
+                </div>
+
+                <div class="regional-grid">
+                    <div class="region-card">
+                        <div class="region-header">
+                            <h4>Jawa Barat</h4>
+                            <span class="region-rank">#1</span>
+                        </div>
+                        <div class="region-stats">
+                            <div class="region-stat">
+                                <span class="stat-number">89,456</span>
+                                <span class="stat-label">Lokasi</span>
+                            </div>
+                            <div class="region-stat">
+                                <span class="stat-number">45,230</span>
+                                <span class="stat-label">Hektar</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="region-card">
+                        <div class="region-header">
+                            <h4>Jawa Timur</h4>
+                            <span class="region-rank">#2</span>
+                        </div>
+                        <div class="region-stats">
+                            <div class="region-stat">
+                                <span class="stat-number">76,892</span>
+                                <span class="stat-label">Lokasi</span>
+                            </div>
+                            <div class="region-stat">
+                                <span class="stat-number">38,670</span>
+                                <span class="stat-label">Hektar</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="region-card">
+                        <div class="region-header">
+                            <h4>Jawa Tengah</h4>
+                            <span class="region-rank">#3</span>
+                        </div>
+                        <div class="region-stats">
+                            <div class="region-stat">
+                                <span class="stat-number">65,234</span>
+                                <span class="stat-label">Lokasi</span>
+                            </div>
+                            <div class="region-stat">
+                                <span class="stat-number">32,150</span>
+                                <span class="stat-label">Hektar</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="region-card">
+                        <div class="region-header">
+                            <h4>Sumatera Utara</h4>
+                            <span class="region-rank">#4</span>
+                        </div>
+                        <div class="region-stats">
+                            <div class="region-stat">
+                                <span class="stat-number">34,567</span>
+                                <span class="stat-label">Lokasi</span>
+                            </div>
+                            <div class="region-stat">
+                                <span class="stat-number">28,450</span>
+                                <span class="stat-label">Hektar</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="region-card">
+                        <div class="region-header">
+                            <h4>Aceh</h4>
+                            <span class="region-rank">#5</span>
+                        </div>
+                        <div class="region-stats">
+                            <div class="region-stat">
+                                <span class="stat-number">28,945</span>
+                                <span class="stat-label">Lokasi</span>
+                            </div>
+                            <div class="region-stat">
+                                <span class="stat-number">25,320</span>
+                                <span class="stat-label">Hektar</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="region-card">
+                        <div class="region-header">
+                            <h4>Sulawesi Selatan</h4>
+                            <span class="region-rank">#6</span>
+                        </div>
+                        <div class="region-stats">
+                            <div class="region-stat">
+                                <span class="stat-number">19,678</span>
+                                <span class="stat-label">Lokasi</span>
+                            </div>
+                            <div class="region-stat">
+                                <span class="stat-number">18,450</span>
+                                <span class="stat-label">Hektar</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="view-all-regions">
+                    <button class="btn-view-all" onclick="showAllProvinces()">
+                        <i class="fas fa-map-marked-alt"></i>
+                        <span>Lihat Data Semua Provinsi</span>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Wakaf Types Section -->
+        <section class="wakaf-types-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Jenis Pemanfaatan Wakaf</h2>
+                    <p class="section-subtitle">Kategorisasi penggunaan tanah wakaf di Indonesia</p>
+                </div>
+
+                <div class="types-grid">
+                    <div class="type-card masjid">
+                        <div class="type-icon">
+                            <i class="fas fa-mosque"></i>
+                        </div>
+                        <h4>Masjid & Mushola</h4>
+                        <div class="type-stats">
+                            <span class="percentage">65.2%</span>
+                            <span class="count">284,095 lokasi</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 65.2%"></div>
+                        </div>
+                    </div>
+
+                    <div class="type-card pendidikan">
+                        <div class="type-icon">
+                            <i class="fas fa-graduation-cap"></i>
+                        </div>
+                        <h4>Pendidikan</h4>
+                        <div class="type-stats">
+                            <span class="percentage">18.7%</span>
+                            <span class="count">81,489 lokasi</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 18.7%"></div>
+                        </div>
+                    </div>
+
+                    <div class="type-card sosial">
+                        <div class="type-icon">
+                            <i class="fas fa-heart"></i>
+                        </div>
+                        <h4>Sosial</h4>
+                        <div class="type-stats">
+                            <span class="percentage">8.9%</span>
+                            <span class="count">38,783 lokasi</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 8.9%"></div>
+                        </div>
+                    </div>
+
+                    <div class="type-card ekonomi">
+                        <div class="type-icon">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                        <h4>Ekonomi</h4>
+                        <div class="type-stats">
+                            <span class="percentage">4.8%</span>
+                            <span class="count">20,917 lokasi</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 4.8%"></div>
+                        </div>
+                    </div>
+
+                    <div class="type-card lainnya">
+                        <div class="type-icon">
+                            <i class="fas fa-ellipsis-h"></i>
+                        </div>
+                        <h4>Lainnya</h4>
+                        <div class="type-stats">
+                            <span class="percentage">2.4%</span>
+                            <span class="count">10,484 lokasi</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 2.4%"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Wakaf Growth Chart Section -->
+        <section class="growth-chart-section" id="growth">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Pertumbuhan Wakaf Indonesia</h2>
+                    <p class="section-subtitle">Perkembangan aset wakaf nasional dari tahun 2020 hingga 2025</p>
+                </div>
+
+                <div class="growth-chart-wrapper">
+                    <div class="chart-main">
+                        <div class="chart-header-info">
+                            <div class="chart-title-block">
+                                <h3 class="chart-title">
+                                    <i class="fas fa-chart-line"></i>
+                                    Total Aset Wakaf Nasional
+                                </h3>
+                                <div class="chart-total-value">Rp 400 Triliun</div>
+                                <p class="chart-description">Dalam Triliun Rupiah</p>
+                            </div>
+                            <div class="chart-legend">
+                                <div class="legend-item">
+                                    <span class="legend-color" style="background: #047857;"></span>
+                                    <span>Realisasi</span>
+                                </div>
+                                <div class="legend-item">
+                                    <span class="legend-color" style="background: #10b981;"></span>
+                                    <span>Proyeksi</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="chart-content">
+                            <div class="chart-y-axis">
+                                <div class="y-label">500T</div>
+                                <div class="y-label">400T</div>
+                                <div class="y-label">300T</div>
+                                <div class="y-label">200T</div>
+                                <div class="y-label">100T</div>
+                                <div class="y-label">0</div>
+                            </div>
+
+                            <div class="chart-bars-container">
+                                <div class="chart-bar-wrapper">
+                                    <div class="bar-column">
+                                        <div class="bar-value">180T</div>
+                                        <div class="bar" style="height: 36%; background: linear-gradient(180deg, #047857 0%, #059669 100%);">
+                                            <div class="bar-tooltip">
+                                                <strong>2020</strong>
+                                                <span>Rp 180 Triliun</span>
+                                            </div>
+                                        </div>
+                                        <div class="bar-year">2020</div>
+                                    </div>
+                                </div>
+
+                                <div class="chart-bar-wrapper">
+                                    <div class="bar-column">
+                                        <div class="bar-value">215T</div>
+                                        <div class="bar" style="height: 43%; background: linear-gradient(180deg, #047857 0%, #059669 100%);">
+                                            <div class="bar-tooltip">
+                                                <strong>2021</strong>
+                                                <span>Rp 215 Triliun</span>
+                                                <small>+19.4%</small>
+                                            </div>
+                                        </div>
+                                        <div class="bar-year">2021</div>
+                                    </div>
+                                </div>
+
+                                <div class="chart-bar-wrapper">
+                                    <div class="bar-column">
+                                        <div class="bar-value">250T</div>
+                                        <div class="bar" style="height: 50%; background: linear-gradient(180deg, #047857 0%, #059669 100%);">
+                                            <div class="bar-tooltip">
+                                                <strong>2022</strong>
+                                                <span>Rp 250 Triliun</span>
+                                                <small>+16.3%</small>
+                                            </div>
+                                        </div>
+                                        <div class="bar-year">2022</div>
+                                    </div>
+                                </div>
+
+                                <div class="chart-bar-wrapper">
+                                    <div class="bar-column">
+                                        <div class="bar-value">320T</div>
+                                        <div class="bar" style="height: 64%; background: linear-gradient(180deg, #047857 0%, #059669 100%);">
+                                            <div class="bar-tooltip">
+                                                <strong>2023</strong>
+                                                <span>Rp 320 Triliun</span>
+                                                <small>+28%</small>
+                                            </div>
+                                        </div>
+                                        <div class="bar-year">2023</div>
+                                    </div>
+                                </div>
+
+                                <div class="chart-bar-wrapper">
+                                    <div class="bar-column">
+                                        <div class="bar-value">400T</div>
+                                        <div class="bar" style="height: 80%; background: linear-gradient(180deg, #047857 0%, #059669 100%);">
+                                            <div class="bar-tooltip">
+                                                <strong>2024</strong>
+                                                <span>Rp 400 Triliun</span>
+                                                <small>+25%</small>
+                                            </div>
+                                        </div>
+                                        <div class="bar-year">2024</div>
+                                    </div>
+                                </div>
+
+                                <div class="chart-bar-wrapper">
+                                    <div class="bar-column">
+                                        <div class="bar-value">480T</div>
+                                        <div class="bar" style="height: 96%; background: linear-gradient(180deg, #10b981 0%, #34d399 100%); opacity: 0.8;">
+                                            <div class="bar-tooltip">
+                                                <strong>2025</strong>
+                                                <span>Rp 480 Triliun</span>
+                                                <small>Proyeksi +20%</small>
+                                            </div>
+                                        </div>
+                                        <div class="bar-year">2025</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="chart-summary">
+                            <div class="summary-item">
+                                <div class="summary-icon">
+                                    <i class="fas fa-chart-line"></i>
+                                </div>
+                                <div class="summary-content">
+                                    <div class="summary-label">Pertumbuhan Total</div>
+                                    <div class="summary-value">166.7%</div>
+                                    <div class="summary-desc">2020-2025</div>
+                                </div>
+                            </div>
+                            <div class="summary-item">
+                                <div class="summary-icon">
+                                    <i class="fas fa-percentage"></i>
+                                </div>
+                                <div class="summary-content">
+                                    <div class="summary-label">Rata-rata Pertumbuhan</div>
+                                    <div class="summary-value">21.7%</div>
+                                    <div class="summary-desc">Per Tahun</div>
+                                </div>
+                            </div>
+                            <div class="summary-item">
+                                <div class="summary-icon">
+                                    <i class="fas fa-bullseye"></i>
+                                </div>
+                                <div class="summary-content">
+                                    <div class="summary-label">Target 2025</div>
+                                    <div class="summary-value">Rp 480T</div>
+                                    <div class="summary-desc">Proyeksi Optimis</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Wakaf Categories Section -->
+                        <div class="wakaf-categories">
+                            <h4 class="categories-title">
+                                <i class="fas fa-layer-group"></i>
+                                Kategori Wakaf Indonesia
+                            </h4>
+
+                            <div class="categories-grid">
+                                <div class="category-item">
+                                    <div class="category-icon">
+                                        <i class="fas fa-coins"></i>
+                                    </div>
+                                    <div class="category-content">
+                                        <div class="category-title">Wakaf Uang</div>
+                                        <div class="category-value">Rp 185 T</div>
+                                        <div class="category-return">Hasil Tahunan: Rp 18.5 T <div class="category-percent">46.3%</div></div>
+                                    </div>
+                                </div>
+
+                                <div class="category-item">
+                                    <div class="category-icon">
+                                        <i class="fas fa-industry"></i>
+                                    </div>
+                                    <div class="category-content">
+                                        <div class="category-title">Wakaf Produktif</div>
+                                        <div class="category-value">Rp 120 T</div>
+                                        <div class="category-return">Hasil Tahunan: Rp 14.4 T <div class="category-percent">12%</div></div>
+                                    </div>
+                                </div>
+
+                                <div class="category-item">
+                                    <div class="category-icon">
+                                        <i class="fas fa-building"></i>
+                                    </div>
+                                    <div class="category-content">
+                                        <div class="category-title">Wakaf Melalui Uang</div>
+                                        <div class="category-value">Rp 60 T</div>
+                                        <div class="category-return">Hasil Tahunan: Rp 4.8 T <div class="category-percent">8%</div></div>
+                                    </div>
+                                </div>
+
+                                <div class="category-item">
+                                    <div class="category-icon">
+                                        <i class="fas fa-heart"></i>
+                                    </div>
+                                    <div class="category-content">
+                                        <div class="category-title">Wakaf Sosial</div>
+                                        <div class="category-value">Rp 35 T</div>
+                                        <div class="category-return">Hasil Tahunan: Rp 2.8 T <div class="category-percent">8%</div></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <img src="../assets/img/logo-badan-wakaf-indonesia.png" alt="Logo BWI">
+                        <div class="footer-logo-text">
+                            <strong>Data Wakaf Indonesia</strong>
+                            <span>Sistem Informasi Wakaf BWI</span>
+                        </div>
+                    </div>
+                    <p class="footer-description">
+                        Data wakaf resmi dari Badan Wakaf Indonesia (BWI) yang diupdate secara berkala untuk transparansi dan akuntabilitas.
+                    </p>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Akses Data</h4>
+                    <ul class="footer-links">
+                        <li><a href="#" onclick="visitSIWAK()">SIWAK BWI</a></li>
+                        <li><a href="#" onclick="visitOpenData()">Open Data Portal</a></li>
+                        <li><a href="#" onclick="downloadReport()">Laporan Statistik</a></li>
+                        <li><a href="#" onclick="showDataRequest()">Request Data</a></li>
+                        <li><a href="https://www.bwi.go.id/category/berita/" target="_blank">Berita</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Informasi Data</h4>
+                    <div class="contact-info">
+                        <p><i class="fas fa-sync-alt"></i> Update terakhir: 18 Sep 2024</p>
+                        <p><i class="fas fa-envelope"></i> data@bwi.go.id</p>
+                        <p><i class="fas fa-phone"></i> (021) 3929-2230</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 Badan Wakaf Indonesia. Data akurat berdasarkan SIWAK BWI.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="../assets/js/bwi-app.js"></script>
+    <script src="../assets/js/main-app.js"></script>
+    <script src="../assets/js/data-wakaf.js"></script>
+</body>
+</html>

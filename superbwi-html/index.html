@@ -1,0 +1,950 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>SuperApps BWI - Platform Wakaf Digital Indonesia</title>
+    
+    <!-- Meta Tags -->
+    <meta name="description" content="SuperApps BWI - Platform Wakaf Digital Indonesia. Kelola wakaf, konsultasi, dan sertifikasi nazhir dalam satu aplikasi.">
+    <meta name="keywords" content="wakaf, BWI, Indonesia, nazhir, sertifikasi, konsultasi">
+    <meta name="author" content="Badan Wakaf Indonesia">
+    <meta name="theme-color" content="#007652">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="assets/css/globals.css">
+    <link rel="stylesheet" href="assets/css/styleguide.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/main-styles.css">
+</head>
+
+<body>
+    <!-- Official BWI Header -->
+    <header class="bwi-header">
+        <div class="container">
+            <div class="header-top">
+                <div class="bwi-official">
+                    <img src="assets/img/logo-badan-wakaf-indonesia.png" alt="Logo BWI" class="bwi-logo">
+                    <div class="bwi-info">
+                        <h1 class="bwi-title">BADAN WAKAF <br> INDONESIA</h1>                        
+                    </div>
+                </div>
+
+                <nav class="main-nav">
+                    <a href="#hero" class="nav-link active">
+                        <span>Beranda</span>
+                    </a>
+                    <a href="#services" class="nav-link">
+                        <span>Layanan</span>
+                    </a>
+                    <a href="#growth" class="nav-link">
+                        <span>Pertumbuhan Wakaf</span>
+                    </a>
+                </nav>
+
+                <div class="header-actions">
+                    <button class="btn-wakaf-primary" onclick="redirectToSatuWakafApp()">
+                        <i class="fas fa-hand-holding-heart"></i>
+                        <span>Wakaf Sekarang</span>
+                    </button>
+                    <!-- Mobile Menu Toggle -->
+                    <button class="mobile-menu-toggle" onclick="toggleMobileMenu()">
+                        <span class="hamburger-line"></span>
+                        <span class="hamburger-line"></span>
+                        <span class="hamburger-line"></span>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Navigation Overlay -->
+        <div class="mobile-nav-overlay" id="mobileNavOverlay">
+            <div class="mobile-nav-content">
+                <div class="mobile-nav-header">
+                    <div class="mobile-brand">
+                        <img src="assets/img/logo-badan-wakaf-indonesia.png" alt="BWI" class="mobile-logo">
+                        <div>
+                            <div class="mobile-title">BADAN WAKAF INDONESIA</div>
+                            <div class="mobile-subtitle">Lembaga Negara Republik Indonesia</div>
+                        </div>
+                    </div>
+                    <button class="mobile-nav-close" onclick="toggleMobileMenu()">
+                        <i class="fas fa-times"></i>
+                    </button>
+                </div>
+
+                <nav class="mobile-nav-links">
+                    <a href="#hero" class="mobile-nav-link active">
+                        <i class="fas fa-home"></i>
+                        <span>Beranda</span>
+                    </a>
+                    <a href="#services" class="mobile-nav-link">
+                        <i class="fas fa-th-large"></i>
+                        <span>Layanan</span>
+                    </a>
+                    <a href="#growth" class="mobile-nav-link">
+                        <i class="fas fa-chart-line"></i>
+                        <span>Pertumbuhan Wakaf</span>
+                    </a>
+                </nav>
+
+                <div class="mobile-nav-actions">
+                    <button class="mobile-wakaf-btn" onclick="redirectToSatuWakafApp()">
+                        <i class="fas fa-hand-holding-heart"></i>
+                        <span>Mulai Wakaf Sekarang</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-content">
+
+        <!-- Hero Banner Section -->
+        <section class="hero-banner" id="hero">
+            <div class="container">
+                <div class="banner-wrapper">
+                    <div class="banner-content">
+                        <h1 class="banner-title">SuperApps BWI - Ekosistem Digital Wakaf Terpadu</h1>
+                        <p class="banner-subtitle">Platform all-in-one yang mengintegrasikan seluruh layanan wakaf, kenadziran, sertifikasi, konsultasi, dan data wakaf nasional dalam satu aplikasi untuk memudahkan pengelolaan wakaf di Indonesia</p>
+                        <div class="banner-actions">
+                            <button class="btn-banner-primary" onclick="redirectToSatuWakafApp()">
+                                <i class="fas fa-hand-holding-heart"></i>
+                                Mulai Berwakaf
+                            </button>
+                            <button class="btn-banner-secondary" onclick="navigateToPage('pages/tentang-bwi.html')">
+                                <i class="fas fa-play-circle"></i>
+                                Pelajari Lebih Lanjut
+                            </button>
+                        </div>
+                        <div class="banner-stats">
+                            <div class="stat-item">
+                                <div class="stat-number">400T+</div>
+                                <div class="stat-label">Total Aset Wakaf</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-number">500K+</div>
+                                <div class="stat-label">Pewakaf Aktif</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-number">1000+</div>
+                                <div class="stat-label">Nazhir Tersertifikasi</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="banner-image">
+                        <img src="/assets/img/hero.jpg" alt="Wakaf Digital Indonesia" class="hero-img">
+                        <!-- <div class="image-overlay"></div> -->
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section class="services-section" id="services">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Layanan SuperApps</h2>
+                    <p class="section-subtitle">Platform terintegrasi untuk semua kebutuhan wakaf dan layanan BWI</p>
+                </div>
+
+                <!-- Unified Services Grid -->
+                <div class="services-grid">
+                    <div class="service-item" onclick="window.open('https://wakaf.bwi.go.id', '_blank')">
+                        <div class="service-icon">
+                            <i class="fas fa-project-diagram"></i>
+                        </div>
+                        <p class="service-name">Program</p>
+                    </div>
+                    <div class="service-item" onclick="navigateToPage('pages/wakaf-digital.html')">
+                        <div class="service-icon">
+                            <i class="fas fa-hand-holding-heart"></i>
+                        </div>
+                        <p class="service-name">Wakaf Digital</p>
+                    </div>
+                    <div class="service-item" onclick="navigateToPage('pages/kenadziran.html')">
+                        <div class="service-icon">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <p class="service-name">Kenadziran</p>
+                    </div>
+                    <div class="service-item" onclick="navigateToPage('pages/sertifikasi-new.html')">
+                        <div class="service-icon">
+                            <i class="fas fa-certificate"></i>
+                        </div>
+                        <p class="service-name">Sertifikasi</p>
+                    </div>
+                    <div class="service-item" onclick="navigateToPage('pages/konsultasi-new.html')">
+                        <div class="service-icon">
+                            <i class="fas fa-comments"></i>
+                        </div>
+                        <p class="service-name">Konsultasi</p>
+                    </div>
+                    <div class="service-item" onclick="navigateToPage('pages/data-wakaf.html')">
+                        <div class="service-icon">
+                            <i class="fas fa-chart-bar"></i>
+                        </div>
+                        <p class="service-name">Data Wakaf</p>
+                    </div>
+                    <div class="service-item" onclick="window.open('https://www.bwi.go.id/category/berita/', '_blank')">
+                        <div class="service-icon">
+                            <i class="fas fa-newspaper"></i>
+                        </div>
+                        <p class="service-name">Berita</p>
+                    </div>
+                    <div class="service-item" onclick="showLiterasi()">
+                        <div class="service-icon">
+                            <i class="fas fa-book"></i>
+                        </div>
+                        <p class="service-name">Literasi</p>
+                    </div>
+                    <div class="service-item" onclick="navigateToPage('pages/tata-naskah.html')">
+                        <div class="service-icon">
+                            <i class="fas fa-file-alt"></i>
+                        </div>
+                        <p class="service-name">Tata Naskah</p>
+                    </div>
+                    <div class="service-item" onclick="navigateToPage('pages/tentang-bwi.html')">
+                        <div class="service-icon">
+                            <i class="fas fa-info-circle"></i>
+                        </div>
+                        <p class="service-name">Tentang BWI</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Wakaf Growth Chart Section -->
+        <section class="growth-chart-section" id="growth">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Pertumbuhan Wakaf Indonesia</h2>
+                    <p class="section-subtitle">Perkembangan aset wakaf nasional dari tahun 2020 hingga 2025</p>
+                </div>
+
+                <div class="growth-chart-wrapper">
+                    <div class="chart-main">
+                        <div class="chart-header-info">
+                            <div class="chart-title-block">
+                                <h3 class="chart-title">
+                                    <i class="fas fa-chart-line"></i>
+                                    Total Aset Wakaf Nasional
+                                </h3>
+                                <div class="chart-total-value">Rp 400 Triliun</div>
+                                <p class="chart-description">Dalam Triliun Rupiah</p>
+                            </div>
+                            <div class="chart-legend">
+                                <div class="legend-item">
+                                    <span class="legend-color" style="background: #047857;"></span>
+                                    <span>Realisasi</span>
+                                </div>
+                                <div class="legend-item">
+                                    <span class="legend-color" style="background: #10b981;"></span>
+                                    <span>Proyeksi</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="chart-content">
+                            <div class="chart-y-axis">
+                                <div class="y-label">500T</div>
+                                <div class="y-label">400T</div>
+                                <div class="y-label">300T</div>
+                                <div class="y-label">200T</div>
+                                <div class="y-label">100T</div>
+                                <div class="y-label">0</div>
+                            </div>
+
+                            <div class="chart-bars-container">
+                                <div class="chart-bar-wrapper">
+                                    <div class="bar-column">
+                                        <div class="bar-value">180T</div>
+                                        <div class="bar" style="height: 36%; background: linear-gradient(180deg, #047857 0%, #059669 100%);">
+                                            <div class="bar-tooltip">
+                                                <strong>2020</strong>
+                                                <span>Rp 180 Triliun</span>
+                                            </div>
+                                        </div>
+                                        <div class="bar-year">2020</div>
+                                    </div>
+                                </div>
+
+                                <div class="chart-bar-wrapper">
+                                    <div class="bar-column">
+                                        <div class="bar-value">215T</div>
+                                        <div class="bar" style="height: 43%; background: linear-gradient(180deg, #047857 0%, #059669 100%);">
+                                            <div class="bar-tooltip">
+                                                <strong>2021</strong>
+                                                <span>Rp 215 Triliun</span>
+                                                <small>+19.4%</small>
+                                            </div>
+                                        </div>
+                                        <div class="bar-year">2021</div>
+                                    </div>
+                                </div>
+
+                                <div class="chart-bar-wrapper">
+                                    <div class="bar-column">
+                                        <div class="bar-value">250T</div>
+                                        <div class="bar" style="height: 50%; background: linear-gradient(180deg, #047857 0%, #059669 100%);">
+                                            <div class="bar-tooltip">
+                                                <strong>2022</strong>
+                                                <span>Rp 250 Triliun</span>
+                                                <small>+16.3%</small>
+                                            </div>
+                                        </div>
+                                        <div class="bar-year">2022</div>
+                                    </div>
+                                </div>
+
+                                <div class="chart-bar-wrapper">
+                                    <div class="bar-column">
+                                        <div class="bar-value">320T</div>
+                                        <div class="bar" style="height: 64%; background: linear-gradient(180deg, #047857 0%, #059669 100%);">
+                                            <div class="bar-tooltip">
+                                                <strong>2023</strong>
+                                                <span>Rp 320 Triliun</span>
+                                                <small>+28%</small>
+                                            </div>
+                                        </div>
+                                        <div class="bar-year">2023</div>
+                                    </div>
+                                </div>
+
+                                <div class="chart-bar-wrapper">
+                                    <div class="bar-column">
+                                        <div class="bar-value">400T</div>
+                                        <div class="bar" style="height: 80%; background: linear-gradient(180deg, #047857 0%, #059669 100%);">
+                                            <div class="bar-tooltip">
+                                                <strong>2024</strong>
+                                                <span>Rp 400 Triliun</span>
+                                                <small>+25%</small>
+                                            </div>
+                                        </div>
+                                        <div class="bar-year">2024</div>
+                                    </div>
+                                </div>
+
+                                <div class="chart-bar-wrapper">
+                                    <div class="bar-column">
+                                        <div class="bar-value">480T</div>
+                                        <div class="bar" style="height: 96%; background: linear-gradient(180deg, #10b981 0%, #34d399 100%); opacity: 0.8;">
+                                            <div class="bar-tooltip">
+                                                <strong>2025</strong>
+                                                <span>Rp 480 Triliun</span>
+                                                <small>Proyeksi +20%</small>
+                                            </div>
+                                        </div>
+                                        <div class="bar-year">2025</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="chart-summary">
+                            <div class="summary-item">
+                                <div class="summary-icon">
+                                    <i class="fas fa-chart-line"></i>
+                                </div>
+                                <div class="summary-content">
+                                    <div class="summary-label">Pertumbuhan Total</div>
+                                    <div class="summary-value">166.7%</div>
+                                    <div class="summary-desc">2020-2025</div>
+                                </div>
+                            </div>
+                            <div class="summary-item">
+                                <div class="summary-icon">
+                                    <i class="fas fa-percentage"></i>
+                                </div>
+                                <div class="summary-content">
+                                    <div class="summary-label">Rata-rata Pertumbuhan</div>
+                                    <div class="summary-value">21.7%</div>
+                                    <div class="summary-desc">Per Tahun</div>
+                                </div>
+                            </div>
+                            <div class="summary-item">
+                                <div class="summary-icon">
+                                    <i class="fas fa-bullseye"></i>
+                                </div>
+                                <div class="summary-content">
+                                    <div class="summary-label">Target 2025</div>
+                                    <div class="summary-value">Rp 480T</div>
+                                    <div class="summary-desc">Proyeksi Optimis</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Wakaf Categories Section -->
+                        <div class="wakaf-categories">
+                            <h4 class="categories-title">
+                                <i class="fas fa-layer-group"></i>
+                                Kategori Wakaf Indonesia
+                            </h4>
+
+                            <div class="categories-grid">
+                                <div class="category-item">
+                                    <div class="category-icon">
+                                        <i class="fas fa-coins"></i>
+                                    </div>
+                                    <div class="category-content">
+                                        <div class="category-title">Wakaf Uang</div>
+                                        <div class="category-value">Rp 185 T</div>                                        
+                                        <div class="category-return">Hasil Tahunan: Rp 18.5 T <div class="category-percent">46.3%</div></div>
+                                    </div>
+                                </div>
+
+                                <div class="category-item">
+                                    <div class="category-icon">
+                                        <i class="fas fa-industry"></i>
+                                    </div>
+                                    <div class="category-content">
+                                        <div class="category-title">Wakaf Produktif</div>
+                                        <div class="category-value">Rp 120 T</div>                                        
+                                        <div class="category-return">Hasil Tahunan: Rp 14.4 T <div class="category-percent">12%</div></div>
+                                    </div>
+                                </div>
+
+                                <div class="category-item">
+                                    <div class="category-icon">
+                                        <i class="fas fa-building"></i>
+                                    </div>
+                                    <div class="category-content">
+                                        <div class="category-title">Wakaf Melalui Uang</div>
+                                        <div class="category-value">Rp 60 T</div>                                        
+                                        <div class="category-return">Hasil Tahunan: Rp 4.8 T <div class="category-percent">8%</div></div>
+                                    </div>
+                                </div>
+
+                                <div class="category-item">
+                                    <div class="category-icon">
+                                        <i class="fas fa-heart"></i>
+                                    </div>
+                                    <div class="category-content">
+                                        <div class="category-title">Wakaf Sosial</div>
+                                        <div class="category-value">Rp 35 T</div>                                        
+                                        <div class="category-return">Hasil Tahunan: Rp 2.8 T <div class="category-percent">8%</div></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Top Nazhir Section -->
+        <section class="top-nazhir-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Top 10 Nazhir Terdepan Indonesia</h2>
+                    <p class="section-subtitle">Nazhir terpercaya dengan pengelolaan aset wakaf terbaik</p>
+                </div>
+
+                <div class="nazhir-container">
+                    <!-- Top 3 Podium -->
+                    <div class="nazhir-podium">
+                        <div class="podium-item podium-2">
+                            <div class="podium-avatar">
+                                <div class="avatar-circle silver">
+                                    <span class="avatar-text">DD</span>
+                                </div>
+                                <div class="podium-rank silver">2</div>
+                            </div>
+                            <div class="podium-info">
+                                <h3 class="podium-name">Dompet Dhuafa</h3>
+                                <p class="podium-location">
+                                    <i class="fas fa-map-marker-alt"></i> Jakarta
+                                </p>
+                                <div class="podium-stats">
+                                    <div class="podium-stat">
+                                        <span class="stat-value">Rp 42 T</span>
+                                        <span class="stat-label">Dana Kelola</span>
+                                    </div>
+                                    <div class="podium-stat">
+                                        <span class="stat-value">890</span>
+                                        <span class="stat-label">Program</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="podium-item podium-1">
+                            <div class="podium-avatar">
+                                <div class="avatar-circle gold">
+                                    <span class="avatar-text">BWI</span>
+                                </div>
+                                <div class="podium-rank gold">
+                                    <i class="fas fa-crown"></i>
+                                    <span>1</span>
+                                </div>
+                            </div>
+                            <div class="podium-info">
+                                <h3 class="podium-name">Badan Wakaf Indonesia</h3>
+                                <p class="podium-location">
+                                    <i class="fas fa-map-marker-alt"></i> Jakarta
+                                </p>
+                                <div class="podium-stats">
+                                    <div class="podium-stat">
+                                        <span class="stat-value">Rp 85 T</span>
+                                        <span class="stat-label">Dana Kelola</span>
+                                    </div>
+                                    <div class="podium-stat">
+                                        <span class="stat-value">1,245</span>
+                                        <span class="stat-label">Program</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="podium-item podium-3">
+                            <div class="podium-avatar">
+                                <div class="avatar-circle bronze">
+                                    <span class="avatar-text">RZ</span>
+                                </div>
+                                <div class="podium-rank bronze">3</div>
+                            </div>
+                            <div class="podium-info">
+                                <h3 class="podium-name">Rumah Zakat</h3>
+                                <p class="podium-location">
+                                    <i class="fas fa-map-marker-alt"></i> Bandung
+                                </p>
+                                <div class="podium-stats">
+                                    <div class="podium-stat">
+                                        <span class="stat-value">Rp 38 T</span>
+                                        <span class="stat-label">Dana Kelola</span>
+                                    </div>
+                                    <div class="podium-stat">
+                                        <span class="stat-value">745</span>
+                                        <span class="stat-label">Program</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Remaining 7 Nazhir -->
+                    <div class="nazhir-list">
+                        <div class="nazhir-card" data-rank="4">
+                            <div class="nazhir-rank-number">4</div>
+                            <div class="nazhir-content">
+                                <div class="nazhir-info-wrapper">
+                                    <h4 class="nazhir-name">PKPU Human Initiative</h4>
+                                    <p class="nazhir-location">
+                                        <i class="fas fa-map-marker-alt"></i> Jakarta
+                                    </p>
+                                    <div class="nazhir-metrics">
+                                        <div class="metric-item">
+                                            <span class="metric-value">Rp 35 T</span>
+                                            <span class="metric-label">Dana Kelola</span>
+                                        </div>
+                                        <div class="metric-item">
+                                            <span class="metric-value">620</span>
+                                            <span class="metric-label">Program</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="nazhir-card" data-rank="5">
+                            <div class="nazhir-rank-number">5</div>
+                            <div class="nazhir-content">
+                                <div class="nazhir-info-wrapper">
+                                    <h4 class="nazhir-name">Baitul Mal Hidayatullah</h4>
+                                    <p class="nazhir-location">
+                                        <i class="fas fa-map-marker-alt"></i> Malang
+                                    </p>
+                                    <div class="nazhir-metrics">
+                                        <div class="metric-item">
+                                            <span class="metric-value">Rp 28 T</span>
+                                            <span class="metric-label">Dana Kelola</span>
+                                        </div>
+                                        <div class="metric-item">
+                                            <span class="metric-value">495</span>
+                                            <span class="metric-label">Program</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="nazhir-card" data-rank="6">
+                            <div class="nazhir-rank-number">6</div>
+                            <div class="nazhir-content">
+                                <div class="nazhir-info-wrapper">
+                                    <h4 class="nazhir-name">Yayasan Daarut Tauhiid</h4>
+                                    <p class="nazhir-location">
+                                        <i class="fas fa-map-marker-alt"></i> Bandung
+                                    </p>
+                                    <div class="nazhir-metrics">
+                                        <div class="metric-item">
+                                            <span class="metric-value">Rp 22 T</span>
+                                            <span class="metric-label">Dana Kelola</span>
+                                        </div>
+                                        <div class="metric-item">
+                                            <span class="metric-value">380</span>
+                                            <span class="metric-label">Program</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="nazhir-card" data-rank="7">
+                            <div class="nazhir-rank-number">7</div>
+                            <div class="nazhir-content">
+                                <div class="nazhir-info-wrapper">
+                                    <h4 class="nazhir-name">Aksi Cepat Tanggap</h4>
+                                    <p class="nazhir-location">
+                                        <i class="fas fa-map-marker-alt"></i> Jakarta
+                                    </p>
+                                    <div class="nazhir-metrics">
+                                        <div class="metric-item">
+                                            <span class="metric-value">Rp 19 T</span>
+                                            <span class="metric-label">Dana Kelola</span>
+                                        </div>
+                                        <div class="metric-item">
+                                            <span class="metric-value">325</span>
+                                            <span class="metric-label">Program</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="nazhir-card" data-rank="8">
+                            <div class="nazhir-rank-number">8</div>
+                            <div class="nazhir-content">
+                                <div class="nazhir-info-wrapper">
+                                    <h4 class="nazhir-name">LAZNAS BSM Umat</h4>
+                                    <p class="nazhir-location">
+                                        <i class="fas fa-map-marker-alt"></i> Jakarta
+                                    </p>
+                                    <div class="nazhir-metrics">
+                                        <div class="metric-item">
+                                            <span class="metric-value">Rp 16 T</span>
+                                            <span class="metric-label">Dana Kelola</span>
+                                        </div>
+                                        <div class="metric-item">
+                                            <span class="metric-value">285</span>
+                                            <span class="metric-label">Program</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="nazhir-card" data-rank="9">
+                            <div class="nazhir-rank-number">9</div>
+                            <div class="nazhir-content">
+                                <div class="nazhir-info-wrapper">
+                                    <h4 class="nazhir-name">Yayasan Dana Sosial Al-Falah</h4>
+                                    <p class="nazhir-location">
+                                        <i class="fas fa-map-marker-alt"></i> Surabaya
+                                    </p>
+                                    <div class="nazhir-metrics">
+                                        <div class="metric-item">
+                                            <span class="metric-value">Rp 14 T</span>
+                                            <span class="metric-label">Dana Kelola</span>
+                                        </div>
+                                        <div class="metric-item">
+                                            <span class="metric-value">240</span>
+                                            <span class="metric-label">Program</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="nazhir-card" data-rank="10">
+                            <div class="nazhir-rank-number">10</div>
+                            <div class="nazhir-content">
+                                <div class="nazhir-info-wrapper">
+                                    <h4 class="nazhir-name">Yayasan Al-Hikmah</h4>
+                                    <p class="nazhir-location">
+                                        <i class="fas fa-map-marker-alt"></i> Yogyakarta
+                                    </p>
+                                    <div class="nazhir-metrics">
+                                        <div class="metric-item">
+                                            <span class="metric-value">Rp 12 T</span>
+                                            <span class="metric-label">Dana Kelola</span>
+                                        </div>
+                                        <div class="metric-item">
+                                            <span class="metric-value">195</span>
+                                            <span class="metric-label">Program</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="nazhir-action">
+                        <button class="btn-selengkapnya" onclick="showAllNazhir()">
+                            Lihat Selengkapnya
+                            <i class="fas fa-arrow-right"></i>
+                        </button>
+                    </div>
+            </div>
+        </section>
+
+        <!-- Berita Terbaru Section -->
+        <section class="berita-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Berita Terbaru</h2>
+                    <p class="section-subtitle">Informasi terkini seputar perkembangan wakaf di Indonesia</p>
+                </div>
+
+                <div class="berita-grid">
+                    <!-- Main Featured News -->
+                    <article class="berita-main">
+                        <div class="berita-image">
+                            <img src="https://images.unsplash.com/photo-1551434678-e076c223a692?w=600&h=350&fit=crop&crop=center" alt="BWI Platform Digital">
+                            <div class="berita-category">Wakaf Produktif</div>
+                        </div>
+                        <div class="berita-content">
+                            <h3 class="berita-title">BWI Luncurkan Platform Digital Wakaf Terbaru untuk Meningkatkan Transparansi Pengelolaan Aset</h3>
+                            <p class="berita-excerpt">Badan Wakaf Indonesia (BWI) resmi meluncurkan platform digital terbaru yang bertujuan meningkatkan transparansi dan efisiensi pengelolaan aset wakaf di seluruh Indonesia. Platform ini dilengkapi teknologi blockchain untuk memastikan akuntabilitas penuh...</p>
+                            <div class="berita-meta">
+                                <span class="berita-date">
+                                    <i class="fas fa-calendar-alt"></i>
+                                    22 September 2024
+                                </span>
+                                <span class="berita-author">
+                                    <i class="fas fa-user"></i>
+                                    BWI Official
+                                </span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Side News List -->
+                    <div class="berita-sidebar">
+                        <article class="berita-item">
+                            <div class="berita-thumb">
+                                <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150&h=100&fit=crop&crop=center" alt="Sertifikasi Nazhir">
+                            </div>
+                            <div class="berita-info">
+                                <div class="berita-category-small">Sertifikasi</div>
+                                <h4 class="berita-title-small">1,200 Nazhir Baru Lulus Sertifikasi BWI Tahun 2024</h4>
+                                <div class="berita-date-small">
+                                    <i class="fas fa-clock"></i>
+                                    20 September 2024
+                                </div>
+                            </div>
+                        </article>
+
+                        <article class="berita-item">
+                            <div class="berita-thumb">
+                                <img src="https://images.unsplash.com/photo-1574323347407-f5e1ad6d020b?w=150&h=100&fit=crop&crop=center" alt="Wakaf Pertanian">
+                            </div>
+                            <div class="berita-info">
+                                <div class="berita-category-small">Program</div>
+                                <h4 class="berita-title-small">Wakaf Produktif Sektor Pertanian Capai Target Rp 150 Miliar</h4>
+                                <div class="berita-date-small">
+                                    <i class="fas fa-clock"></i>
+                                    18 September 2024
+                                </div>
+                            </div>
+                        </article>
+
+                        <article class="berita-item">
+                            <div class="berita-thumb">
+                                <img src="https://picsum.photos/150/100?random=3" alt="Kerjasama Universitas">
+                            </div>
+                            <div class="berita-info">
+                                <div class="berita-category-small">Kerjasama</div>
+                                <h4 class="berita-title-small">BWI Tandatangani MoU dengan 15 Universitas untuk Pengembangan Wakaf Pendidikan</h4>
+                                <div class="berita-date-small">
+                                    <i class="fas fa-clock"></i>
+                                    15 September 2024
+                                </div>
+                            </div>
+                        </article>
+
+                        <article class="berita-item">
+                            <div class="berita-thumb">
+                                <img src="https://images.unsplash.com/photo-1562774053-701939374585?w=150&h=100&fit=crop&crop=center" alt="Konferensi Internasional">
+                            </div>
+                            <div class="berita-info">
+                                <div class="berita-category-small">Internasional</div>
+                                <h4 class="berita-title-small">Delegasi BWI Hadiri World Waqf Conference 2024 di Malaysia</h4>
+                                <div class="berita-date-small">
+                                    <i class="fas fa-clock"></i>
+                                    12 September 2024
+                                </div>
+                            </div>
+                        </article>
+
+                        <div class="berita-action">
+                            <a href="#" class="btn-berita-selengkapnya" onclick="showAllNews()">
+                                Lihat Semua Berita
+                                <i class="fas fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Gerakan Wakaf Section -->
+        <section class="cta-wakaf-section">
+            <div class="container">
+                <div class="cta-content">
+                    <div class="cta-text">
+                        <h2 class="cta-title">Bergabung dalam Gerakan Wakaf</h2>
+                        <p class="cta-subtitle">Wujudkan Indonesia yang lebih baik melalui wakaf produktif bersama BWI</p>
+                        <p class="cta-description">
+                            Mari bersama-sama membangun masa depan yang berkelanjutan. Wakaf Anda akan dikelola secara profesional dan transparan untuk menciptakan manfaat yang berkelanjutan bagi masyarakat Indonesia.
+                        </p>
+
+                        <div class="cta-stats">
+                            <div class="cta-stat-item">
+                                <div class="cta-stat-number">50,000+</div>
+                                <div class="cta-stat-label">Lokasi Wakaf</div>
+                            </div>
+                            <div class="cta-stat-item">
+                                <div class="cta-stat-number">2,500+</div>
+                                <div class="cta-stat-label">Nazhir Tersertifikasi</div>
+                            </div>
+                            <div class="cta-stat-item">
+                                <div class="cta-stat-number">1 Triliun+</div>
+                                <div class="cta-stat-label">Potensi Wakaf</div>
+                            </div>
+                        </div>
+
+                        <div class="cta-buttons">
+                            <a href="#" class="btn-cta-primary" onclick="startWakaf()">
+                                <i class="fas fa-heart"></i>
+                                Mulai Berwakaf Sekarang
+                            </a>
+                            <a href="#" class="btn-cta-secondary" onclick="learnMoreWakaf()">
+                                <i class="fas fa-info-circle"></i>
+                                Pelajari Lebih Lanjut
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="cta-visual">
+                        <div class="cta-image-wrapper">
+                            <img src="https://images.unsplash.com/photo-1559027615-cd4628902d4a?w=500&h=400&fit=crop&crop=center" alt="Gerakan Wakaf Indonesia">
+                            <div class="cta-overlay">
+                                <div class="cta-badge">
+                                    <i class="fas fa-mosque"></i>
+                                    <span>Wakaf untuk Indonesia</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="cta-features">
+                            <div class="cta-feature">
+                                <div class="cta-feature-icon">
+                                    <i class="fas fa-shield-alt"></i>
+                                </div>
+                                <div class="cta-feature-text">
+                                    <h4>Terpercaya & Transparan</h4>
+                                    <p>Pengelolaan aset wakaf yang akuntabel</p>
+                                </div>
+                            </div>
+                            <div class="cta-feature">
+                                <div class="cta-feature-icon">
+                                    <i class="fas fa-chart-line"></i>
+                                </div>
+                                <div class="cta-feature-text">
+                                    <h4>Produktif & Berkelanjutan</h4>
+                                    <p>Wakaf yang menghasilkan manfaat jangka panjang</p>
+                                </div>
+                            </div>
+                            <div class="cta-feature">
+                                <div class="cta-feature-icon">
+                                    <i class="fas fa-users"></i>
+                                </div>
+                                <div class="cta-feature-text">
+                                    <h4>Berdampak Luas</h4>
+                                    <p>Manfaat untuk seluruh masyarakat Indonesia</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <img src="assets/img/logo-badan-wakaf-indonesia.png" alt="Logo BWI">
+                        <div class="footer-logo-text">
+                            <strong>SuperApps BWI</strong>
+                            <span>Platform Wakaf Digital Indonesia</span>
+                        </div>
+                    </div>
+                    <p class="footer-description">
+                        Badan Wakaf Indonesia (BWI) adalah lembaga negara yang mengelola wakaf nasional untuk kemajuan dan kesejahteraan bangsa.
+                    </p>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Layanan</h4>
+                    <ul class="footer-links">
+                        <li><a href="pages/kenadziran.html">Kenadziran</a></li>
+                        <li><a href="pages/sertifikasi-new.html">Sertifikasi</a></li>
+                        <li><a href="pages/konsultasi-new.html">Konsultasi</a></li>
+                        <li><a href="pages/program.html">Program Wakaf</a></li>
+                        <li><a href="pages/tata-naskah.html">Tata Naskah</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Informasi</h4>
+                    <ul class="footer-links">
+                        <li><a href="pages/data-wakaf.html">Data Wakaf</a></li>
+                        <li><a href="https://www.bwi.go.id/category/berita/" target="_blank">Berita</a></li>
+                        <li><a href="#" onclick="showLiterasi()">Literasi</a></li>
+                        <li><a href="#" onclick="showProfilBWI()">Tentang BWI</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Kontak</h4>
+                    <div class="contact-info">
+                        <p><i class="fas fa-envelope"></i> info@bwi.go.id</p>
+                        <p><i class="fas fa-phone"></i> (021) 3929-230</p>
+                        <p><i class="fas fa-map-marker-alt"></i> Jakarta, Indonesia</p>
+                    </div>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 Badan Wakaf Indonesia. Seluruh hak cipta dilindungi.</p>
+                <div class="footer-time" id="footerTime">19:27</div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="assets/js/bwi-app.js"></script>
+    <script src="assets/js/main-app.js"></script>
+</body>
+</html>

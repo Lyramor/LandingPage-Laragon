@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:github.com)",
+      "WebFetch(domain:raw.githubusercontent.com)",
+      "Read(/D:\\laragon\\www\\superbwi-html\\assets\\img/**)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

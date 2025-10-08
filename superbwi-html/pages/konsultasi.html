@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta charset="utf-8" />
+    <title>Konsultasi Wakaf - BWI SuperApps</title>
+    <link rel="stylesheet" href="globals.css" />
+    <link rel="stylesheet" href="styleguide.css" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <div class="konsultasi">
+        <div class="div">
+        <div class="overlap">
+            <div class="ellipse"></div>
+            <img class="logo-badan-wakaf" src="img/logo-badan-wakaf-indonesia-text.png" />
+            <div class="mingcute">
+                <div class="group">
+                    <img class="vector" src="img/vector-4.svg" /> <img class="img" src="img/vector-7.svg" />
+                </div>
+            </div>
+            <div class="frame">
+                <div class="overlap-group">
+                    <div class="frame-2">
+                        <div class="frame-wrapper">
+                            <div class="div-wrapper"><div class="text-wrapper">Konsultasi</div></div>
+                        </div>
+                        <div class="frame-3">
+                            <div class="mingcute-coin-line">
+                                <div class="group-2">
+                                    <img class="vector-2" src="img/fluent_person-call-20-filled.svg" />
+                                </div>
+                            </div>
+                            <div class="text-wrapper-2">Pakar Wakaf</div>
+                        </div>
+                    </div>
+                    <div class="frame-4">
+                        <div class="text-wrapper-3">Total Konsultasi</div>
+                        <div class="iconamoon-trend-up">
+                            <div class="overlap-group-wrapper">
+                                <div class="vector-wrapper"><img class="vector-4" src="img/vector-13.svg" /></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="text-wrapper-4">500+ Sesi</div>
+                </div>
+            </div>
+            <p class="p">Konsultasi dengan Ahli</p>
+        </div>
+
+        <div class="frame-5">
+            <div class="fitur">
+                <div class="fitur-2" onclick="startConsultation('whatsapp')">
+                    <div class="menu">
+                        <div class="fluent-people-star"><img class="vector-5" src="img/fluent_people-star-24-filled.svg" /></div>
+                    </div>
+                    <div class="text-wrapper-5">WhatsApp</div>
+                </div>
+                <div class="fitur-2" onclick="startConsultation('email')">
+                    <div class="menu-2">
+                        <div class="ph-tree-fill"><img class="vector-6" src="img/ph_tree-fill.svg" /></div>
+                    </div>
+                    <div class="text-wrapper-5">Email</div>
+                </div>
+                <div class="fitur-2" onclick="startConsultation('video')">
+                    <div class="iconamoon-wrapper">
+                        <div class="iconamoon"><img class="vector-7" src="img/iconamoon_certificate-badge-fill.svg" /></div>
+                    </div>
+                    <div class="text-wrapper-5">Video Call</div>
+                </div>
+                <div class="fitur-2" onclick="showModal('formModal')">
+                    <div class="fluent-person-call-wrapper">
+                        <div class="fluent-person-call"><img class="vector-8" src="img/fluent_person-call-20-filled.svg" /></div>
+                    </div>
+                    <div class="text-wrapper-5">Form</div>
+                </div>
+            </div>
+            <div class="fitur">
+                <div class="fitur-2" onclick="showFAQCategory('umum')">
+                    <div class="fluent-person-call-wrapper">
+                        <div class="fluent-person-call"><img class="vector-8" src="img/tabler_chart-pie-filled.svg" /></div>
+                    </div>
+                    <div class="text-wrapper-5">FAQ</div>
+                </div>
+                <div class="fitur-2" onclick="showExperts()">
+                    <div class="iconamoon-wrapper">
+                        <div class="iconamoon"><img class="vector-7" src="img/mingcute_news-fill.svg" /></div>
+                    </div>
+                    <div class="text-wrapper-5">Pakar</div>
+                </div>
+                <div class="fitur-2" onclick="showTopics()">
+                    <div class="menu-2">
+                        <div class="ic-round-article"><img class="vector-9" src="img/ic_round-article.svg" /></div>
+                    </div>
+                    <div class="text-wrapper-5">Topik</div>
+                </div>
+                <div class="fitur-2" onclick="showSchedule()">
+                    <div class="menu">
+                        <div class="mdi-love"><img class="vector-10" src="img/mdi_love.svg" /></div>
+                    </div>
+                    <div class="text-wrapper-5">Jadwal</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="donasi">
+            <div class="frame-6">
+                <div class="text-wrapper-6">Konsultan Ahli</div>
+                <div class="frame-7">
+                    <div class="frame-8">
+                        <div class="text-wrapper-7">Status Online</div>
+                        <div class="mingcute-down-fill">
+                            <div class="img-wrapper"><img class="vector-11" src="img/mingcute_down-fill.svg" /></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="frame-9">
+                <div class="program" onclick="consultExpert('ahmad-fauzi')">
+                    <div class="frame-7">
+                        <div class="dana-terkumpul-wrapper"><div class="dana-terkumpul">Online</div></div>
+                        <img class="logo-badan-wakaf-2" src="img/logo-badan-wakaf-indonesia-text.png" />
+                    </div>
+                    <div class="content">
+                        <div class="frame-10">
+                            <div class="terkumpul">Dr. Ahmad Fauzi, M.H.</div>
+                            <div class="dana-terkumpul-2">Pakar Hukum Wakaf</div>
+                        </div>
+                    </div>
+                    <img class="icon-park-solid" src="img/icon-park-solid_right-c.svg" />
+                </div>
+                <img class="line" src="img/line-9.svg" />
+                <div class="program" onclick="consultExpert('siti-nurhaliza')">
+                    <div class="frame-7">
+                        <div class="dana-terkumpul-wrapper"><div class="dana-terkumpul">Offline</div></div>
+                        <img class="logo-badan-wakaf-2" src="img/logo-badan-wakaf-indonesia-text.png" />
+                    </div>
+                    <div class="content">
+                        <div class="frame-10">
+                            <div class="terkumpul">Siti Nurhaliza, S.E., M.M.</div>
+                            <div class="dana-terkumpul-2">Manajemen Wakaf</div>
+                        </div>
+                    </div>
+                    <img class="icon-park-solid" src="img/icon-park-solid_right-c.svg" />
+                </div>
+                <img class="line" src="img/line-11.svg" />
+                <div class="program" onclick="consultExpert('mahmud-ali')">
+                    <div class="frame-7">
+                        <div class="dana-terkumpul-wrapper"><div class="dana-terkumpul">Online</div></div>
+                        <img class="logo-badan-wakaf-2" src="img/logo-badan-wakaf-indonesia-text.png" />
+                    </div>
+                    <div class="content">
+                        <div class="frame-10">
+                            <div class="terkumpul">Ust. Mahmud Ali, Lc., M.A.</div>
+                            <div class="dana-terkumpul-2">Konsultan Syariah</div>
+                        </div>
+                    </div>
+                    <img class="icon-park-solid" src="img/icon-park-solid_right-c.svg" />
+                </div>
+                <img class="line-2" src="img/line-10.svg" />
+            </div>
+        </div>
+        <div class="status-bar">
+            <img class="symbols" src="img/symbols.svg" />
+            <div class="bars-status-time"><div class="time">19:27</div></div>
+        </div>
+        <div class="navigation-menu">
+            <div class="menu-4" onclick="navigateTo('home.html')">
+                <div class="icon"><img class="subtract" src="img/icon-2.svg" /></div>
+                <div class="text-wrapper-8">Home</div>
+            </div>
+            <div class="menu-4" onclick="navigateTo('program.html')">
+                <img class="icon-2" src="img/icon-1.svg" />
+                <div class="text-wrapper-8">Wakaf</div>
+            </div>
+            <div class="menu-4">
+                <div class="icon-park-solid"><img class="vector-12" src="img/icon-3.svg" /></div>
+                <div class="text-wrapper-8">Tentang BWI</div>
+            </div>
+            <div class="menu-4 active" onclick="navigateTo('login.html')">
+                <img class="icon-2" src="img/fluent_person-call-20-filled.svg" />
+                <div class="titile">Konsultasi</div>
+            </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Consultation Form Modal -->
+    <div id="formModal" class="modal-overlay hidden">
+        <div class="modal">
+            <div class="modal-header">
+                <h2 class="heading-3">Form Konsultasi</h2>
+                <button class="modal-close" onclick="hideModal('formModal')">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="modal-body">
+                <form id="consultationForm" class="consultation-form">
+                    <div class="form-group">
+                        <label class="form-label">Kategori Konsultasi</label>
+                        <select class="form-input" required>
+                            <option value="">Pilih kategori</option>
+                            <option value="hukum">Hukum Wakaf</option>
+                            <option value="pengelolaan">Pengelolaan Wakaf</option>
+                            <option value="pajak">Pajak dan Insentif</option>
+                            <option value="nazhir">Menjadi Nazhir</option>
+                            <option value="investasi">Investasi Wakaf</option>
+                            <option value="lainnya">Lainnya</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-label">Nama Lengkap</label>
+                        <input type="text" class="form-input" placeholder="Masukkan nama lengkap" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-label">Email</label>
+                        <input type="email" class="form-input" placeholder="Masukkan email" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-label">Nomor Telepon</label>
+                        <input type="tel" class="form-input" placeholder="Masukkan nomor telepon" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-label">Pertanyaan/Konsultasi</label>
+                        <textarea class="form-input" rows="5" placeholder="Jelaskan pertanyaan atau konsultasi Anda secara detail..." required></textarea>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-label">Lampiran (opsional)</label>
+                        <div class="file-upload">
+                            <i class="fas fa-cloud-upload-alt"></i>
+                            <span>Upload dokumen pendukung</span>
+                            <input type="file" accept=".pdf,.jpg,.png,.doc,.docx" multiple>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="checkbox-wrapper">
+                            <input type="checkbox" required>
+                            <span class="checkmark"></span>
+                            <span class="body-sm">
+                                Saya setuju dengan syarat dan ketentuan konsultasi
+                            </span>
+                        </label>
+                    </div>
+                </form>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-outline" onclick="hideModal('formModal')">
+                    Batal
+                </button>
+                <button type="submit" class="btn btn-primary" form="consultationForm">
+                    Kirim Konsultasi
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Navigation functions
+        function navigateTo(page) {
+            window.location.href = page;
+        }
+
+        function showModal(modalId) {
+            alert(`Modal ${modalId} akan segera tersedia!`);
+        }
+
+        function startConsultation(type) {
+            let message = '';
+            switch(type) {
+                case 'whatsapp':
+                    message = 'Menghubungkan ke WhatsApp konsultan...\n wa.me/628111234567';
+                    break;
+                case 'email':
+                    message = 'Mengirim email ke tim konsultan...\n📧 konsultasi@bwi.go.id';
+                    break;
+                case 'video':
+                    message = 'Jadwalkan video call dengan konsultan...';
+                    break;
+            }
+            alert(message + '\n\nFitur konsultasi akan segera tersedia!');
+        }
+
+        function showFAQCategory(category) {
+            alert(`Menampilkan FAQ kategori: ${category}\n\nFitur FAQ akan segera tersedia!`);
+        }
+
+        function showExperts() {
+            alert('Menampilkan daftar pakar konsultan...\n\nFitur akan segera tersedia!');
+        }
+
+        function showTopics() {
+            alert('Menampilkan topik konsultasi...\n\nFitur akan segera tersedia!');
+        }
+
+        function showSchedule() {
+            alert('Menampilkan jadwal konsultasi...\n\nFitur akan segera tersedia!');
+        }
+
+        function consultExpert(expertId) {
+            const experts = {
+                'ahmad-fauzi': 'Dr. Ahmad Fauzi, M.H. - Pakar Hukum Wakaf',
+                'siti-nurhaliza': 'Siti Nurhaliza, S.E., M.M. - Manajemen Wakaf',
+                'mahmud-ali': 'Ust. Mahmud Ali, Lc., M.A. - Konsultan Syariah'
+            };
+            alert(`Memulai konsultasi dengan:\n${experts[expertId] || 'Konsultan'}\n\nFitur akan segera tersedia!`);
+        }
+
+        // Add cursor pointer for clickable items
+        document.querySelectorAll('.fitur-2, .menu-4, .program').forEach(item => {
+            if (item.onclick) {
+                item.style.cursor = 'pointer';
+                item.addEventListener('mouseenter', function() {
+                    this.style.transform = 'scale(1.05)';
+                    this.style.transition = 'transform 0.2s ease';
+                });
+                item.addEventListener('mouseleave', function() {
+                    this.style.transform = 'scale(1)';
+                });
+            }
+        });
+
+        // Add ripple effect on touch/click
+        document.querySelectorAll('.fitur-2').forEach(item => {
+            item.addEventListener('click', function(e) {
+                const ripple = document.createElement('div');
+                ripple.style.position = 'absolute';
+                ripple.style.borderRadius = '50%';
+                ripple.style.background = 'rgba(0, 118, 82, 0.3)';
+                ripple.style.transform = 'scale(0)';
+                ripple.style.animation = 'ripple 0.6s linear';
+                ripple.style.left = (e.clientX - e.target.offsetLeft - 25) + 'px';
+                ripple.style.top = (e.clientY - e.target.offsetTop - 25) + 'px';
+                ripple.style.width = '50px';
+                ripple.style.height = '50px';
+                
+                this.style.position = 'relative';
+                this.appendChild(ripple);
+                
+                setTimeout(() => {
+                    ripple.remove();
+                }, 600);
+            });
+        });
+
+        // Initialize page
+        document.addEventListener('DOMContentLoaded', function() {
+            // Add smooth scrolling
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+            
+            // Add loading animation
+            document.body.style.opacity = '0';
+            setTimeout(() => {
+                document.body.style.transition = 'opacity 0.5s ease';
+                document.body.style.opacity = '1';
+            }, 100);
+        });
+
+        // Add CSS for ripple animation
+        const style = document.createElement('style');
+        style.textContent = `
+            @keyframes ripple {
+                to {
+                    transform: scale(4);
+                    opacity: 0;
+                }
+            }
+            
+            .fitur-2:hover {
+                transform: translateY(-2px);
+                box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            }
+            
+            .menu-4:hover {
+                transform: translateY(-1px);
+            }
+            
+            .program:hover {
+                background: rgba(0, 118, 82, 0.05);
+            }
+        `;
+        document.head.appendChild(style);
+    </script>
+</body>
+</html>

@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Sertifikasi BWI - LPP & LSP BWI</title>
+    
+    <!-- Meta Tags -->
+    <meta name="description" content="Lembaga Pelatihan Profesi (LPP) dan Lembaga Sertifikasi Profesi (LSP) BWI untuk nazhir wakaf">
+    <meta name="keywords" content="LPP BWI, LSP BWI, sertifikasi nazhir, pelatihan wakaf">
+    <meta name="author" content="Badan Wakaf Indonesia">
+    <meta name="theme-color" content="#059669">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="../assets/css/globals.css">
+    <link rel="stylesheet" href="../assets/css/styleguide.css">
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="../assets/css/main-styles.css">
+    <link rel="stylesheet" href="../assets/css/sertifikasi.css">
+</head>
+<body>
+    <!-- Official BWI Header -->
+    <header class="bwi-header">
+        <div class="container">
+            <div class="header-top">
+                <div class="bwi-official">
+                    <img src="../assets/img/logo-badan-wakaf-indonesia.png" alt="Logo BWI" class="bwi-logo">
+                    <div class="bwi-info">
+                        <h1 class="bwi-title">BADAN WAKAF <br> INDONESIA</h1>                        
+                    </div>
+                </div>
+
+                <nav class="main-nav">
+                    <a href="../index.html#hero" class="nav-link">
+                        <span>Beranda</span>
+                    </a>
+                    <a href="../index.html#services" class="nav-link active">
+                        <span>Layanan</span>
+                    </a>
+                    <a href="../index.html#growth" class="nav-link">
+                        <span>Pertumbuhan Wakaf</span>
+                    </a>
+                </nav>
+
+                <div class="header-actions">
+                    <button class="btn-wakaf-primary" onclick="redirectToSatuWakafApp()">
+                        <i class="fas fa-hand-holding-heart"></i>
+                        <span>Wakaf Sekarang</span>
+                    </button>
+                    <!-- Mobile Menu Toggle -->
+                    <button class="mobile-menu-toggle" onclick="toggleMobileMenu()">
+                        <span class="hamburger-line"></span>
+                        <span class="hamburger-line"></span>
+                        <span class="hamburger-line"></span>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Navigation Overlay -->
+        <div class="mobile-nav-overlay" id="mobileNavOverlay">
+            <div class="mobile-nav-content">
+                <div class="mobile-nav-header">
+                    <div class="mobile-brand">
+                        <img src="../assets/img/logo-badan-wakaf-indonesia.png" alt="BWI" class="mobile-logo">
+                        <div>
+                            <div class="mobile-title">BADAN WAKAF INDONESIA</div>
+                            <div class="mobile-subtitle">Lembaga Negara Republik Indonesia</div>
+                        </div>
+                    </div>
+                    <button class="mobile-nav-close" onclick="toggleMobileMenu()">
+                        <i class="fas fa-times"></i>
+                    </button>
+                </div>
+
+                <nav class="mobile-nav-links">
+                    <a href="../index.html#hero" class="mobile-nav-link">
+                        <i class="fas fa-home"></i>
+                        <span>Beranda</span>
+                    </a>
+                    <a href="../index.html#services" class="mobile-nav-link active">
+                        <i class="fas fa-th-large"></i>
+                        <span>Layanan</span>
+                    </a>
+                    <a href="../index.html#growth" class="mobile-nav-link">
+                        <i class="fas fa-chart-line"></i>
+                        <span>Pertumbuhan Wakaf</span>
+                    </a>
+                </nav>
+
+                <div class="mobile-nav-actions">
+                    <button class="mobile-wakaf-btn" onclick="redirectToSatuWakafApp()">
+                        <i class="fas fa-hand-holding-heart"></i>
+                        <span>Mulai Wakaf Sekarang</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Breadcrumb -->
+        <section class="breadcrumb">
+            <div class="container">
+                <nav class="breadcrumb-nav">
+                    <a href="../index.html" class="breadcrumb-item">
+                        <i class="fas fa-home"></i>
+                        <span>Beranda</span>
+                    </a>
+                    <span class="breadcrumb-separator">/</span>
+                    <a href="../index.html#services" class="breadcrumb-item">
+                        <span>Layanan</span>
+                    </a>
+                    <span class="breadcrumb-separator">/</span>
+                    <span class="breadcrumb-item active">Sertifikasi</span>
+                </nav>
+            </div>
+        </section>
+
+        <!-- Hero Section -->
+        <!-- <section class="sertifikasi-hero">
+            <div class="container">
+                <div class="hero-content">
+                    <h1 class="hero-title">Sertifikasi & Pelatihan BWI</h1>
+                    <p class="hero-subtitle">Lembaga Pelatihan Profesi dan Lembaga Sertifikasi Profesi BWI untuk mengembangkan kompetensi nazhir wakaf Indonesia</p>
+
+                    <div class="hero-stats">
+                        <div class="stat">
+                            <div class="stat-number">2,500+</div>
+                            <div class="stat-label">Nazhir Tersertifikasi</div>
+                        </div>
+                        <div class="stat">
+                            <div class="stat-number">95%</div>
+                            <div class="stat-label">Tingkat Kelulusan</div>
+                        </div>
+                        <div class="stat">
+                            <div class="stat-number">50+</div>
+                            <div class="stat-label">Program Pelatihan</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section> -->
+
+        <!-- Organizations Section -->
+        <section class="organizations-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Lembaga Pelatihan & Sertifikasi</h2>
+                    <p class="section-subtitle">BWI memiliki dua lembaga profesional untuk mengembangkan kompetensi nazhir wakaf</p>
+                </div>
+
+                <div class="organizations-grid">
+                    <!-- LPP BWI -->
+                    <div class="organization-card lpp">
+                        <div class="org-header">
+                            <div class="org-logo">
+                                <i class="fas fa-graduation-cap"></i>
+                            </div>
+                            <div class="org-info">
+                                <h3 class="org-name">Lembaga Pelatihan Profesi BWI</h3>
+                                <p class="org-acronym">LPP BWI</p>
+                                <p class="org-subtitle">Professional Training Institution</p>
+                            </div>
+                        </div>
+                        <div class="org-description">
+                            LPP BWI adalah lembaga pelatihan profesi yang menyelenggarakan program pelatihan dan pengembangan kompetensi nazhir wakaf sesuai dengan standar nasional dan internasional untuk meningkatkan kualitas pengelolaan wakaf di Indonesia.
+                        </div>
+                        <div class="org-features">
+                            <h4>Program Pelatihan</h4>
+                            <div class="feature-list">
+                                <div class="feature-item">
+                                    <div class="feature-icon">
+                                        <i class="fas fa-book"></i>
+                                    </div>
+                                    <span class="feature-text">Pelatihan Dasar Nazhir Wakaf</span>
+                                </div>
+                                <div class="feature-item">
+                                    <div class="feature-icon">
+                                        <i class="fas fa-chart-line"></i>
+                                    </div>
+                                    <span class="feature-text">Manajemen Wakaf Produktif</span>
+                                </div>
+                                <div class="feature-item">
+                                    <div class="feature-icon">
+                                        <i class="fas fa-calculator"></i>
+                                    </div>
+                                    <span class="feature-text">Akuntansi dan Keuangan Wakaf</span>
+                                </div>
+                                <div class="feature-item">
+                                    <div class="feature-icon">
+                                        <i class="fas fa-gavel"></i>
+                                    </div>
+                                    <span class="feature-text">Hukum dan Regulasi Wakaf</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="org-actions">
+                            <button class="org-btn" onclick="startLPPRegistration()">
+                                <i class="fas fa-user-plus"></i>
+                                <span>Daftar Pelatihan</span>
+                            </button>
+                            <button class="org-btn secondary" onclick="showLPPInfo()">
+                                <i class="fas fa-info-circle"></i>
+                                <span>Info Lengkap</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- LSP BWI -->
+                    <div class="organization-card lsp">
+                        <div class="org-header">
+                            <div class="org-logo">
+                                <i class="fas fa-award"></i>
+                            </div>
+                            <div class="org-info">
+                                <h3 class="org-name">Lembaga Sertifikasi Profesi BWI</h3>
+                                <p class="org-acronym">LSP BWI</p>
+                                <p class="org-subtitle">Professional Certification Body</p>
+                            </div>
+                        </div>
+                        <div class="org-description">
+                            LSP BWI adalah lembaga sertifikasi profesi yang terakreditasi BNSP untuk melakukan uji kompetensi dan sertifikasi nazhir wakaf guna memastikan kompetensi dan profesionalisme dalam pengelolaan wakaf di Indonesia.
+                        </div>
+                        <div class="org-features">
+                            <h4>Jenis Sertifikasi</h4>
+                            <div class="feature-list">
+                                <div class="feature-item">
+                                    <div class="feature-icon">
+                                        <i class="fas fa-medal"></i>
+                                    </div>
+                                    <span class="feature-text">Sertifikat Nazhir Tingkat Dasar</span>
+                                </div>
+                                <div class="feature-item">
+                                    <div class="feature-icon">
+                                        <i class="fas fa-trophy"></i>
+                                    </div>
+                                    <span class="feature-text">Sertifikat Nazhir Tingkat Menengah</span>
+                                </div>
+                                <div class="feature-item">
+                                    <div class="feature-icon">
+                                        <i class="fas fa-crown"></i>
+                                    </div>
+                                    <span class="feature-text">Sertifikat Nazhir Tingkat Ahli</span>
+                                </div>
+                                <div class="feature-item">
+                                    <div class="feature-icon">
+                                        <i class="fas fa-sync"></i>
+                                    </div>
+                                    <span class="feature-text">Sertifikasi Ulang (Re-certification)</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="org-actions">
+                            <button class="org-btn" onclick="startLSPRegistration()">
+                                <i class="fas fa-certificate"></i>
+                                <span>Daftar Sertifikasi</span>
+                            </button>
+                            <button class="org-btn secondary" onclick="showLSPInfo()">
+                                <i class="fas fa-info-circle"></i>
+                                <span>Info Lengkap</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Certification Programs Section -->
+        <!-- <section class="programs-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Program Unggulan</h2>
+                    <p class="section-subtitle">Program pelatihan dan sertifikasi terpopuler untuk nazhir wakaf</p>
+                </div>
+
+                <div class="programs-grid">
+                    <div class="program-card" onclick="startLPPRegistration()">
+                        <div class="program-icon">
+                            <i class="fas fa-book-open"></i>
+                        </div>
+                        <h4 class="program-title">Pelatihan Dasar Nazhir</h4>
+                        <p class="program-description">Program foundasi untuk calon nazhir wakaf dengan materi dasar pengelolaan wakaf</p>
+                        <div class="program-duration">
+                            <i class="fas fa-clock"></i>
+                            <span>40 Jam | 5 Hari</span>
+                        </div>
+                    </div>
+
+                    <div class="program-card" onclick="startLPPRegistration()">
+                        <div class="program-icon">
+                            <i class="fas fa-chart-pie"></i>
+                        </div>
+                        <h4 class="program-title">Manajemen Wakaf Produktif</h4>
+                        <p class="program-description">Pelatihan lanjutan untuk pengelolaan wakaf produktif dan investasi</p>
+                        <div class="program-duration">
+                            <i class="fas fa-clock"></i>
+                            <span>60 Jam | 8 Hari</span>
+                        </div>
+                    </div>
+
+                    <div class="program-card" onclick="startLSPRegistration()">
+                        <div class="program-icon">
+                            <i class="fas fa-certificate"></i>
+                        </div>
+                        <h4 class="program-title">Sertifikasi Kompetensi</h4>
+                        <p class="program-description">Uji kompetensi dan sertifikasi nazhir sesuai standar BNSP</p>
+                        <div class="program-duration">
+                            <i class="fas fa-clock"></i>
+                            <span>2-3 Hari | Asesmen</span>
+                        </div>
+                    </div>
+
+                    <div class="program-card" onclick="startLPPRegistration()">
+                        <div class="program-icon">
+                            <i class="fas fa-users-cog"></i>
+                        </div>
+                        <h4 class="program-title">Leadership Nazhir</h4>
+                        <p class="program-description">Program kepemimpinan untuk nazhir organisasi dan institusi</p>
+                        <div class="program-duration">
+                            <i class="fas fa-clock"></i>
+                            <span>45 Jam | 6 Hari</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section> -->
+
+        <!-- CTA Section -->
+        <!-- <section class="cta-section">
+            <div class="container">
+                <div class="cta-content">
+                    <h2 class="cta-title">Mulai Perjalanan Profesional Anda</h2>
+                    <p class="cta-subtitle">Bergabunglah dengan ribuan nazhir wakaf yang telah tersertifikasi dan tingkatkan kompetensi Anda dalam mengelola wakaf</p>
+                    <div class="cta-buttons">
+                        <button class="cta-btn" onclick="startLPPRegistration()">
+                            <i class="fas fa-graduation-cap"></i>
+                            <span>Daftar Pelatihan</span>
+                        </button>
+                        <button class="cta-btn secondary" onclick="startLSPRegistration()">
+                            <i class="fas fa-certificate"></i>
+                            <span>Daftar Sertifikasi</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section> -->
+    </main>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <img src="../assets/img/logo-badan-wakaf-indonesia.png" alt="Logo BWI">
+                        <div class="footer-logo-text">
+                            <strong>SuperApps BWI</strong>
+                            <span>Platform Sertifikasi & Pelatihan BWI</span>
+                        </div>
+                    </div>
+                    <p class="footer-description">
+                        Badan Wakaf Indonesia (BWI) menyediakan program pelatihan dan sertifikasi profesional untuk nazhir wakaf.
+                    </p>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Lembaga BWI</h4>
+                    <ul class="footer-links">
+                        <li><a href="#" onclick="showLPPInfo()">LPP BWI</a></li>
+                        <li><a href="#" onclick="showLSPInfo()">LSP BWI</a></li>
+                        <li><a href="#" onclick="showLPPPrograms()">Program Pelatihan</a></li>
+                        <li><a href="#" onclick="showLSPCertifications()">Jenis Sertifikasi</a></li>
+                        <li><a href="https://www.bwi.go.id/category/berita/" target="_blank">Berita</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Kontak</h4>
+                    <div class="contact-info">
+                        <p><i class="fas fa-envelope"></i> sertifikasi@bwi.go.id</p>
+                        <p><i class="fas fa-phone"></i> (021) 3929-230 ext. 110</p>
+                        <p><i class="fas fa-map-marker-alt"></i> Jakarta, Indonesia</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 Badan Wakaf Indonesia. Seluruh hak cipta dilindungi.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="../assets/js/bwi-app.js"></script>
+    <script src="../assets/js/main-app.js"></script>
+    <script src="../assets/js/sertifikasi.js"></script>
+</body>
+</html>

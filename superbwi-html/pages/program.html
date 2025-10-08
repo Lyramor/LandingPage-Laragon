@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Program Wakaf - SuperApps BWI</title>
+
+    <!-- Meta Tags -->
+    <meta name="description" content="Program Wakaf BWI - Kumpulan program wakaf produktif untuk kesejahteraan umat">
+    <meta name="keywords" content="program wakaf, BWI, wakaf produktif, donasi, kesehatan, pendidikan">
+    <meta name="author" content="Badan Wakaf Indonesia">
+    <meta name="theme-color" content="#007652">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="../assets/css/globals.css">
+    <link rel="stylesheet" href="../assets/css/styleguide.css">
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="../assets/css/main-styles.css">
+    <link rel="stylesheet" href="../assets/css/program.css">
+</head>
+<body>
+    <!-- Official BWI Header -->
+    <header class="bwi-header">
+        <div class="container">
+            <div class="header-top">
+                <div class="bwi-official">
+                    <img src="../assets/img/logo-badan-wakaf-indonesia.png" alt="Logo BWI" class="bwi-logo">
+                    <div class="bwi-info">
+                        <h1 class="bwi-title">BADAN WAKAF <br> INDONESIA</h1>                        
+                    </div>
+                </div>
+
+                <nav class="main-nav">
+                    <a href="../index.html#hero" class="nav-link">
+                        <span>Beranda</span>
+                    </a>
+                    <a href="../index.html#services" class="nav-link active">
+                        <span>Layanan</span>
+                    </a>
+                    <a href="../index.html#growth" class="nav-link">
+                        <span>Pertumbuhan Wakaf</span>
+                    </a>
+                </nav>
+
+                <div class="header-actions">
+                    <button class="btn-wakaf-primary" onclick="redirectToSatuWakafApp()">
+                        <i class="fas fa-hand-holding-heart"></i>
+                        <span>Wakaf Sekarang</span>
+                    </button>
+                    <!-- Mobile Menu Toggle -->
+                    <button class="mobile-menu-toggle" onclick="toggleMobileMenu()">
+                        <span class="hamburger-line"></span>
+                        <span class="hamburger-line"></span>
+                        <span class="hamburger-line"></span>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Navigation Overlay -->
+        <div class="mobile-nav-overlay" id="mobileNavOverlay">
+            <div class="mobile-nav-content">
+                <div class="mobile-nav-header">
+                    <div class="mobile-brand">
+                        <img src="../assets/img/logo-badan-wakaf-indonesia.png" alt="BWI" class="mobile-logo">
+                        <div>
+                            <div class="mobile-title">BADAN WAKAF INDONESIA</div>
+                            <div class="mobile-subtitle">Lembaga Negara Republik Indonesia</div>
+                        </div>
+                    </div>
+                    <button class="mobile-nav-close" onclick="toggleMobileMenu()">
+                        <i class="fas fa-times"></i>
+                    </button>
+                </div>
+
+                <nav class="mobile-nav-links">
+                    <a href="../index.html#hero" class="mobile-nav-link">
+                        <i class="fas fa-home"></i>
+                        <span>Beranda</span>
+                    </a>
+                    <a href="../index.html#services" class="mobile-nav-link active">
+                        <i class="fas fa-th-large"></i>
+                        <span>Layanan</span>
+                    </a>
+                    <a href="../index.html#growth" class="mobile-nav-link">
+                        <i class="fas fa-chart-line"></i>
+                        <span>Pertumbuhan Wakaf</span>
+                    </a>
+                </nav>
+
+                <div class="mobile-nav-actions">
+                    <button class="mobile-wakaf-btn" onclick="redirectToSatuWakafApp()">
+                        <i class="fas fa-hand-holding-heart"></i>
+                        <span>Mulai Wakaf Sekarang</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Breadcrumb -->
+        <section class="breadcrumb">
+            <div class="container">
+                <nav class="breadcrumb-nav">
+                    <a href="../index.html" class="breadcrumb-item">
+                        <i class="fas fa-home"></i>
+                        <span>Beranda</span>
+                    </a>
+                    <span class="breadcrumb-separator">/</span>
+                    <a href="../index.html#services" class="breadcrumb-item">
+                        <span>Layanan</span>
+                    </a>
+                    <span class="breadcrumb-separator">/</span>
+                    <span class="breadcrumb-item active">Program Wakaf</span>
+                </nav>
+            </div>
+        </section>
+
+        <!-- Hero Section -->
+        <section class="program-hero">
+            <div class="container">
+                <div class="hero-content">
+                    <h1 class="hero-title">Program Wakaf BWI</h1>
+                    <p class="hero-subtitle">Kumpulan program wakaf produktif untuk kesejahteraan umat dan pembangunan bangsa Indonesia</p>
+
+                    <div class="hero-stats">
+                        <div class="stat">
+                            <div class="stat-number">25+</div>
+                            <div class="stat-label">Program Aktif</div>
+                        </div>
+                        <div class="stat">
+                            <div class="stat-number">850M+</div>
+                            <div class="stat-label">Dana Terkumpul</div>
+                        </div>
+                        <div class="stat">
+                            <div class="stat-number">15K+</div>
+                            <div class="stat-label">Wakif Berpartisipasi</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Program Grid Section -->
+        <section class="program-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Program Wakaf Terkini</h2>
+                    <p class="section-subtitle">Berpartisipasilah dalam program-program wakaf yang memberikan dampak nyata bagi masyarakat</p>
+                </div>
+
+                <div class="program-grid">
+                    <!-- Program 1 -->
+                    <div class="program-card">
+                        <div class="program-image">
+                            <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1f?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&q=80" alt="Wakaf Kesehatan">
+                            <div class="program-badge">Prioritas</div>
+                        </div>
+                        <div class="program-content">
+                            <h3 class="program-title">Wakaf Dana Abadi Kesehatan</h3>
+                            <p class="program-description">Program wakaf untuk membangun fasilitas kesehatan dan memberikan pelayanan kesehatan gratis bagi masyarakat kurang mampu</p>
+
+                            <div class="program-progress">
+                                <div class="progress-info">
+                                    <span class="progress-label">Progress</span>
+                                    <span class="progress-percentage">68%</span>
+                                </div>
+                                <div class="progress-bar">
+                                    <div class="progress-fill" style="width: 68%"></div>
+                                </div>
+                            </div>
+
+                            <div class="program-stats">
+                                <div class="stat-item">
+                                    <div class="stat-label">Terkumpul</div>
+                                    <div class="stat-value">Rp 485.2 Juta</div>
+                                </div>
+                                <div class="stat-item">
+                                    <div class="stat-label">Target</div>
+                                    <div class="stat-value">Rp 712 Juta</div>
+                                </div>
+                            </div>
+
+                            <button class="btn-wakaf-program" onclick="openWakafProgram('kesehatan')">
+                                <i class="fas fa-hand-holding-heart"></i>
+                                <span>Wakaf Sekarang</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Program 2 -->
+                    <div class="program-card">
+                        <div class="program-image">
+                            <img src="https://images.unsplash.com/photo-1497486751825-1233686d5d80?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&q=80" alt="Wakaf Pendidikan">
+                        </div>
+                        <div class="program-content">
+                            <h3 class="program-title">Wakaf Pendidikan Berkelanjutan</h3>
+                            <p class="program-description">Membangun sekolah dan memberikan beasiswa pendidikan untuk anak-anak dari keluarga kurang mampu</p>
+
+                            <div class="program-progress">
+                                <div class="progress-info">
+                                    <span class="progress-label">Progress</span>
+                                    <span class="progress-percentage">82%</span>
+                                </div>
+                                <div class="progress-bar">
+                                    <div class="progress-fill" style="width: 82%"></div>
+                                </div>
+                            </div>
+
+                            <div class="program-stats">
+                                <div class="stat-item">
+                                    <div class="stat-label">Terkumpul</div>
+                                    <div class="stat-value">Rp 656.8 Juta</div>
+                                </div>
+                                <div class="stat-item">
+                                    <div class="stat-label">Target</div>
+                                    <div class="stat-value">Rp 800 Juta</div>
+                                </div>
+                            </div>
+
+                            <button class="btn-wakaf-program" onclick="openWakafProgram('pendidikan')">
+                                <i class="fas fa-hand-holding-heart"></i>
+                                <span>Wakaf Sekarang</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Program 3 -->
+                    <div class="program-card">
+                        <div class="program-image">
+                            <img src="https://images.unsplash.com/photo-1593113598332-cd288d649433?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&q=80" alt="Wakaf Masjid">
+                        </div>
+                        <div class="program-content">
+                            <h3 class="program-title">Wakaf Pembangunan Masjid</h3>
+                            <p class="program-description">Membangun dan merenovasi masjid untuk memperkuat pusat kegiatan keagamaan dan sosial masyarakat</p>
+
+                            <div class="program-progress">
+                                <div class="progress-info">
+                                    <span class="progress-label">Progress</span>
+                                    <span class="progress-percentage">45%</span>
+                                </div>
+                                <div class="progress-bar">
+                                    <div class="progress-fill" style="width: 45%"></div>
+                                </div>
+                            </div>
+
+                            <div class="program-stats">
+                                <div class="stat-item">
+                                    <div class="stat-label">Terkumpul</div>
+                                    <div class="stat-value">Rp 225.5 Juta</div>
+                                </div>
+                                <div class="stat-item">
+                                    <div class="stat-label">Target</div>
+                                    <div class="stat-value">Rp 500 Juta</div>
+                                </div>
+                            </div>
+
+                            <button class="btn-wakaf-program" onclick="openWakafProgram('masjid')">
+                                <i class="fas fa-hand-holding-heart"></i>
+                                <span>Wakaf Sekarang</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Program 4 -->
+                    <div class="program-card">
+                        <div class="program-image">
+                            <img src="https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&q=80" alt="Wakaf Ekonomi">
+                        </div>
+                        <div class="program-content">
+                            <h3 class="program-title">Wakaf Pemberdayaan Ekonomi</h3>
+                            <p class="program-description">Program pemberdayaan ekonomi umat melalui pelatihan keterampilan dan modal usaha kecil menengah</p>
+
+                            <div class="program-progress">
+                                <div class="progress-info">
+                                    <span class="progress-label">Progress</span>
+                                    <span class="progress-percentage">91%</span>
+                                </div>
+                                <div class="progress-bar">
+                                    <div class="progress-fill" style="width: 91%"></div>
+                                </div>
+                            </div>
+
+                            <div class="program-stats">
+                                <div class="stat-item">
+                                    <div class="stat-label">Terkumpul</div>
+                                    <div class="stat-value">Rp 364.7 Juta</div>
+                                </div>
+                                <div class="stat-item">
+                                    <div class="stat-label">Target</div>
+                                    <div class="stat-value">Rp 400 Juta</div>
+                                </div>
+                            </div>
+
+                            <button class="btn-wakaf-program" onclick="openWakafProgram('ekonomi')">
+                                <i class="fas fa-hand-holding-heart"></i>
+                                <span>Wakaf Sekarang</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Program 5 -->
+                    <div class="program-card">
+                        <div class="program-image">
+                            <img src="https://images.unsplash.com/photo-1559827260-dc66d52bef19?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&q=80" alt="Wakaf Pertanian">
+                        </div>
+                        <div class="program-content">
+                            <h3 class="program-title">Wakaf Pertanian Produktif</h3>
+                            <p class="program-description">Mengembangkan lahan pertanian wakaf untuk ketahanan pangan dan pemberdayaan petani lokal</p>
+
+                            <div class="program-progress">
+                                <div class="progress-info">
+                                    <span class="progress-label">Progress</span>
+                                    <span class="progress-percentage">73%</span>
+                                </div>
+                                <div class="progress-bar">
+                                    <div class="progress-fill" style="width: 73%"></div>
+                                </div>
+                            </div>
+
+                            <div class="program-stats">
+                                <div class="stat-item">
+                                    <div class="stat-label">Terkumpul</div>
+                                    <div class="stat-value">Rp 438.3 Juta</div>
+                                </div>
+                                <div class="stat-item">
+                                    <div class="stat-label">Target</div>
+                                    <div class="stat-value">Rp 600 Juta</div>
+                                </div>
+                            </div>
+
+                            <button class="btn-wakaf-program" onclick="openWakafProgram('pertanian')">
+                                <i class="fas fa-hand-holding-heart"></i>
+                                <span>Wakaf Sekarang</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Program 6 -->
+                    <div class="program-card">
+                        <div class="program-image">
+                            <img src="https://images.unsplash.com/photo-1576669801885-4ba0c7269f40?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&q=80" alt="Wakaf Air Bersih">
+                        </div>
+                        <div class="program-content">
+                            <h3 class="program-title">Wakaf Sumur Air Bersih</h3>
+                            <p class="program-description">Menyediakan akses air bersih untuk daerah-daerah terpencil dan kekurangan air di Indonesia</p>
+
+                            <div class="program-progress">
+                                <div class="progress-info">
+                                    <span class="progress-label">Progress</span>
+                                    <span class="progress-percentage">56%</span>
+                                </div>
+                                <div class="progress-bar">
+                                    <div class="progress-fill" style="width: 56%"></div>
+                                </div>
+                            </div>
+
+                            <div class="program-stats">
+                                <div class="stat-item">
+                                    <div class="stat-label">Terkumpul</div>
+                                    <div class="stat-value">Rp 168.4 Juta</div>
+                                </div>
+                                <div class="stat-item">
+                                    <div class="stat-label">Target</div>
+                                    <div class="stat-value">Rp 300 Juta</div>
+                                </div>
+                            </div>
+
+                            <button class="btn-wakaf-program" onclick="openWakafProgram('air-bersih')">
+                                <i class="fas fa-hand-holding-heart"></i>
+                                <span>Wakaf Sekarang</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Load More Button -->
+                <div class="load-more-section">
+                    <button class="btn-load-more" onclick="loadMorePrograms()">
+                        <i class="fas fa-plus-circle"></i>
+                        <span>Lihat Program Lainnya</span>
+                    </button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <img src="../assets/img/logo-badan-wakaf-indonesia.png" alt="Logo BWI">
+                        <div class="footer-logo-text">
+                            <strong>SuperApps BWI</strong>
+                            <span>Platform Wakaf Digital Indonesia</span>
+                        </div>
+                    </div>
+                    <p class="footer-description">
+                        Badan Wakaf Indonesia (BWI) adalah lembaga negara yang mengelola wakaf nasional untuk kemajuan dan kesejahteraan bangsa.
+                    </p>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Program Wakaf</h4>
+                    <ul class="footer-links">
+                        <li><a href="#kesehatan">Wakaf Kesehatan</a></li>
+                        <li><a href="#pendidikan">Wakaf Pendidikan</a></li>
+                        <li><a href="#ekonomi">Wakaf Ekonomi</a></li>
+                        <li><a href="#pertanian">Wakaf Pertanian</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Informasi</h4>
+                    <ul class="footer-links">
+                        <li><a href="../pages/data-wakaf.html">Data Wakaf</a></li>
+                        <li><a href="https://www.bwi.go.id/category/berita/" target="_blank">Berita</a></li>
+                        <li><a href="../pages/tentang-bwi.html">Tentang BWI</a></li>
+                        <li><a href="../pages/tata-naskah.html">Tata Naskah</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Kontak</h4>
+                    <div class="contact-info">
+                        <p><i class="fas fa-envelope"></i> info@bwi.go.id</p>
+                        <p><i class="fas fa-phone"></i> (021) 3929-230</p>
+                        <p><i class="fas fa-map-marker-alt"></i> Jakarta, Indonesia</p>
+                    </div>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2024 Badan Wakaf Indonesia. Seluruh hak cipta dilindungi.</p>
+                <div class="footer-time" id="footerTime">19:27</div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="../assets/js/bwi-app.js"></script>
+    <script src="../assets/js/main-app.js"></script>
+    <script>
+        function openWakafProgram(programType) {
+            // Redirect to specific wakaf program or show modal
+            alert(`Mengarahkan ke program wakaf ${programType}...`);
+            // window.open('https://satuwakaf.bwi.go.id', '_blank');
+        }
+
+        function loadMorePrograms() {
+            // Load more programs dynamically
+            alert('Memuat program wakaf lainnya...');
+        }
+    </script>
+</body>
+</html>

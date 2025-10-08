@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Wakaf Digital - SuperApps BWI</title>
+    
+    <!-- Meta Tags -->
+    <meta name="description" content="Platform Wakaf Digital BWI - Akses semua layanan wakaf digital dalam satu tempat">
+    <meta name="keywords" content="wakaf digital, BWI, Indonesia, satuwakaf, berkahwakaf">
+    <meta name="author" content="Badan Wakaf Indonesia">
+    <meta name="theme-color" content="#007652">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="../assets/css/globals.css">
+    <link rel="stylesheet" href="../assets/css/styleguide.css">
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="../assets/css/main-styles.css">
+    <link rel="stylesheet" href="../assets/css/wakaf-digital.css">
+</head>
+
+<body>
+    <!-- Official BWI Header -->
+    <header class="bwi-header">
+        <div class="container">
+            <div class="header-top">
+                <div class="bwi-official">
+                    <img src="../assets/img/logo-badan-wakaf-indonesia.png" alt="Logo BWI" class="bwi-logo">
+                    <div class="bwi-info">
+                        <h1 class="bwi-title">BADAN WAKAF <br> INDONESIA</h1>                        
+                    </div>
+                </div>
+
+                <nav class="main-nav">
+                    <a href="../index.html#hero" class="nav-link">
+                        <span>Beranda</span>
+                    </a>
+                    <a href="../index.html#services" class="nav-link active">
+                        <span>Layanan</span>
+                    </a>
+                    <a href="../index.html#growth" class="nav-link">
+                        <span>Pertumbuhan Wakaf</span>
+                    </a>
+                </nav>
+
+                <div class="header-actions">
+                    <button class="btn-wakaf-primary" onclick="redirectToSatuWakafApp()">
+                        <i class="fas fa-hand-holding-heart"></i>
+                        <span>Wakaf Sekarang</span>
+                    </button>
+                    <!-- Mobile Menu Toggle -->
+                    <button class="mobile-menu-toggle" onclick="toggleMobileMenu()">
+                        <span class="hamburger-line"></span>
+                        <span class="hamburger-line"></span>
+                        <span class="hamburger-line"></span>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Navigation Overlay -->
+        <div class="mobile-nav-overlay" id="mobileNavOverlay">
+            <div class="mobile-nav-content">
+                <div class="mobile-nav-header">
+                    <div class="mobile-brand">
+                        <img src="../assets/img/logo-badan-wakaf-indonesia.png" alt="BWI" class="mobile-logo">
+                        <div>
+                            <div class="mobile-title">BADAN WAKAF INDONESIA</div>
+                            <div class="mobile-subtitle">Lembaga Negara Republik Indonesia</div>
+                        </div>
+                    </div>
+                    <button class="mobile-nav-close" onclick="toggleMobileMenu()">
+                        <i class="fas fa-times"></i>
+                    </button>
+                </div>
+
+                <nav class="mobile-nav-links">
+                    <a href="../index.html#hero" class="mobile-nav-link">
+                        <i class="fas fa-home"></i>
+                        <span>Beranda</span>
+                    </a>
+                    <a href="../index.html#services" class="mobile-nav-link active">
+                        <i class="fas fa-th-large"></i>
+                        <span>Layanan</span>
+                    </a>
+                    <a href="../index.html#growth" class="mobile-nav-link">
+                        <i class="fas fa-chart-line"></i>
+                        <span>Pertumbuhan Wakaf</span>
+                    </a>
+                </nav>
+
+                <div class="mobile-nav-actions">
+                    <button class="mobile-wakaf-btn" onclick="redirectToSatuWakafApp()">
+                        <i class="fas fa-hand-holding-heart"></i>
+                        <span>Mulai Wakaf Sekarang</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Breadcrumb -->
+        <section class="breadcrumb">
+            <div class="container">
+                <nav class="breadcrumb-nav">
+                    <a href="../index.html" class="breadcrumb-item">
+                        <i class="fas fa-home"></i>
+                        <span>Beranda</span>
+                    </a>
+                    <span class="breadcrumb-separator">/</span>
+                    <a href="../index.html#services" class="breadcrumb-item">
+                        <span>Layanan</span>
+                    </a>
+                    <span class="breadcrumb-separator">/</span>
+                    <span class="breadcrumb-item active">Wakaf Digital</span>
+                </nav>
+            </div>
+        </section>
+
+        <!-- Platforms Section -->
+        <section class="platforms-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Platform Wakaf Digital</h2>
+                    <p class="section-subtitle">Pilih platform wakaf digital lembaga Wakaf BWI</p>
+                </div>
+
+                <div class="platforms-grid">
+                    <!-- SatuWakaf.id -->
+                    <div class="platform-card featured" onclick="openPlatform('https://apps.satuwakaf.id')">
+                        <div class="platform-badge">Most Popular</div>
+                        <div class="platform-header">
+                            <div class="platform-logo">
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <div class="platform-info">
+                                <h3 class="platform-name">SatuWakaf.id</h3>
+                                <p class="platform-url">apps.satuwakaf.id</p>
+                            </div>
+                            <div class="platform-status active">
+                                <i class="fas fa-circle"></i>
+                                <span>Aktif</span>
+                            </div>
+                        </div>
+                        <div class="platform-description">
+                            Platform wakaf digital terpadu dengan fitur lengkap untuk wakaf produktif, wakaf uang, dan wakaf melalui uang
+                        </div>
+                        <div class="platform-features">
+                            <span class="feature"><i class="fas fa-check"></i> Wakaf Uang</span>
+                            <span class="feature"><i class="fas fa-check"></i> Wakaf Produktif</span>
+                            <span class="feature"><i class="fas fa-check"></i> Marketplace</span>
+                        </div>
+                        <div class="platform-footer">
+                            <div class="platform-users">
+                                <i class="fas fa-users"></i>
+                                <span>500K+ Pengguna</span>
+                            </div>
+                            <div class="platform-arrow">
+                                <i class="fas fa-arrow-right"></i>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- BerkahWakaf.id -->
+                    <div class="platform-card" onclick="openPlatform('https://berkahwakaf.id')">
+                        <div class="platform-header">
+                            <div class="platform-logo">
+                                <i class="fas fa-heart"></i>
+                            </div>
+                            <div class="platform-info">
+                                <h3 class="platform-name">BerkahWakaf.id</h3>
+                                <p class="platform-url">berkahwakaf.id</p>
+                            </div>
+                            <div class="platform-status active">
+                                <i class="fas fa-circle"></i>
+                                <span>Aktif</span>
+                            </div>
+                        </div>
+                        <div class="platform-description">
+                            Platform wakaf khusus untuk wakaf sosial dan kemanusiaan dengan fokus pada program bantuan masyarakat
+                        </div>
+                        <div class="platform-features">
+                            <span class="feature"><i class="fas fa-check"></i> Wakaf Sosial</span>
+                            <span class="feature"><i class="fas fa-check"></i> Program Bantuan</span>
+                            <span class="feature"><i class="fas fa-check"></i> Donasi Cepat</span>
+                        </div>
+                        <div class="platform-footer">
+                            <div class="platform-users">
+                                <i class="fas fa-users"></i>
+                                <span>200K+ Pengguna</span>
+                            </div>
+                            <div class="platform-arrow">
+                                <i class="fas fa-arrow-right"></i>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Wakaf BWI Official -->
+                    <div class="platform-card official" onclick="openPlatform('https://wakaf.bwi.go.id')">
+                        <div class="platform-badge official">Official BWI</div>
+                        <div class="platform-header">
+                            <div class="platform-logo">
+                                <i class="fas fa-building"></i>
+                            </div>
+                            <div class="platform-info">
+                                <h3 class="platform-name">Wakaf BWI</h3>
+                                <p class="platform-url">wakaf.bwi.go.id</p>
+                            </div>
+                            <div class="platform-status active">
+                                <i class="fas fa-circle"></i>
+                                <span>Aktif</span>
+                            </div>
+                        </div>
+                        <div class="platform-description">
+                            Platform resmi BWI untuk registrasi nazhir, sertifikasi, dan layanan administrasi wakaf pemerintah
+                        </div>
+                        <div class="platform-features">
+                            <span class="feature"><i class="fas fa-check"></i> Registrasi Nazhir</span>
+                            <span class="feature"><i class="fas fa-check"></i> Sertifikasi</span>
+                            <span class="feature"><i class="fas fa-check"></i> Data Wakaf</span>
+                        </div>
+                        <div class="platform-footer">
+                            <div class="platform-users">
+                                <i class="fas fa-users"></i>
+                                <span>100K+ Pengguna</span>
+                            </div>
+                            <div class="platform-arrow">
+                                <i class="fas fa-arrow-right"></i>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Wakaf Corner -->
+                    <div class="platform-card" onclick="openPlatform('https://wakafcorner.id')">
+                        <div class="platform-header">
+                            <div class="platform-logo">
+                                <i class="fas fa-store"></i>
+                            </div>
+                            <div class="platform-info">
+                                <h3 class="platform-name">Wakaf Corner</h3>
+                                <p class="platform-url">wakafcorner.id</p>
+                            </div>
+                            <div class="platform-status active">
+                                <i class="fas fa-circle"></i>
+                                <span>Aktif</span>
+                            </div>
+                        </div>
+                        <div class="platform-description">
+                            Platform marketplace wakaf untuk produk-produk hasil wakaf produktif dan investasi wakaf
+                        </div>
+                        <div class="platform-features">
+                            <span class="feature"><i class="fas fa-check"></i> Marketplace</span>
+                            <span class="feature"><i class="fas fa-check"></i> Investasi Wakaf</span>
+                            <span class="feature"><i class="fas fa-check"></i> Produk Halal</span>
+                        </div>
+                        <div class="platform-footer">
+                            <div class="platform-users">
+                                <i class="fas fa-users"></i>
+                                <span>150K+ Pengguna</span>
+                            </div>
+                            <div class="platform-arrow">
+                                <i class="fas fa-arrow-right"></i>
+                            </div>
+                        </div>
+                    </div>
+
+                
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <img src="../assets/img/logo-badan-wakaf-indonesia.png" alt="Logo BWI">
+                        <div class="footer-logo-text">
+                            <strong>SuperApps BWI</strong>
+                            <span>Platform Wakaf Digital Indonesia</span>
+                        </div>
+                    </div>
+                    <p class="footer-description">
+                        Badan Wakaf Indonesia (BWI) menyediakan ekosistem lengkap platform wakaf digital untuk kemudahan berwakaf.
+                    </p>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Platform Wakaf</h4>
+                    <ul class="footer-links">
+                        <li><a href="https://apps.satuwakaf.id">SatuWakaf.id</a></li>
+                        <li><a href="https://berkahwakaf.id">BerkahWakaf.id</a></li>
+                        <li><a href="https://wakaf.bwi.go.id">Wakaf BWI</a></li>
+                        <li><a href="https://wakafcorner.id">Wakaf Corner</a></li>
+                        <li><a href="https://www.bwi.go.id/category/berita/" target="_blank">Berita</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Kontak</h4>
+                    <div class="contact-info">
+                        <p><i class="fas fa-envelope"></i> info@bwi.go.id</p>
+                        <p><i class="fas fa-phone"></i> (021) 3929-230</p>
+                        <p><i class="fas fa-map-marker-alt"></i> Jakarta, Indonesia</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 Badan Wakaf Indonesia. Seluruh hak cipta dilindungi.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="../assets/js/bwi-app.js"></script>
+    <script src="../assets/js/main-app.js"></script>
+    <script src="../assets/js/wakaf-digital.js"></script>
+</body>
+</html>

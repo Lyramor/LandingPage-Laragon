@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no" />
+    <meta charset="utf-8" />
+    <title>BWI SuperApps - Platform Wakaf Digital</title>
+    <link rel="stylesheet" href="globals.css" />
+    <link rel="stylesheet" href="styleguide.css" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="modern-style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <meta name="theme-color" content="#007652">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+</head>
+<body class="modern-body">
+    <!-- App Container -->
+    <div class="app-container">
+        <!-- Status Bar -->
+        <div class="status-bar-modern">
+            <div class="status-left">
+                <span class="time-modern">19:27</span>
+            </div>
+            <div class="status-right">
+                <div class="signal-icons">
+                    <i class="fas fa-signal"></i>
+                    <i class="fas fa-wifi"></i>
+                    <div class="battery-icon">
+                        <div class="battery-level"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Header Section -->
+        <header class="header-modern">
+            <div class="header-content">
+                <div class="header-top">
+                    <div class="user-greeting">
+                        <div class="avatar-container">
+                            <img src="img/user-avatar.jpg" alt="Profile" class="user-avatar" onerror="this.style.display='none'">
+                            <div class="avatar-fallback">
+                                <i class="fas fa-user"></i>
+                            </div>
+                        </div>
+                        <div class="greeting-text">
+                            <p class="greeting-time">Selamat Sore</p>
+                            <h1 class="user-name">Ahmad Fauzi</h1>
+                        </div>
+                    </div>
+                    <div class="header-actions">
+                        <button class="notification-btn-modern" onclick="showNotifications()">
+                            <i class="fas fa-bell"></i>
+                            <span class="notification-dot"></span>
+                        </button>
+                        <button class="qr-btn" onclick="showQRScanner()">
+                            <i class="fas fa-qrcode"></i>
+                        </button>
+                    </div>
+                </div>
+                
+                <!-- Saldo Card -->
+                <div class="balance-card">
+                    <div class="balance-header">
+                        <div class="balance-info">
+                            <p class="balance-label">Saldo Wakaf Anda</p>
+                            <h2 class="balance-amount">Rp 2.500.000</h2>
+                        </div>
+                        <div class="balance-actions">
+                            <button class="btn-balance" onclick="topUp()">
+                                <i class="fas fa-plus"></i>
+                            </button>
+                            <button class="btn-balance" onclick="withdraw()">
+                                <i class="fas fa-arrow-down"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="balance-stats">
+                        <div class="stat-item">
+                            <span class="stat-value">12</span>
+                            <span class="stat-label">Wakaf Aktif</span>
+                        </div>
+                        <div class="stat-divider"></div>
+                        <div class="stat-item">
+                            <span class="stat-value">Rp 15.2M</span>
+                            <span class="stat-label">Total Wakaf</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- Quick Actions -->
+        <section class="quick-actions-modern">
+            <h2 class="section-title">Aksi Cepat</h2>
+            <div class="quick-grid">
+                <button class="quick-action-card" onclick="navigateTo('wakaf-instant.html')">
+                    <div class="quick-icon wakaf-icon">
+                        <i class="fas fa-hand-holding-heart"></i>
+                    </div>
+                    <span class="quick-label">Wakaf<br>Sekarang</span>
+                </button>
+                
+                <button class="quick-action-card" onclick="navigateTo('program.html')">
+                    <div class="quick-icon program-icon">
+                        <i class="fas fa-project-diagram"></i>
+                    </div>
+                    <span class="quick-label">Program<br>Wakaf</span>
+                </button>
+                
+                <button class="quick-action-card" onclick="navigateTo('sertifikasi.html')">
+                    <div class="quick-icon cert-icon">
+                        <i class="fas fa-certificate"></i>
+                    </div>
+                    <span class="quick-label">Sertifikasi<br>Nazhir</span>
+                </button>
+                
+                <button class="quick-action-card" onclick="navigateTo('konsultasi.html')">
+                    <div class="quick-icon consult-icon">
+                        <i class="fas fa-comments"></i>
+                    </div>
+                    <span class="quick-label">Konsultasi<br>Ahli</span>
+                </button>
+            </div>
+        </section>
+
+        <!-- Banner Promo -->
+        <section class="promo-banner">
+            <div class="banner-container">
+                <div class="banner-content">
+                    <div class="banner-text">
+                        <h3>Bulan Ramadhan Berkah</h3>
+                        <p>Gandakan pahala dengan wakaf produktif</p>
+                        <button class="btn-banner" onclick="navigateTo('promo-ramadhan.html')">
+                            Lihat Program
+                            <i class="fas fa-arrow-right"></i>
+                        </button>
+                    </div>
+                    <div class="banner-image">
+                        <i class="fas fa-mosque"></i>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Menu -->
+        <section class="services-section">
+            <div class="section-header-with-action">
+                <h2 class="section-title">Layanan Utama</h2>
+                <button class="btn-text" onclick="showAllServices()">
+                    Lihat Semua
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+            
+            <div class="services-grid">
+                <div class="service-card" onclick="navigateTo('kenadziran.html')">
+                    <div class="service-icon kenadziran-bg">
+                        <i class="fas fa-users-cog"></i>
+                    </div>
+                    <div class="service-content">
+                        <h4>Kenadziran</h4>
+                        <p>Manajemen dan layanan nazhir</p>
+                        <div class="service-badge">
+                            <span>Populer</span>
+                        </div>
+                    </div>
+                    <i class="fas fa-chevron-right service-arrow"></i>
+                </div>
+
+                <div class="service-card" onclick="navigateTo('index-wakaf.html')">
+                    <div class="service-icon data-bg">
+                        <i class="fas fa-chart-pie"></i>
+                    </div>
+                    <div class="service-content">
+                        <h4>Index Wakaf</h4>
+                        <p>Data dan statistik wakaf nasional</p>
+                    </div>
+                    <i class="fas fa-chevron-right service-arrow"></i>
+                </div>
+
+                <div class="service-card" onclick="navigateTo('literasi.html')">
+                    <div class="service-icon literasi-bg">
+                        <i class="fas fa-book-open"></i>
+                    </div>
+                    <div class="service-content">
+                        <h4>Literasi Wakaf</h4>
+                        <p>Panduan dan edukasi wakaf</p>
+                    </div>
+                    <i class="fas fa-chevron-right service-arrow"></i>
+                </div>
+
+                <div class="service-card" onclick="navigateTo('berita.html')">
+                    <div class="service-icon news-bg">
+                        <i class="fas fa-newspaper"></i>
+                    </div>
+                    <div class="service-content">
+                        <h4>Berita Wakaf</h4>
+                        <p>Update terkini dunia wakaf</p>
+                    </div>
+                    <i class="fas fa-chevron-right service-arrow"></i>
+                </div>
+            </div>
+        </section>
+
+        <!-- Recent Activities -->
+        <section class="activities-section">
+            <div class="section-header-with-action">
+                <h2 class="section-title">Aktivitas Terbaru</h2>
+                <button class="btn-text" onclick="showAllActivities()">
+                    Lihat Semua
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+            
+            <div class="activity-list">
+                <div class="activity-item">
+                    <div class="activity-icon success">
+                        <i class="fas fa-check-circle"></i>
+                    </div>
+                    <div class="activity-content">
+                        <h4>Wakaf Berhasil</h4>
+                        <p>Program Masjid Al-Hikmah - Rp 500.000</p>
+                        <span class="activity-time">2 jam yang lalu</span>
+                    </div>
+                    <div class="activity-amount success">
+                        +Rp 500.000
+                    </div>
+                </div>
+
+                <div class="activity-item">
+                    <div class="activity-icon info">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <div class="activity-content">
+                        <h4>Sertifikasi Selesai</h4>
+                        <p>Nazhir Perorangan - Lulus dengan nilai A</p>
+                        <span class="activity-time">1 hari yang lalu</span>
+                    </div>
+                    <div class="activity-status">
+                        <span class="status-badge completed">Selesai</span>
+                    </div>
+                </div>
+
+                <div class="activity-item">
+                    <div class="activity-icon warning">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <div class="activity-content">
+                        <h4>Konsultasi Dijadwalkan</h4>
+                        <p>Dengan Dr. Ahmad Fauzi - Besok 14:00</p>
+                        <span class="activity-time">2 hari yang lalu</span>
+                    </div>
+                    <div class="activity-status">
+                        <span class="status-badge pending">Menunggu</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Top Nazhir -->
+        <section class="top-nazhir-section">
+            <div class="section-header-with-action">
+                <h2 class="section-title">Top Nazhir</h2>
+                <button class="btn-text" onclick="navigateTo('leaderboard.html')">
+                    Lihat Semua
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+            
+            <div class="nazhir-list">
+                <div class="nazhir-item" onclick="viewNazhirDetail('bwi-001')">
+                    <div class="nazhir-rank">
+                        <span class="rank-number">1</span>
+                        <div class="rank-badge gold">
+                            <i class="fas fa-crown"></i>
+                        </div>
+                    </div>
+                    <div class="nazhir-info">
+                        <img src="img/logo-badan-wakaf-indonesia.png" alt="BWI" class="nazhir-logo">
+                        <div class="nazhir-details">
+                            <h4>Badan Wakaf Indonesia</h4>
+                            <p>Total Aset: Rp 12.4 Miliar</p>
+                            <div class="nazhir-stats">
+                                <span class="stat">156 Program</span>
+                                <span class="stat">4.9★</span>
+                            </div>
+                        </div>
+                    </div>
+                    <i class="fas fa-chevron-right nazhir-arrow"></i>
+                </div>
+
+                <div class="nazhir-item" onclick="viewNazhirDetail('dhq-002')">
+                    <div class="nazhir-rank">
+                        <span class="rank-number">2</span>
+                        <div class="rank-badge silver">
+                            <i class="fas fa-medal"></i>
+                        </div>
+                    </div>
+                    <div class="nazhir-info">
+                        <img src="img/logo-dhq.png" alt="DHQ" class="nazhir-logo" onerror="this.style.display='none'">
+                        <div class="nazhir-logo-fallback">DHQ</div>
+                        <div class="nazhir-details">
+                            <h4>Darul Hikam Quranic</h4>
+                            <p>Total Aset: Rp 8.7 Miliar</p>
+                            <div class="nazhir-stats">
+                                <span class="stat">89 Program</span>
+                                <span class="stat">4.8★</span>
+                            </div>
+                        </div>
+                    </div>
+                    <i class="fas fa-chevron-right nazhir-arrow"></i>
+                </div>
+
+                <div class="nazhir-item" onclick="viewNazhirDetail('laz-003')">
+                    <div class="nazhir-rank">
+                        <span class="rank-number">3</span>
+                        <div class="rank-badge bronze">
+                            <i class="fas fa-award"></i>
+                        </div>
+                    </div>
+                    <div class="nazhir-info">
+                        <img src="img/logo-laznas.png" alt="LAZNAS" class="nazhir-logo" onerror="this.style.display='none'">
+                        <div class="nazhir-logo-fallback">LAZ</div>
+                        <div class="nazhir-details">
+                            <h4>LAZNAS Al-Hikmah</h4>
+                            <p>Total Aset: Rp 6.2 Miliar</p>
+                            <div class="nazhir-stats">
+                                <span class="stat">67 Program</span>
+                                <span class="stat">4.7★</span>
+                            </div>
+                        </div>
+                    </div>
+                    <i class="fas fa-chevron-right nazhir-arrow"></i>
+                </div>
+            </div>
+        </section>
+
+    </div>
+
+    <!-- Floating Action Button -->
+    <button class="fab-wakaf" onclick="quickWakaf()">
+        <i class="fas fa-hand-holding-heart"></i>
+    </button>
+
+    <!-- JavaScript -->
+    <script>
+        // Navigation functions
+        function navigateTo(page) {
+            // Add loading animation
+            document.body.classList.add('page-loading');
+            setTimeout(() => {
+                window.location.href = page;
+            }, 300);
+        }
+
+        // Quick actions
+        function topUp() {
+            showToast('Fitur top up akan segera tersedia! 💰');
+        }
+
+        function withdraw() {
+            showToast('Fitur penarikan akan segera tersedia! 💸');
+        }
+
+        function quickWakaf() {
+            navigateTo('wakaf-instant.html');
+        }
+
+        function showQRScanner() {
+            showToast('Scanner QR akan segera tersedia! 📱');
+        }
+
+        function showNotifications() {
+            showToast('Notifikasi: 3 pesan baru 🔔');
+        }
+
+        function showAllServices() {
+            navigateTo('services.html');
+        }
+
+        function showAllActivities() {
+            navigateTo('activities.html');
+        }
+
+        function viewNazhirDetail(nazhirId) {
+            navigateTo(`nazhir-detail.html?id=${nazhirId}`);
+        }
+
+        // Toast notification
+        function showToast(message) {
+            const toast = document.createElement('div');
+            toast.className = 'toast-notification';
+            toast.innerHTML = `
+                <div class="toast-content">
+                    <span>${message}</span>
+                </div>
+            `;
+            document.body.appendChild(toast);
+            
+            setTimeout(() => toast.classList.add('show'), 100);
+            setTimeout(() => {
+                toast.classList.remove('show');
+                setTimeout(() => toast.remove(), 300);
+            }, 3000);
+        }
+
+        // Initialize app
+        document.addEventListener('DOMContentLoaded', function() {
+            // Set dynamic greeting based on time
+            const hour = new Date().getHours();
+            const greetingEl = document.querySelector('.greeting-time');
+            if (hour < 12) {
+                greetingEl.textContent = 'Selamat Pagi';
+            } else if (hour < 15) {
+                greetingEl.textContent = 'Selamat Siang';
+            } else if (hour < 18) {
+                greetingEl.textContent = 'Selamat Sore';
+            } else {
+                greetingEl.textContent = 'Selamat Malam';
+            }
+
+            // Add scroll effects
+            let lastScrollTop = 0;
+            const header = document.querySelector('.header-modern');
+            
+            window.addEventListener('scroll', function() {
+                const scrollTop = window.pageYOffset || document.documentElement.scrollTop;
+                
+                if (scrollTop > lastScrollTop && scrollTop > 100) {
+                    // Scrolling down
+                    header.classList.add('header-hidden');
+                } else {
+                    // Scrolling up
+                    header.classList.remove('header-hidden');
+                }
+                
+                lastScrollTop = scrollTop;
+            });
+
+            // Add pull-to-refresh indicator
+            let startY = 0;
+            let pullDistance = 0;
+            const refreshThreshold = 100;
+            
+            document.addEventListener('touchstart', function(e) {
+                startY = e.touches[0].pageY;
+            });
+            
+            document.addEventListener('touchmove', function(e) {
+                if (window.scrollY === 0) {
+                    pullDistance = e.touches[0].pageY - startY;
+                    if (pullDistance > 0 && pullDistance < refreshThreshold) {
+                        // Show pull indicator
+                        document.body.style.paddingTop = pullDistance * 0.5 + 'px';
+                    }
+                }
+            });
+            
+            document.addEventListener('touchend', function() {
+                if (pullDistance > refreshThreshold) {
+                    // Trigger refresh
+                    location.reload();
+                } else {
+                    // Reset
+                    document.body.style.paddingTop = '0px';
+                    pullDistance = 0;
+                }
+            });
+
+            // Animate cards on scroll
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('animate-in');
+                    }
+                });
+            });
+
+            document.querySelectorAll('.service-card, .activity-item, .nazhir-item').forEach(card => {
+                observer.observe(card);
+            });
+        });
+
+        // Add haptic feedback for supported devices
+        function hapticFeedback() {
+            if (navigator.vibrate) {
+                navigator.vibrate(10);
+            }
+        }
+
+        // Add to all clickable elements
+        document.addEventListener('click', function(e) {
+            if (e.target.closest('.quick-action-card, .service-card, .nav-item, .fab-wakaf')) {
+                hapticFeedback();
+            }
+        });
+    </script>
+</body>
+</html>
